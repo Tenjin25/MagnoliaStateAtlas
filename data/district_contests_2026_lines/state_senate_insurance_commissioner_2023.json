@@ -1,0 +1,744 @@
+{
+  "year": 2023,
+  "scope": "state_senate",
+  "contest_type": "insurance_commissioner",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 3672,
+        "rep_votes": 8535,
+        "other_votes": 0,
+        "total_votes": 12207,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 4863,
+        "margin_pct": 39.837797984762844,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "2": {
+        "dem_votes": 4839,
+        "rep_votes": 6753,
+        "other_votes": 0,
+        "total_votes": 11592,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 1914,
+        "margin_pct": 16.511387163561075,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "3": {
+        "dem_votes": 3868,
+        "rep_votes": 12403,
+        "other_votes": 0,
+        "total_votes": 16271,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 8535,
+        "margin_pct": 52.4552885501813,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 2437,
+        "rep_votes": 11462,
+        "other_votes": 0,
+        "total_votes": 13899,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 9025,
+        "margin_pct": 64.93272897330743,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "5": {
+        "dem_votes": 2080,
+        "rep_votes": 14374,
+        "other_votes": 0,
+        "total_votes": 16454,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 12294,
+        "margin_pct": 74.71739394676067,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "6": {
+        "dem_votes": 4030,
+        "rep_votes": 13000,
+        "other_votes": 0,
+        "total_votes": 17030,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 8970,
+        "margin_pct": 52.67175572519084,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "7": {
+        "dem_votes": 6958,
+        "rep_votes": 8831,
+        "other_votes": 0,
+        "total_votes": 15789,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 1873,
+        "margin_pct": 11.862689214009754,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "8": {
+        "dem_votes": 6560,
+        "rep_votes": 13108,
+        "other_votes": 0,
+        "total_votes": 19668,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 6548,
+        "margin_pct": 33.292658124872894,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "9": {
+        "dem_votes": 5008,
+        "rep_votes": 9458,
+        "other_votes": 0,
+        "total_votes": 14466,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 4450,
+        "margin_pct": 30.76178625743122,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "10": {
+        "dem_votes": 6658,
+        "rep_votes": 10983,
+        "other_votes": 0,
+        "total_votes": 17641,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 4325,
+        "margin_pct": 24.516750751091205,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "11": {
+        "dem_votes": 6938,
+        "rep_votes": 4043,
+        "other_votes": 0,
+        "total_votes": 10981,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 2895,
+        "margin_pct": 26.363719151261268,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "12": {
+        "dem_votes": 9087,
+        "rep_votes": 3996,
+        "other_votes": 0,
+        "total_votes": 13083,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 5091,
+        "margin_pct": 38.913093327218526,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "13": {
+        "dem_votes": 8758,
+        "rep_votes": 4281,
+        "other_votes": 0,
+        "total_votes": 13039,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 4477,
+        "margin_pct": 34.33545517294271,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "14": {
+        "dem_votes": 7081,
+        "rep_votes": 10990,
+        "other_votes": 0,
+        "total_votes": 18071,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 3909,
+        "margin_pct": 21.631343035803223,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "15": {
+        "dem_votes": 4821,
+        "rep_votes": 9979,
+        "other_votes": 0,
+        "total_votes": 14800,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 5158,
+        "margin_pct": 34.85135135135135,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "16": {
+        "dem_votes": 10250,
+        "rep_votes": 6041,
+        "other_votes": 0,
+        "total_votes": 16291,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 4209,
+        "margin_pct": 25.836351359646432,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "17": {
+        "dem_votes": 6614,
+        "rep_votes": 10645,
+        "other_votes": 0,
+        "total_votes": 17259,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 4031,
+        "margin_pct": 23.35593023929544,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "18": {
+        "dem_votes": 4423,
+        "rep_votes": 10639,
+        "other_votes": 0,
+        "total_votes": 15062,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 6216,
+        "margin_pct": 41.26941973177533,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "19": {
+        "dem_votes": 4143,
+        "rep_votes": 7815,
+        "other_votes": 0,
+        "total_votes": 11958,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 3672,
+        "margin_pct": 30.707476166583042,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "20": {
+        "dem_votes": 4220,
+        "rep_votes": 13329,
+        "other_votes": 0,
+        "total_votes": 17549,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 9109,
+        "margin_pct": 51.90609151518605,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "21": {
+        "dem_votes": 13269,
+        "rep_votes": 6360,
+        "other_votes": 0,
+        "total_votes": 19629,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 6909,
+        "margin_pct": 35.19792144276326,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "22": {
+        "dem_votes": 8805,
+        "rep_votes": 10307,
+        "other_votes": 0,
+        "total_votes": 19112,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 1502,
+        "margin_pct": 7.858936793637506,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "23": {
+        "dem_votes": 6689,
+        "rep_votes": 10563,
+        "other_votes": 0,
+        "total_votes": 17252,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 3874,
+        "margin_pct": 22.45536749362393,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "24": {
+        "dem_votes": 9943,
+        "rep_votes": 6988,
+        "other_votes": 0,
+        "total_votes": 16931,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 2955,
+        "margin_pct": 17.453192369027228,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "25": {
+        "dem_votes": 6166,
+        "rep_votes": 13609,
+        "other_votes": 0,
+        "total_votes": 19775,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 7443,
+        "margin_pct": 37.63843236409608,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "26": {
+        "dem_votes": 13426,
+        "rep_votes": 4078,
+        "other_votes": 0,
+        "total_votes": 17504,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 9348,
+        "margin_pct": 53.40493601462523,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "27": {
+        "dem_votes": 11699,
+        "rep_votes": 5569,
+        "other_votes": 0,
+        "total_votes": 17268,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 6130,
+        "margin_pct": 35.49918925179523,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "28": {
+        "dem_votes": 11843,
+        "rep_votes": 2151,
+        "other_votes": 0,
+        "total_votes": 13994,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 9692,
+        "margin_pct": 69.25825353723025,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "29": {
+        "dem_votes": 9497,
+        "rep_votes": 5812,
+        "other_votes": 0,
+        "total_votes": 15309,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 3685,
+        "margin_pct": 24.070808021425304,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "30": {
+        "dem_votes": 4136,
+        "rep_votes": 8636,
+        "other_votes": 0,
+        "total_votes": 12772,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 4500,
+        "margin_pct": 35.233322893830255,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "31": {
+        "dem_votes": 5364,
+        "rep_votes": 10683,
+        "other_votes": 0,
+        "total_votes": 16047,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 5319,
+        "margin_pct": 33.14638250140213,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "32": {
+        "dem_votes": 9538,
+        "rep_votes": 5681,
+        "other_votes": 0,
+        "total_votes": 15219,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 3857,
+        "margin_pct": 25.343320848938827,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "33": {
+        "dem_votes": 4696,
+        "rep_votes": 12086,
+        "other_votes": 0,
+        "total_votes": 16782,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 7390,
+        "margin_pct": 44.035275890835415,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "34": {
+        "dem_votes": 7349,
+        "rep_votes": 11767,
+        "other_votes": 0,
+        "total_votes": 19116,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 4418,
+        "margin_pct": 23.11152960870475,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "35": {
+        "dem_votes": 7643,
+        "rep_votes": 10565,
+        "other_votes": 0,
+        "total_votes": 18208,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 2922,
+        "margin_pct": 16.047891036906854,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "36": {
+        "dem_votes": 4108,
+        "rep_votes": 14017,
+        "other_votes": 0,
+        "total_votes": 18125,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 9909,
+        "margin_pct": 54.670344827586206,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "37": {
+        "dem_votes": 12964,
+        "rep_votes": 6435,
+        "other_votes": 0,
+        "total_votes": 19399,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 6529,
+        "margin_pct": 33.656374039898964,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "38": {
+        "dem_votes": 9075,
+        "rep_votes": 11832,
+        "other_votes": 0,
+        "total_votes": 20907,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 2757,
+        "margin_pct": 13.186970871000145,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "39": {
+        "dem_votes": 6471,
+        "rep_votes": 11931,
+        "other_votes": 0,
+        "total_votes": 18402,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 5460,
+        "margin_pct": 29.670687968699056,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "40": {
+        "dem_votes": 2449,
+        "rep_votes": 9659,
+        "other_votes": 0,
+        "total_votes": 12108,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 7210,
+        "margin_pct": 59.54740667327387,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "41": {
+        "dem_votes": 4736,
+        "rep_votes": 12509,
+        "other_votes": 0,
+        "total_votes": 17245,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 7773,
+        "margin_pct": 45.07393447376052,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "42": {
+        "dem_votes": 4439,
+        "rep_votes": 12442,
+        "other_votes": 0,
+        "total_votes": 16881,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 8003,
+        "margin_pct": 47.408328890468574,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "43": {
+        "dem_votes": 3889,
+        "rep_votes": 11749,
+        "other_votes": 0,
+        "total_votes": 15638,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 7860,
+        "margin_pct": 50.262181864688586,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "44": {
+        "dem_votes": 4915,
+        "rep_votes": 7929,
+        "other_votes": 0,
+        "total_votes": 12844,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 3014,
+        "margin_pct": 23.466209903456868,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "45": {
+        "dem_votes": 5574,
+        "rep_votes": 9604,
+        "other_votes": 0,
+        "total_votes": 15178,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 4030,
+        "margin_pct": 26.5515878244828,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "46": {
+        "dem_votes": 3301,
+        "rep_votes": 10047,
+        "other_votes": 0,
+        "total_votes": 13348,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 6746,
+        "margin_pct": 50.539406652682054,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "47": {
+        "dem_votes": 2548,
+        "rep_votes": 10938,
+        "other_votes": 0,
+        "total_votes": 13486,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 8390,
+        "margin_pct": 62.21266498591132,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "48": {
+        "dem_votes": 5246,
+        "rep_votes": 7943,
+        "other_votes": 0,
+        "total_votes": 13189,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 2697,
+        "margin_pct": 20.44885889756615,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "49": {
+        "dem_votes": 5170,
+        "rep_votes": 7394,
+        "other_votes": 0,
+        "total_votes": 12564,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 2224,
+        "margin_pct": 17.70136899076727,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "50": {
+        "dem_votes": 3435,
+        "rep_votes": 5651,
+        "other_votes": 0,
+        "total_votes": 9086,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 2216,
+        "margin_pct": 24.389170151882016,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "51": {
+        "dem_votes": 4536,
+        "rep_votes": 7672,
+        "other_votes": 0,
+        "total_votes": 12208,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 3136,
+        "margin_pct": 25.688073394495415,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "52": {
+        "dem_votes": 3846,
+        "rep_votes": 7244,
+        "other_votes": 0,
+        "total_votes": 11090,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 3398,
+        "margin_pct": 30.640216411181243,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "RDH election-year precincts, weighted to 2020 Census VTDs",
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1829,
+    "district_lines_year": 2026
+  }
+}

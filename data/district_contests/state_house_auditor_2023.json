@@ -1,0 +1,1724 @@
+{
+  "year": 2023,
+  "scope": "state_house",
+  "contest_type": "auditor",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 997,
+        "rep_votes": 5863,
+        "other_votes": 0,
+        "total_votes": 6860,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 4866,
+        "margin_pct": 70.932944606414,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 1153,
+        "rep_votes": 4186,
+        "other_votes": 0,
+        "total_votes": 5339,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3033,
+        "margin_pct": 56.808391084472746,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "3": {
+        "dem_votes": 1216,
+        "rep_votes": 4994,
+        "other_votes": 0,
+        "total_votes": 6210,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3778,
+        "margin_pct": 60.83735909822866,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 1155,
+        "rep_votes": 4838,
+        "other_votes": 0,
+        "total_votes": 5993,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3683,
+        "margin_pct": 61.455030869347574,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "5": {
+        "dem_votes": 3752,
+        "rep_votes": 2535,
+        "other_votes": 0,
+        "total_votes": 6287,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1217,
+        "margin_pct": 19.35740416732941,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "6": {
+        "dem_votes": 1904,
+        "rep_votes": 2894,
+        "other_votes": 0,
+        "total_votes": 4798,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 990,
+        "margin_pct": 20.633597332221758,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "7": {
+        "dem_votes": 2253,
+        "rep_votes": 2886,
+        "other_votes": 0,
+        "total_votes": 5139,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 633,
+        "margin_pct": 12.317571511967309,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "8": {
+        "dem_votes": 2284,
+        "rep_votes": 5047,
+        "other_votes": 0,
+        "total_votes": 7331,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2763,
+        "margin_pct": 37.68926476606193,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "9": {
+        "dem_votes": 3874,
+        "rep_votes": 2534,
+        "other_votes": 0,
+        "total_votes": 6408,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1340,
+        "margin_pct": 20.91136079900125,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "10": {
+        "dem_votes": 2999,
+        "rep_votes": 5057,
+        "other_votes": 0,
+        "total_votes": 8056,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2058,
+        "margin_pct": 25.54617676266137,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "11": {
+        "dem_votes": 4557,
+        "rep_votes": 3433,
+        "other_votes": 0,
+        "total_votes": 7990,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1124,
+        "margin_pct": 14.06758448060075,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "12": {
+        "dem_votes": 1367,
+        "rep_votes": 1787,
+        "other_votes": 0,
+        "total_votes": 3154,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 420,
+        "margin_pct": 13.316423589093215,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "13": {
+        "dem_votes": 2820,
+        "rep_votes": 6360,
+        "other_votes": 0,
+        "total_votes": 9180,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3540,
+        "margin_pct": 38.56209150326798,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "14": {
+        "dem_votes": 1196,
+        "rep_votes": 5334,
+        "other_votes": 0,
+        "total_votes": 6530,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 4138,
+        "margin_pct": 63.36906584992343,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "15": {
+        "dem_votes": 1379,
+        "rep_votes": 5140,
+        "other_votes": 0,
+        "total_votes": 6519,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3761,
+        "margin_pct": 57.69289768369382,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "16": {
+        "dem_votes": 3762,
+        "rep_votes": 2202,
+        "other_votes": 0,
+        "total_votes": 5964,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1560,
+        "margin_pct": 26.156941649899395,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "17": {
+        "dem_votes": 2277,
+        "rep_votes": 3887,
+        "other_votes": 0,
+        "total_votes": 6164,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1610,
+        "margin_pct": 26.119402985074625,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "18": {
+        "dem_votes": 2053,
+        "rep_votes": 5919,
+        "other_votes": 0,
+        "total_votes": 7972,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3866,
+        "margin_pct": 48.49473156046162,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "19": {
+        "dem_votes": 1212,
+        "rep_votes": 6031,
+        "other_votes": 0,
+        "total_votes": 7243,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 4819,
+        "margin_pct": 66.53320447328454,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "20": {
+        "dem_votes": 1695,
+        "rep_votes": 2195,
+        "other_votes": 0,
+        "total_votes": 3890,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 500,
+        "margin_pct": 12.853470437017995,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "21": {
+        "dem_votes": 996,
+        "rep_votes": 6046,
+        "other_votes": 0,
+        "total_votes": 7042,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 5050,
+        "margin_pct": 71.7125816529395,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "22": {
+        "dem_votes": 2892,
+        "rep_votes": 4529,
+        "other_votes": 0,
+        "total_votes": 7421,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1637,
+        "margin_pct": 22.059021695189326,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "23": {
+        "dem_votes": 1760,
+        "rep_votes": 6242,
+        "other_votes": 0,
+        "total_votes": 8002,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 4482,
+        "margin_pct": 56.01099725068733,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "24": {
+        "dem_votes": 1908,
+        "rep_votes": 3974,
+        "other_votes": 0,
+        "total_votes": 5882,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2066,
+        "margin_pct": 35.12410744644679,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "25": {
+        "dem_votes": 1685,
+        "rep_votes": 3069,
+        "other_votes": 0,
+        "total_votes": 4754,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1384,
+        "margin_pct": 29.112326461926795,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "26": {
+        "dem_votes": 3075,
+        "rep_votes": 1630,
+        "other_votes": 0,
+        "total_votes": 4705,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1445,
+        "margin_pct": 30.712008501594052,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "27": {
+        "dem_votes": 4463,
+        "rep_votes": 2571,
+        "other_votes": 0,
+        "total_votes": 7034,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1892,
+        "margin_pct": 26.897924367358545,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "28": {
+        "dem_votes": 1155,
+        "rep_votes": 4918,
+        "other_votes": 0,
+        "total_votes": 6073,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3763,
+        "margin_pct": 61.96278610242055,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "29": {
+        "dem_votes": 4295,
+        "rep_votes": 1974,
+        "other_votes": 0,
+        "total_votes": 6269,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2321,
+        "margin_pct": 37.02344871590365,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "30": {
+        "dem_votes": 4424,
+        "rep_votes": 3015,
+        "other_votes": 0,
+        "total_votes": 7439,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1409,
+        "margin_pct": 18.94071783841914,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "31": {
+        "dem_votes": 4455,
+        "rep_votes": 2157,
+        "other_votes": 0,
+        "total_votes": 6612,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2298,
+        "margin_pct": 34.75499092558984,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "32": {
+        "dem_votes": 4550,
+        "rep_votes": 1701,
+        "other_votes": 0,
+        "total_votes": 6251,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2849,
+        "margin_pct": 45.576707726763715,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "33": {
+        "dem_votes": 1679,
+        "rep_votes": 2588,
+        "other_votes": 0,
+        "total_votes": 4267,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 909,
+        "margin_pct": 21.3030232013124,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "34": {
+        "dem_votes": 3794,
+        "rep_votes": 5635,
+        "other_votes": 0,
+        "total_votes": 9429,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1841,
+        "margin_pct": 19.524870081662954,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "35": {
+        "dem_votes": 2538,
+        "rep_votes": 5685,
+        "other_votes": 0,
+        "total_votes": 8223,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3147,
+        "margin_pct": 38.270704122583,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "36": {
+        "dem_votes": 5646,
+        "rep_votes": 3466,
+        "other_votes": 0,
+        "total_votes": 9112,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2180,
+        "margin_pct": 23.924495171202807,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "37": {
+        "dem_votes": 3180,
+        "rep_votes": 5630,
+        "other_votes": 0,
+        "total_votes": 8810,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2450,
+        "margin_pct": 27.809307604994327,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "38": {
+        "dem_votes": 4611,
+        "rep_votes": 3014,
+        "other_votes": 0,
+        "total_votes": 7625,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1597,
+        "margin_pct": 20.944262295081966,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "39": {
+        "dem_votes": 1907,
+        "rep_votes": 4511,
+        "other_votes": 0,
+        "total_votes": 6418,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2604,
+        "margin_pct": 40.573387348083514,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "40": {
+        "dem_votes": 1698,
+        "rep_votes": 1129,
+        "other_votes": 0,
+        "total_votes": 2827,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 569,
+        "margin_pct": 20.127343473646974,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "41": {
+        "dem_votes": 3482,
+        "rep_votes": 1602,
+        "other_votes": 0,
+        "total_votes": 5084,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1880,
+        "margin_pct": 36.97875688434304,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "42": {
+        "dem_votes": 5433,
+        "rep_votes": 2916,
+        "other_votes": 0,
+        "total_votes": 8349,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2517,
+        "margin_pct": 30.147323032698527,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "43": {
+        "dem_votes": 1762,
+        "rep_votes": 2612,
+        "other_votes": 0,
+        "total_votes": 4374,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 850,
+        "margin_pct": 19.433013260173755,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "44": {
+        "dem_votes": 1101,
+        "rep_votes": 4321,
+        "other_votes": 0,
+        "total_votes": 5422,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3220,
+        "margin_pct": 59.38767982294356,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "45": {
+        "dem_votes": 3710,
+        "rep_votes": 3473,
+        "other_votes": 0,
+        "total_votes": 7183,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 237,
+        "margin_pct": 3.2994570513712933,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "46": {
+        "dem_votes": 2748,
+        "rep_votes": 4684,
+        "other_votes": 0,
+        "total_votes": 7432,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1936,
+        "margin_pct": 26.04951560818084,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "47": {
+        "dem_votes": 4748,
+        "rep_votes": 2140,
+        "other_votes": 0,
+        "total_votes": 6888,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2608,
+        "margin_pct": 37.86295005807201,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "48": {
+        "dem_votes": 2852,
+        "rep_votes": 5458,
+        "other_votes": 0,
+        "total_votes": 8310,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2606,
+        "margin_pct": 31.359807460890494,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "49": {
+        "dem_votes": 3140,
+        "rep_votes": 1231,
+        "other_votes": 0,
+        "total_votes": 4371,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1909,
+        "margin_pct": 43.67421642644704,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "50": {
+        "dem_votes": 4215,
+        "rep_votes": 1945,
+        "other_votes": 0,
+        "total_votes": 6160,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2270,
+        "margin_pct": 36.85064935064935,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "51": {
+        "dem_votes": 5684,
+        "rep_votes": 2009,
+        "other_votes": 0,
+        "total_votes": 7693,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3675,
+        "margin_pct": 47.77070063694268,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "52": {
+        "dem_votes": 2143,
+        "rep_votes": 3183,
+        "other_votes": 0,
+        "total_votes": 5326,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1040,
+        "margin_pct": 19.52684941794968,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "53": {
+        "dem_votes": 2539,
+        "rep_votes": 5134,
+        "other_votes": 0,
+        "total_votes": 7673,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2595,
+        "margin_pct": 33.81988791867588,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "54": {
+        "dem_votes": 2551,
+        "rep_votes": 5564,
+        "other_votes": 0,
+        "total_votes": 8115,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3013,
+        "margin_pct": 37.128773875539125,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "55": {
+        "dem_votes": 3798,
+        "rep_votes": 2531,
+        "other_votes": 0,
+        "total_votes": 6329,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1267,
+        "margin_pct": 20.018960341286142,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "56": {
+        "dem_votes": 3066,
+        "rep_votes": 5152,
+        "other_votes": 0,
+        "total_votes": 8218,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2086,
+        "margin_pct": 25.383304940374785,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "57": {
+        "dem_votes": 5140,
+        "rep_votes": 2215,
+        "other_votes": 0,
+        "total_votes": 7355,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2925,
+        "margin_pct": 39.76886471787899,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "58": {
+        "dem_votes": 2242,
+        "rep_votes": 7625,
+        "other_votes": 0,
+        "total_votes": 9867,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 5383,
+        "margin_pct": 54.55558933819803,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "59": {
+        "dem_votes": 1737,
+        "rep_votes": 5637,
+        "other_votes": 0,
+        "total_votes": 7374,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3900,
+        "margin_pct": 52.88852725793328,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "60": {
+        "dem_votes": 1933,
+        "rep_votes": 4893,
+        "other_votes": 0,
+        "total_votes": 6826,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2960,
+        "margin_pct": 43.363609727512454,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "61": {
+        "dem_votes": 1618,
+        "rep_votes": 4111,
+        "other_votes": 0,
+        "total_votes": 5729,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2493,
+        "margin_pct": 43.51544772211555,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "62": {
+        "dem_votes": 1575,
+        "rep_votes": 5296,
+        "other_votes": 0,
+        "total_votes": 6871,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3721,
+        "margin_pct": 54.155144811526704,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "63": {
+        "dem_votes": 5043,
+        "rep_votes": 3909,
+        "other_votes": 0,
+        "total_votes": 8952,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1134,
+        "margin_pct": 12.667560321715818,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "64": {
+        "dem_votes": 3085,
+        "rep_votes": 4558,
+        "other_votes": 0,
+        "total_votes": 7643,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1473,
+        "margin_pct": 19.272536961925944,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "65": {
+        "dem_votes": 5531,
+        "rep_votes": 1486,
+        "other_votes": 0,
+        "total_votes": 7017,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 4045,
+        "margin_pct": 57.64571754310958,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "66": {
+        "dem_votes": 5092,
+        "rep_votes": 2983,
+        "other_votes": 0,
+        "total_votes": 8075,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2109,
+        "margin_pct": 26.11764705882353,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "67": {
+        "dem_votes": 5227,
+        "rep_votes": 1260,
+        "other_votes": 0,
+        "total_votes": 6487,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3967,
+        "margin_pct": 61.1530753815323,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "68": {
+        "dem_votes": 3082,
+        "rep_votes": 1973,
+        "other_votes": 0,
+        "total_votes": 5055,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1109,
+        "margin_pct": 21.938674579624134,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "69": {
+        "dem_votes": 4407,
+        "rep_votes": 697,
+        "other_votes": 0,
+        "total_votes": 5104,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3710,
+        "margin_pct": 72.68808777429467,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "70": {
+        "dem_votes": 5603,
+        "rep_votes": 1416,
+        "other_votes": 0,
+        "total_votes": 7019,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 4187,
+        "margin_pct": 59.652372132782446,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "71": {
+        "dem_votes": 4290,
+        "rep_votes": 1540,
+        "other_votes": 0,
+        "total_votes": 5830,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2750,
+        "margin_pct": 47.16981132075472,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "72": {
+        "dem_votes": 4995,
+        "rep_votes": 2005,
+        "other_votes": 0,
+        "total_votes": 7000,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2990,
+        "margin_pct": 42.714285714285715,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "73": {
+        "dem_votes": 2531,
+        "rep_votes": 6824,
+        "other_votes": 0,
+        "total_votes": 9355,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 4293,
+        "margin_pct": 45.88989845002672,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "74": {
+        "dem_votes": 2036,
+        "rep_votes": 6739,
+        "other_votes": 0,
+        "total_votes": 8775,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 4703,
+        "margin_pct": 53.59544159544159,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "75": {
+        "dem_votes": 2553,
+        "rep_votes": 6218,
+        "other_votes": 0,
+        "total_votes": 8771,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3665,
+        "margin_pct": 41.785429255501086,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "76": {
+        "dem_votes": 4604,
+        "rep_votes": 2725,
+        "other_votes": 0,
+        "total_votes": 7329,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1879,
+        "margin_pct": 25.63787692727521,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "77": {
+        "dem_votes": 2289,
+        "rep_votes": 5647,
+        "other_votes": 0,
+        "total_votes": 7936,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3358,
+        "margin_pct": 42.31350806451613,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "78": {
+        "dem_votes": 2458,
+        "rep_votes": 4596,
+        "other_votes": 0,
+        "total_votes": 7054,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2138,
+        "margin_pct": 30.309044513751065,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "79": {
+        "dem_votes": 2089,
+        "rep_votes": 6056,
+        "other_votes": 0,
+        "total_votes": 8145,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3967,
+        "margin_pct": 48.704726826273784,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "80": {
+        "dem_votes": 4064,
+        "rep_votes": 2208,
+        "other_votes": 0,
+        "total_votes": 6272,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1856,
+        "margin_pct": 29.591836734693878,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "81": {
+        "dem_votes": 1883,
+        "rep_votes": 4777,
+        "other_votes": 0,
+        "total_votes": 6660,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2894,
+        "margin_pct": 43.453453453453456,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "82": {
+        "dem_votes": 2820,
+        "rep_votes": 835,
+        "other_votes": 0,
+        "total_votes": 3655,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1985,
+        "margin_pct": 54.309165526675784,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "83": {
+        "dem_votes": 2014,
+        "rep_votes": 5477,
+        "other_votes": 0,
+        "total_votes": 7491,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3463,
+        "margin_pct": 46.22880790281671,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "84": {
+        "dem_votes": 3476,
+        "rep_votes": 5801,
+        "other_votes": 0,
+        "total_votes": 9277,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2325,
+        "margin_pct": 25.061981243936614,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "85": {
+        "dem_votes": 4994,
+        "rep_votes": 3132,
+        "other_votes": 0,
+        "total_votes": 8126,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1862,
+        "margin_pct": 22.914102879645583,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "86": {
+        "dem_votes": 3114,
+        "rep_votes": 5680,
+        "other_votes": 0,
+        "total_votes": 8794,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2566,
+        "margin_pct": 29.178985672049123,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "87": {
+        "dem_votes": 1690,
+        "rep_votes": 5701,
+        "other_votes": 0,
+        "total_votes": 7391,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 4011,
+        "margin_pct": 54.268705181978085,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "88": {
+        "dem_votes": 986,
+        "rep_votes": 7232,
+        "other_votes": 0,
+        "total_votes": 8218,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 6246,
+        "margin_pct": 76.00389389145778,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "89": {
+        "dem_votes": 1918,
+        "rep_votes": 5796,
+        "other_votes": 0,
+        "total_votes": 7714,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3878,
+        "margin_pct": 50.27223230490018,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "90": {
+        "dem_votes": 2925,
+        "rep_votes": 4896,
+        "other_votes": 0,
+        "total_votes": 7821,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1971,
+        "margin_pct": 25.20138089758343,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "91": {
+        "dem_votes": 4650,
+        "rep_votes": 3806,
+        "other_votes": 0,
+        "total_votes": 8456,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 844,
+        "margin_pct": 9.98107852412488,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "92": {
+        "dem_votes": 2112,
+        "rep_votes": 6912,
+        "other_votes": 0,
+        "total_votes": 9024,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 4800,
+        "margin_pct": 53.191489361702125,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "93": {
+        "dem_votes": 1241,
+        "rep_votes": 4730,
+        "other_votes": 0,
+        "total_votes": 5971,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3489,
+        "margin_pct": 58.4324233796684,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "94": {
+        "dem_votes": 4980,
+        "rep_votes": 1981,
+        "other_votes": 0,
+        "total_votes": 6961,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2999,
+        "margin_pct": 43.08289038931188,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "95": {
+        "dem_votes": 1511,
+        "rep_votes": 5301,
+        "other_votes": 0,
+        "total_votes": 6812,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3790,
+        "margin_pct": 55.63711098062243,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "96": {
+        "dem_votes": 4834,
+        "rep_votes": 4354,
+        "other_votes": 0,
+        "total_votes": 9188,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 480,
+        "margin_pct": 5.22420548541576,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "97": {
+        "dem_votes": 2450,
+        "rep_votes": 5408,
+        "other_votes": 0,
+        "total_votes": 7858,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2958,
+        "margin_pct": 37.643166200050906,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "98": {
+        "dem_votes": 4306,
+        "rep_votes": 2490,
+        "other_votes": 0,
+        "total_votes": 6796,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1816,
+        "margin_pct": 26.72160094173043,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "99": {
+        "dem_votes": 2213,
+        "rep_votes": 5423,
+        "other_votes": 0,
+        "total_votes": 7636,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3210,
+        "margin_pct": 42.03771608171818,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "100": {
+        "dem_votes": 2060,
+        "rep_votes": 4619,
+        "other_votes": 0,
+        "total_votes": 6679,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2559,
+        "margin_pct": 38.31411888007187,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "101": {
+        "dem_votes": 1791,
+        "rep_votes": 4463,
+        "other_votes": 0,
+        "total_votes": 6254,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2672,
+        "margin_pct": 42.724656220019185,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "102": {
+        "dem_votes": 2070,
+        "rep_votes": 2700,
+        "other_votes": 0,
+        "total_votes": 4770,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 630,
+        "margin_pct": 13.20754716981132,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "103": {
+        "dem_votes": 3733,
+        "rep_votes": 1423,
+        "other_votes": 0,
+        "total_votes": 5156,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2310,
+        "margin_pct": 44.80217222653219,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "104": {
+        "dem_votes": 1358,
+        "rep_votes": 5532,
+        "other_votes": 0,
+        "total_votes": 6890,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 4174,
+        "margin_pct": 60.58055152394775,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "105": {
+        "dem_votes": 1323,
+        "rep_votes": 5274,
+        "other_votes": 0,
+        "total_votes": 6597,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3951,
+        "margin_pct": 59.89085948158254,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "106": {
+        "dem_votes": 1171,
+        "rep_votes": 3956,
+        "other_votes": 0,
+        "total_votes": 5127,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2785,
+        "margin_pct": 54.320265262336655,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "107": {
+        "dem_votes": 945,
+        "rep_votes": 4747,
+        "other_votes": 0,
+        "total_votes": 5692,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 3802,
+        "margin_pct": 66.79550245959241,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "108": {
+        "dem_votes": 1008,
+        "rep_votes": 3441,
+        "other_votes": 0,
+        "total_votes": 4449,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2433,
+        "margin_pct": 54.68644639244774,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "109": {
+        "dem_votes": 495,
+        "rep_votes": 4776,
+        "other_votes": 0,
+        "total_votes": 5271,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 4281,
+        "margin_pct": 81.21798520204895,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "110": {
+        "dem_votes": 3188,
+        "rep_votes": 1338,
+        "other_votes": 0,
+        "total_votes": 4526,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1850,
+        "margin_pct": 40.874944763588154,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "111": {
+        "dem_votes": 1142,
+        "rep_votes": 3591,
+        "other_votes": 0,
+        "total_votes": 4733,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2449,
+        "margin_pct": 51.74308049862666,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "112": {
+        "dem_votes": 1578,
+        "rep_votes": 3462,
+        "other_votes": 0,
+        "total_votes": 5040,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1884,
+        "margin_pct": 37.38095238095238,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "113": {
+        "dem_votes": 1613,
+        "rep_votes": 3764,
+        "other_votes": 0,
+        "total_votes": 5377,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2151,
+        "margin_pct": 40.00371954621536,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "114": {
+        "dem_votes": 1048,
+        "rep_votes": 3195,
+        "other_votes": 0,
+        "total_votes": 4243,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2147,
+        "margin_pct": 50.600989865661084,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "115": {
+        "dem_votes": 1304,
+        "rep_votes": 1493,
+        "other_votes": 0,
+        "total_votes": 2797,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 189,
+        "margin_pct": 6.757239899892742,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "116": {
+        "dem_votes": 1398,
+        "rep_votes": 4383,
+        "other_votes": 0,
+        "total_votes": 5781,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2985,
+        "margin_pct": 51.63466528282304,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "117": {
+        "dem_votes": 1654,
+        "rep_votes": 3174,
+        "other_votes": 0,
+        "total_votes": 4828,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1520,
+        "margin_pct": 31.48301574150787,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "118": {
+        "dem_votes": 2084,
+        "rep_votes": 3645,
+        "other_votes": 0,
+        "total_votes": 5729,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1561,
+        "margin_pct": 27.247338104381218,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "119": {
+        "dem_votes": 3097,
+        "rep_votes": 806,
+        "other_votes": 0,
+        "total_votes": 3903,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2291,
+        "margin_pct": 58.698437099666926,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "120": {
+        "dem_votes": 1703,
+        "rep_votes": 4007,
+        "other_votes": 0,
+        "total_votes": 5710,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 2304,
+        "margin_pct": 40.350262697022764,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "121": {
+        "dem_votes": 2156,
+        "rep_votes": 4116,
+        "other_votes": 0,
+        "total_votes": 6272,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1960,
+        "margin_pct": 31.25,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "122": {
+        "dem_votes": 1568,
+        "rep_votes": 3494,
+        "other_votes": 0,
+        "total_votes": 5062,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 1926,
+        "margin_pct": 38.04820229158435,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "RDH election-year precincts, weighted to 2020 Census VTDs",
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1829,
+    "district_lines_year": 2022
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "files": [
+    {
+      "year": 2008,
+      "contest_type": "president",
+      "file": "president_2008.json",
+      "rows": 1159
+    },
+    {
+      "year": 2008,
+      "contest_type": "us_house",
+      "file": "us_house_2008.json",
+      "rows": 1159
+    },
+    {
+      "year": 2008,
+      "contest_type": "us_senate",
+      "file": "us_senate_2008.json",
+      "rows": 1159
+    },
+    {
+      "year": 2010,
+      "contest_type": "us_house",
+      "file": "us_house_2010.json",
+      "rows": 1368
+    },
+    {
+      "year": 2011,
+      "contest_type": "agriculture_commissioner",
+      "file": "agriculture_commissioner_2011.json",
+      "rows": 1388
+    },
+    {
+      "year": 2011,
+      "contest_type": "attorney_general",
+      "file": "attorney_general_2011.json",
+      "rows": 1388
+    },
+    {
+      "year": 2011,
+      "contest_type": "auditor",
+      "file": "auditor_2011.json",
+      "rows": 1388
+    },
+    {
+      "year": 2011,
+      "contest_type": "governor",
+      "file": "governor_2011.json",
+      "rows": 1388
+    },
+    {
+      "year": 2011,
+      "contest_type": "insurance_commissioner",
+      "file": "insurance_commissioner_2011.json",
+      "rows": 1388
+    },
+    {
+      "year": 2011,
+      "contest_type": "lieutenant_governor",
+      "file": "lieutenant_governor_2011.json",
+      "rows": 1388
+    },
+    {
+      "year": 2011,
+      "contest_type": "secretary_of_state",
+      "file": "secretary_of_state_2011.json",
+      "rows": 1388
+    },
+    {
+      "year": 2011,
+      "contest_type": "treasurer",
+      "file": "treasurer_2011.json",
+      "rows": 1388
+    },
+    {
+      "year": 2012,
+      "contest_type": "president",
+      "file": "president_2012.json",
+      "rows": 1464
+    },
+    {
+      "year": 2012,
+      "contest_type": "us_house",
+      "file": "us_house_2012.json",
+      "rows": 1464
+    },
+    {
+      "year": 2012,
+      "contest_type": "us_senate",
+      "file": "us_senate_2012.json",
+      "rows": 1464
+    },
+    {
+      "year": 2014,
+      "contest_type": "us_house",
+      "file": "us_house_2014.json",
+      "rows": 1237
+    },
+    {
+      "year": 2014,
+      "contest_type": "us_senate",
+      "file": "us_senate_2014.json",
+      "rows": 479
+    },
+    {
+      "year": 2015,
+      "contest_type": "agriculture_commissioner",
+      "file": "agriculture_commissioner_2015.json",
+      "rows": 1264
+    },
+    {
+      "year": 2015,
+      "contest_type": "attorney_general",
+      "file": "attorney_general_2015.json",
+      "rows": 1261
+    },
+    {
+      "year": 2015,
+      "contest_type": "auditor",
+      "file": "auditor_2015.json",
+      "rows": 1261
+    },
+    {
+      "year": 2015,
+      "contest_type": "governor",
+      "file": "governor_2015.json",
+      "rows": 1261
+    },
+    {
+      "year": 2015,
+      "contest_type": "insurance_commissioner",
+      "file": "insurance_commissioner_2015.json",
+      "rows": 1243
+    },
+    {
+      "year": 2015,
+      "contest_type": "lieutenant_governor",
+      "file": "lieutenant_governor_2015.json",
+      "rows": 1261
+    },
+    {
+      "year": 2015,
+      "contest_type": "secretary_of_state",
+      "file": "secretary_of_state_2015.json",
+      "rows": 1261
+    },
+    {
+      "year": 2015,
+      "contest_type": "treasurer",
+      "file": "treasurer_2015.json",
+      "rows": 1264
+    },
+    {
+      "year": 2016,
+      "contest_type": "president",
+      "file": "president_2016.json",
+      "rows": 1831
+    },
+    {
+      "year": 2016,
+      "contest_type": "us_house",
+      "file": "us_house_2016.json",
+      "rows": 957
+    },
+    {
+      "year": 2018,
+      "contest_type": "us_house",
+      "file": "us_house_2018.json",
+      "rows": 1816
+    },
+    {
+      "year": 2018,
+      "contest_type": "us_senate",
+      "file": "us_senate_2018.json",
+      "rows": 1831
+    },
+    {
+      "year": 2019,
+      "contest_type": "agriculture_commissioner",
+      "file": "agriculture_commissioner_2019.json",
+      "rows": 1831
+    },
+    {
+      "year": 2019,
+      "contest_type": "attorney_general",
+      "file": "attorney_general_2019.json",
+      "rows": 1831
+    },
+    {
+      "year": 2019,
+      "contest_type": "auditor",
+      "file": "auditor_2019.json",
+      "rows": 1831
+    },
+    {
+      "year": 2019,
+      "contest_type": "governor",
+      "file": "governor_2019.json",
+      "rows": 1831
+    },
+    {
+      "year": 2019,
+      "contest_type": "insurance_commissioner",
+      "file": "insurance_commissioner_2019.json",
+      "rows": 1831
+    },
+    {
+      "year": 2019,
+      "contest_type": "lieutenant_governor",
+      "file": "lieutenant_governor_2019.json",
+      "rows": 1831
+    },
+    {
+      "year": 2019,
+      "contest_type": "secretary_of_state",
+      "file": "secretary_of_state_2019.json",
+      "rows": 1831
+    },
+    {
+      "year": 2019,
+      "contest_type": "treasurer",
+      "file": "treasurer_2019.json",
+      "rows": 1831
+    },
+    {
+      "year": 2020,
+      "contest_type": "president",
+      "file": "president_2020.json",
+      "rows": 1831
+    },
+    {
+      "year": 2020,
+      "contest_type": "us_house",
+      "file": "us_house_2020.json",
+      "rows": 1827
+    },
+    {
+      "year": 2020,
+      "contest_type": "us_senate",
+      "file": "us_senate_2020.json",
+      "rows": 1831
+    },
+    {
+      "year": 2022,
+      "contest_type": "us_house",
+      "file": "us_house_2022.json",
+      "rows": 1326
+    },
+    {
+      "year": 2023,
+      "contest_type": "agriculture_commissioner",
+      "file": "agriculture_commissioner_2023.json",
+      "rows": 1829
+    },
+    {
+      "year": 2023,
+      "contest_type": "attorney_general",
+      "file": "attorney_general_2023.json",
+      "rows": 1829
+    },
+    {
+      "year": 2023,
+      "contest_type": "auditor",
+      "file": "auditor_2023.json",
+      "rows": 1829
+    },
+    {
+      "year": 2023,
+      "contest_type": "governor",
+      "file": "governor_2023.json",
+      "rows": 1829
+    },
+    {
+      "year": 2023,
+      "contest_type": "insurance_commissioner",
+      "file": "insurance_commissioner_2023.json",
+      "rows": 1829
+    },
+    {
+      "year": 2023,
+      "contest_type": "lieutenant_governor",
+      "file": "lieutenant_governor_2023.json",
+      "rows": 1829
+    },
+    {
+      "year": 2023,
+      "contest_type": "secretary_of_state",
+      "file": "secretary_of_state_2023.json",
+      "rows": 1829
+    },
+    {
+      "year": 2023,
+      "contest_type": "treasurer",
+      "file": "treasurer_2023.json",
+      "rows": 1829
+    },
+    {
+      "year": 2024,
+      "contest_type": "president",
+      "file": "president_2024.json",
+      "rows": 1829
+    },
+    {
+      "year": 2024,
+      "contest_type": "us_house",
+      "file": "us_house_2024.json",
+      "rows": 1829
+    },
+    {
+      "year": 2024,
+      "contest_type": "us_senate",
+      "file": "us_senate_2024.json",
+      "rows": 1829
+    },
+    {
+      "year": 2026,
+      "contest_type": "us_house",
+      "file": "us_house_2026.json",
+      "rows": 1829
+    },
+    {
+      "year": 2026,
+      "contest_type": "us_senate",
+      "file": "us_senate_2026.json",
+      "rows": 1829
+    }
+  ]
+}

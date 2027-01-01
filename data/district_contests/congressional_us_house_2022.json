@@ -1,0 +1,69 @@
+{
+  "year": 2022,
+  "scope": "congressional",
+  "contest_type": "us_house",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 45238,
+        "rep_votes": 122152,
+        "other_votes": 0,
+        "total_votes": 167390,
+        "dem_candidate": "Dianne Black",
+        "rep_candidate": "Trent Kelly",
+        "margin": 76914,
+        "margin_pct": 45.948981420634446,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 108285,
+        "rep_votes": 71884,
+        "other_votes": 78,
+        "total_votes": 180247,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Brian Flowers",
+        "margin": 36401,
+        "margin_pct": 20.195065659900028,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "3": {
+        "dem_votes": 54803,
+        "rep_votes": 132481,
+        "other_votes": 62,
+        "total_votes": 187346,
+        "dem_candidate": "Shuwaski A. Young",
+        "rep_candidate": "Michael Guest",
+        "margin": 77678,
+        "margin_pct": 41.46232105302489,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 42876,
+        "rep_votes": 127813,
+        "other_votes": 3569,
+        "total_votes": 174258,
+        "dem_candidate": "Johnny L. DuPree",
+        "rep_candidate": "Mike Ezell",
+        "margin": 84937,
+        "margin_pct": 48.742095054459476,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi reported district results",
+    "district_lines_year": 2022
+  }
+}

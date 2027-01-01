@@ -1,0 +1,72 @@
+{
+  "year": 2008,
+  "scope": "congressional",
+  "contest_type": "us_senate",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 67166,
+        "rep_votes": 138676,
+        "other_votes": 0,
+        "total_votes": 205842,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 71510,
+        "margin_pct": 34.74023765800954,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "2": {
+        "dem_votes": 133615,
+        "rep_votes": 102827,
+        "other_votes": 0,
+        "total_votes": 236442,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 30788,
+        "margin_pct": 13.021375220984426,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "3": {
+        "dem_votes": 58154,
+        "rep_votes": 140056,
+        "other_votes": 0,
+        "total_votes": 198210,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 81902,
+        "margin_pct": 41.32082135109228,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 38003,
+        "rep_votes": 121159,
+        "other_votes": 0,
+        "total_votes": 159162,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 83156,
+        "margin_pct": 52.24613915381813,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "match_coverage_pct": 72.54964757457456,
+    "matched_precinct_keys": 1159,
+    "district_lines_year": 2022
+  }
+}

@@ -1,0 +1,5407 @@
+{
+  "version": 1,
+  "generated_from": [
+    "data/crosswalks/election_precinct_to_vtd20.csv"
+  ],
+  "counties": {
+    "ADAMS": {
+      "AIRPORT": [
+        "000502"
+      ],
+      "BEAU PRE": [
+        "000203"
+      ],
+      "BELLEMONT": [
+        "000103"
+      ],
+      "CARPENTER": [
+        "000404"
+      ],
+      "CONCORD": [
+        "000301"
+      ],
+      "COURTHOUSE": [
+        "000101"
+      ],
+      "DIST 1, BELLEMONT": [
+        "000103"
+      ],
+      "DIST 1, COURTHOUSE": [
+        "000101"
+      ],
+      "DIST 2, BEAU PRE": [
+        "000203"
+      ],
+      "DIST 2, DUNCAN PARK": [
+        "000202"
+      ],
+      "DIST 2, KINGSTON": [
+        "000204"
+      ],
+      "DIST 2, LIBERTY PARK": [
+        "000201"
+      ],
+      "DIST 3, CONCORD": [
+        "000301"
+      ],
+      "DIST 3, PALESTINE": [
+        "000304"
+      ],
+      "DIST 4, CARPENTER": [
+        "000404"
+      ],
+      "DIST 4, MORGANTOWN": [
+        "000405"
+      ],
+      "DIST 4, NORTHSIDE": [
+        "000401"
+      ],
+      "DIST 4, PINE RIDGE": [
+        "000403"
+      ],
+      "DIST 5, AIRPORT": [
+        "000502"
+      ],
+      "DIST 5, FOSTER MOUND": [
+        "000501"
+      ],
+      "DIST. 1 COURTHOUSE PRECINCT": [
+        "000101"
+      ],
+      "DIST. 1, BELLEMONT": [
+        "000103"
+      ],
+      "DIST. 1, BELLEMONT PRECINCT": [
+        "000103"
+      ],
+      "DIST. 1, BELMONT": [
+        "000103"
+      ],
+      "DIST. 1, BY-PASS FIRE": [
+        "000102"
+      ],
+      "DIST. 1, BY-PASS FIRE PRECINCT": [
+        "000102"
+      ],
+      "DIST. 1, COURTHOUSE": [
+        "000101"
+      ],
+      "DIST. 1, COURTHOUSE PRECINCT": [
+        "000101"
+      ],
+      "DIST. 2, BEAU PRE": [
+        "000203"
+      ],
+      "DIST. 2, BEAU PRE PRECINCT": [
+        "000203"
+      ],
+      "DIST. 2, KINGSTON": [
+        "000204"
+      ],
+      "DIST. 2, KINGSTON PRECINCT": [
+        "000204"
+      ],
+      "DIST. 2, LIBERTY PARK": [
+        "000201"
+      ],
+      "DIST. 2, LIBERTY PARK PRECINCT": [
+        "000201"
+      ],
+      "DIST. 3, MARYLAND HGTS": [
+        "000303"
+      ],
+      "DIST. 3, MARYLAND HGTS.": [
+        "000303"
+      ],
+      "DIST. 3, MARYLAND HGTS. PRECINCT": [
+        "000303"
+      ],
+      "DIST. 3, NPS MULTI PURPOSE BLDG": [
+        "000302"
+      ],
+      "DIST. 3, NPS MULTI PURPOSE BLDG.": [
+        "000302"
+      ],
+      "DIST. 4, CARPENTER": [
+        "000404"
+      ],
+      "DIST. 4, CARPENTER PRECINCT": [
+        "000404"
+      ],
+      "DIST. 4, PINE RIDGE": [
+        "000403"
+      ],
+      "DIST. 4, PINE RIDGE PRECINCT": [
+        "000403"
+      ],
+      "DIST. 5, AIRPORT": [
+        "000502"
+      ],
+      "DIST. 5, AIRPORT PRECINCT": [
+        "000502"
+      ],
+      "DIST. 5, FOSTER MOUND": [
+        "000501"
+      ],
+      "DIST. 5, FOSTER MOUND PRECINCT": [
+        "000501"
+      ],
+      "DIST. 5, FOSTER MOUNT PRECINCT": [
+        "000501"
+      ],
+      "DIST. 5, OAKLAND": [
+        "000503"
+      ],
+      "DIST. 5, OAKLAND PRECINCT": [
+        "000503"
+      ],
+      "DUNCAN PARK": [
+        "000202"
+      ],
+      "FOSTER MOUND": [
+        "000501"
+      ],
+      "KINGSTON": [
+        "000204"
+      ],
+      "LIBERTY PARK": [
+        "000201"
+      ],
+      "MARYLAND": [
+        "000303"
+      ],
+      "MORGANTOWN": [
+        "000405"
+      ],
+      "NORTHSIDE": [
+        "000401"
+      ],
+      "OAKLAND": [
+        "000503"
+      ],
+      "PALESTINE": [
+        "000304"
+      ],
+      "PINE RIDGE": [
+        "000403"
+      ],
+      "WASHINGTON": [
+        "000504"
+      ]
+    },
+    "ALCORN": {
+      "BETHEL": [
+        "000503"
+      ],
+      "COLLEGE HILL": [
+        "000401"
+      ],
+      "EAST CORINTH": [
+        "000504"
+      ],
+      "EAST THIRD STREET": [
+        "000204"
+      ],
+      "GLEN": [
+        "000202"
+      ],
+      "PINECREST": [
+        "000204"
+      ],
+      "RIENZI": [
+        "000303"
+      ],
+      "SHADY GROVE": [
+        "000016"
+      ],
+      "UNION CENTER": [
+        "000502"
+      ],
+      "WENASOGA": [
+        "000103"
+      ]
+    },
+    "AMITE": {
+      "BERWICK": [
+        "000202"
+      ],
+      "CROSBY PUBLIC LIBRARY": [
+        "000301"
+      ],
+      "EAST FORK": [
+        "000401"
+      ],
+      "HOMOCHITTO": [
+        "000303"
+      ],
+      "NEW ZION": [
+        "000103"
+      ],
+      "RICEVILLE": [
+        "000501"
+      ],
+      "SMITHDALE": [
+        "000403"
+      ],
+      "TANGIPAHOA": [
+        "000404"
+      ],
+      "WALLS": [
+        "000504"
+      ],
+      "ZION HILL": [
+        "000104"
+      ]
+    },
+    "ATTALA": {
+      "APONAUG": [
+        "000306"
+      ],
+      "CARMACK": [
+        "000301"
+      ],
+      "NEW PORT": [
+        "000402"
+      ],
+      "NORTH EAST": [
+        "000204"
+      ],
+      "SOUTH WEST": [
+        "000404"
+      ],
+      "WILLIAMSVILLE": [
+        "000102"
+      ]
+    },
+    "BENTON": {
+      "ASHLAND DISTRICT 3": [
+        "000103"
+      ],
+      "ASHLAND PRECINCT DISTRICT 3": [
+        "000103"
+      ],
+      "CANAAN DISTRICT 1": [
+        "000102"
+      ],
+      "CANAAN PRECINCT DISTRICT 1": [
+        "000102"
+      ],
+      "FLOYD DISTRICT 4": [
+        "000104"
+      ],
+      "FLOYD PRECINCT DIST 4": [
+        "000104"
+      ],
+      "FLOYD PRECINCT DISTRICT 4": [
+        "000104"
+      ],
+      "HICKORY FLAT DISTRICT 5": [
+        "000105"
+      ],
+      "HICKORY FLAT PREC DIST 5": [
+        "000105"
+      ],
+      "LAMAR DISTRICT 2": [
+        "000101"
+      ],
+      "LAMAR PRECINCT DISTRICT 2": [
+        "000101"
+      ]
+    },
+    "BOLIVAR": {
+      "BENOIT": [
+        "000104"
+      ],
+      "BEULAH": [
+        "000109"
+      ],
+      "BOYLE": [
+        "000501"
+      ],
+      "CHOCTAW": [
+        "000504"
+      ],
+      "CLEVELAND COURTHOUSE": [
+        "000406"
+      ],
+      "DISTRICT 3 ROAD BARN": [
+        "000302"
+      ],
+      "DUNCAN- ALLIGATOR": [
+        "000301"
+      ],
+      "DUNCAN-ALLIGATOR": [
+        "000301"
+      ],
+      "EAST ROSEDALE": [
+        "000107"
+      ],
+      "GUNNISON": [
+        "000101"
+      ],
+      "LONGSHOT": [
+        "000110"
+      ],
+      "MERIGOLD": [
+        "000401"
+      ],
+      "MORRISON CHAPEL CHURCH": [
+        "000204"
+      ],
+      "PACE": [
+        "000103"
+      ],
+      "SCOTT": [
+        "000105"
+      ],
+      "SHAW": [
+        "000503"
+      ],
+      "SHELBY": [
+        "000302"
+      ],
+      "SHELBY PRECINCT": [
+        "000302"
+      ],
+      "SKENE": [
+        "000502"
+      ],
+      "STRINGTOWN": [
+        "000106"
+      ],
+      "WEST CENTRAL CLEVELAND": [
+        "000203"
+      ],
+      "WEST CLEVELAND": [
+        "000204"
+      ]
+    },
+    "CALHOUN": {
+      "BANNER": [
+        "000001"
+      ],
+      "BANNER #3": [
+        "000001"
+      ],
+      "BRUCE # 3": [
+        "000002"
+      ],
+      "BRUCE #3": [
+        "000002"
+      ],
+      "CALHOUN CITY # 1": [
+        "000005"
+      ],
+      "CALHOUN CITY #1": [
+        "000005"
+      ],
+      "CALHOUN CITY #4": [
+        "000009"
+      ],
+      "CALHOUN CITY 4": [
+        "000009"
+      ],
+      "DERMA # 4": [
+        "000010"
+      ],
+      "DERMA # 5": [
+        "000008"
+      ],
+      "DERMA #4": [
+        "000010"
+      ],
+      "DERMA #5": [
+        "000008"
+      ],
+      "NORTHEAST CALHOUN": [
+        "000003"
+      ],
+      "NORTHEAST CALHOUN #2": [
+        "000003"
+      ],
+      "PITTSBORO # 1": [
+        "000004"
+      ],
+      "PITTSBORO # 2": [
+        "000006"
+      ],
+      "PITTSBORO #1": [
+        "000004"
+      ],
+      "PITTSBORO #2": [
+        "000006"
+      ],
+      "VARDAMAN": [
+        "000007"
+      ]
+    },
+    "CARROLL": {
+      "430 SCHOOL": [
+        "000111"
+      ],
+      "BLACK HAWK": [
+        "000110"
+      ],
+      "CALVARY": [
+        "000103"
+      ],
+      "CARROLLTON": [
+        "000106"
+      ],
+      "EAST VAIDEN": [
+        "000114"
+      ],
+      "EAST VALDEN": [
+        "000114"
+      ],
+      "FIRE TOWER": [
+        "000108"
+      ],
+      "GRAVEL HILL": [
+        "000109"
+      ],
+      "JEFFERSON": [
+        "000102"
+      ],
+      "NORTH CARROLLTON": [
+        "000104"
+      ],
+      "RAYS SHOP": [
+        "000101"
+      ],
+      "SALEM": [
+        "000112"
+      ],
+      "WEST CARROLL": [
+        "000107"
+      ],
+      "WEST VAIDEN": [
+        "000113"
+      ],
+      "WEST VALDEN": [
+        "000113"
+      ]
+    },
+    "CHICKASAW": {
+      "ANCHOR": [
+        "000113"
+      ],
+      "ANCHOR 001": [
+        "000113"
+      ],
+      "BUENA VISTA": [
+        "000108"
+      ],
+      "EAST OKOLONA": [
+        "000106"
+      ],
+      "EAST OKOLONA 004": [
+        "000106"
+      ],
+      "EGYPT": [
+        "000107"
+      ],
+      "EGYPT 003": [
+        "000107"
+      ],
+      "NORTH HOULKA": [
+        "000102"
+      ],
+      "NORTH HOULKA 005": [
+        "000102"
+      ],
+      "NORTH OKOLONA": [
+        "000104"
+      ],
+      "NORTH OKOLONA 006": [
+        "000104"
+      ],
+      "NORTHWEST HOUSTON": [
+        "000111"
+      ],
+      "PEARSALL": [
+        "000114"
+      ],
+      "PEARSALL 009": [
+        "000114"
+      ],
+      "PLEASANT GROVE THORN 008": [
+        "000112"
+      ],
+      "SOUTH HOULKA": [
+        "000101"
+      ],
+      "SOUTH HOULKA 011": [
+        "000101"
+      ],
+      "SOUTHEAST HOUSTON": [
+        "000109"
+      ],
+      "SOUTHEAST HOUSTON 010": [
+        "000109"
+      ],
+      "SPARTA": [
+        "000115"
+      ],
+      "SPARTA 012": [
+        "000115"
+      ],
+      "VAN VLEET": [
+        "000103"
+      ],
+      "WEST OKOLONA": [
+        "000105"
+      ],
+      "WEST OKOLONA 014": [
+        "000105"
+      ],
+      "WOODLAND": [
+        "000116"
+      ]
+    },
+    "CHOCTAW": {
+      "BYWY": [
+        "000010"
+      ],
+      "DISTRICT 5": [
+        "000003"
+      ],
+      "EAST WEIR": [
+        "000002"
+      ],
+      "FRENCH CAMP": [
+        "000007"
+      ],
+      "HEBRON": [
+        "000011"
+      ],
+      "KENEGO": [
+        "000008"
+      ],
+      "PANHANDLE": [
+        "000001"
+      ],
+      "SHERWOOD": [
+        "000012"
+      ],
+      "WEST WEIR": [
+        "000006"
+      ]
+    },
+    "CLAIBORNE": {
+      "COUNTY PRECINCT 1-B": [
+        "000103"
+      ],
+      "COUNTY PRECINCT 3-B": [
+        "000302"
+      ],
+      "COUNTY PRECINCT 3-C": [
+        "000301"
+      ],
+      "COUNTY PRECINCT 4-B": [
+        "000402"
+      ],
+      "COUNTY PRECINCT 4-D": [
+        "000401"
+      ],
+      "COUNTY PRECINCT 5-A": [
+        "000501"
+      ],
+      "COUNTY PRECINCT 5-B": [
+        "000502"
+      ]
+    },
+    "CLARKE": {
+      "BEAVERDAM": [
+        "000206"
+      ],
+      "CARMICHAEL": [
+        "000504"
+      ],
+      "DESOTO": [
+        "000102"
+      ],
+      "EAST QUITMAN": [
+        "000503"
+      ],
+      "ENERGY": [
+        "000402"
+      ],
+      "HARMONY DIST. 1": [
+        "000103"
+      ],
+      "HOPEWELL": [
+        "000404"
+      ],
+      "LANGSDALE": [
+        "000105"
+      ],
+      "MANASSA": [
+        "000501"
+      ],
+      "PINERIDGE": [
+        "000404"
+      ],
+      "ROLLING CREEK": [
+        "000406"
+      ],
+      "SHUBUTA": [
+        "000205"
+      ],
+      "SNELL": [
+        "000403"
+      ],
+      "SOUINLOVIE": [
+        "000305"
+      ],
+      "SOUTH QUITMAN": [
+        "000101"
+      ],
+      "SPRINGS": [
+        "000502"
+      ],
+      "STONEWALL DIST. 1": [
+        "000104"
+      ],
+      "STONEWALL DIST. 3": [
+        "000303"
+      ],
+      "UNION": [
+        "000401"
+      ]
+    },
+    "CLAY": {
+      "CAIRO": [
+        "000303"
+      ],
+      "CARADINE": [
+        "000401"
+      ],
+      "CEDAR BLUFF": [
+        "000502"
+      ],
+      "EAST-WEST POINT": [
+        "000203"
+      ],
+      "PHEBA": [
+        "000503"
+      ],
+      "PINE BLUFF": [
+        "000504"
+      ],
+      "SILOAM": [
+        "000301"
+      ],
+      "SOUTH-WEST POINT": [
+        "000501"
+      ],
+      "TIBBEE": [
+        "000202"
+      ],
+      "UNION STAR": [
+        "000201"
+      ],
+      "VINTON": [
+        "000101"
+      ]
+    },
+    "COAHOMA": {
+      "BOBO": [
+        "000012"
+      ],
+      "CAGIE CROSSING": [
+        "000016"
+      ],
+      "CAGLE CROSSING": [
+        "000016"
+      ],
+      "CLARKSDALE # 4 NORTH": [
+        "000019"
+      ],
+      "CLARKSDALE #4 NORTH": [
+        "000019"
+      ],
+      "CLARKSDALE COURTHOUSE": [
+        "000018"
+      ],
+      "FRIARS POINT": [
+        "000003"
+      ],
+      "JONESTOWN": [
+        "000004"
+      ],
+      "LULA": [
+        "000001"
+      ],
+      "SHERARD": [
+        "000006"
+      ]
+    },
+    "COPIAH": {
+      "CANTERPOINT": [
+        "000302"
+      ],
+      "CARPENTER": [
+        "000401"
+      ],
+      "CRYSTAL SPRINGS EAST": [
+        "000501"
+      ],
+      "GALLMAN": [
+        "000101"
+      ],
+      "GEORGETOWN NORTH": [
+        "000103"
+      ],
+      "HAZLEHURST EAST": [
+        "000104"
+      ],
+      "HAZLEHURST NORTH": [
+        "000304"
+      ],
+      "HAZLEHURST SOUTH": [
+        "000206"
+      ],
+      "SHADY GROVE": [
+        "000205"
+      ],
+      "STRONGHOPE UNION": [
+        "000202"
+      ]
+    },
+    "COVINGTON": {
+      "DRY CREEK": [
+        "000009"
+      ],
+      "LONE STAR /BLACK JACK": [
+        "000010"
+      ],
+      "LONE STAR/BLACK JACK": [
+        "000010"
+      ],
+      "MT OLIVE": [
+        "000011"
+      ],
+      "OKAHAY": [
+        "000015"
+      ],
+      "ROCK HILL": [
+        "000012"
+      ],
+      "SOUTH COLLINS": [
+        "000006"
+      ],
+      "STATION CREEK": [
+        "000016"
+      ],
+      "STRAHAN": [
+        "000002"
+      ],
+      "WILLIAMSBURG": [
+        "000008"
+      ],
+      "YAWN": [
+        "000013"
+      ]
+    },
+    "DESOTO": {
+      "BAKER'S CHAPEL": [
+        "000511"
+      ],
+      "BEAKER'S CHAPEL": [
+        "000511"
+      ],
+      "BRIDGESTOWN": [
+        "000503"
+      ],
+      "BRIDGETOWN": [
+        "000503"
+      ],
+      "CHERRY VALLEY": [
+        "000301"
+      ],
+      "CHURCH ROAD BAPTIST": [
+        "000403"
+      ],
+      "COLONIAL HILLS": [
+        "000301"
+      ],
+      "COLONIAL HILLS HERNANDO": [
+        "000506"
+      ],
+      "CUMBERLAND": [
+        "000109"
+      ],
+      "ELMONE": [
+        "000207"
+      ],
+      "EUDORA": [
+        "000406"
+      ],
+      "FIRST PRESBYTERIAN CHURCH": [
+        "000506"
+      ],
+      "HACKS CROSS ROAD": [
+        "000107"
+      ],
+      "HERNANDO CENTRAL": [
+        "000510"
+      ],
+      "HERNANDO EAST": [
+        "000506"
+      ],
+      "HERNANDO WEST": [
+        "000507"
+      ],
+      "HOPE CHAPEL": [
+        "000109"
+      ],
+      "HORN LAKE CENTRAL": [
+        "000408"
+      ],
+      "HORN LAKE EAST": [
+        "000402"
+      ],
+      "HORN LAKE HIGH SCHOOL": [
+        "000403"
+      ],
+      "HORN LAKE NORTH": [
+        "000307"
+      ],
+      "HORN LAKE SOUTH": [
+        "000403"
+      ],
+      "HORN LAKE WEST": [
+        "000304"
+      ],
+      "INGRAMS MILL": [
+        "000101"
+      ],
+      "LAKE CORMORANT": [
+        "000306"
+      ],
+      "LEWISBURG WEST": [
+        "000505"
+      ],
+      "LOVE": [
+        "000508"
+      ],
+      "NESBIT EAST": [
+        "000502"
+      ],
+      "NESBIT WEST": [
+        "000405"
+      ],
+      "NORTHWEST COMMUNITY COLLEGE": [
+        "000404"
+      ],
+      "OLIVE BRANCH EAST": [
+        "000110"
+      ],
+      "OLIVE BRANCH NORTH": [
+        "000106"
+      ],
+      "OLIVE BRANCH SOUTH": [
+        "000105"
+      ],
+      "OLIVE BRANCH WEST": [
+        "000108"
+      ],
+      "PLEASANT HILL SOUTH": [
+        "000505"
+      ],
+      "PLUM POINT": [
+        "000205"
+      ],
+      "SOUTHAVEN NORTH": [
+        "000203"
+      ],
+      "SOUTHAVEN SOUTH": [
+        "000401"
+      ],
+      "SOUTHAVEN WEST": [
+        "000302"
+      ],
+      "SOUTHHAVEN NORTH": [
+        "000203"
+      ],
+      "SOUTHHAVEN SOUTH": [
+        "000401"
+      ],
+      "SOUTHHAVEN WEST": [
+        "000302"
+      ],
+      "SOUTHPOINT CHURCH": [
+        "000302"
+      ],
+      "THE WELL AT LEWISBURG": [
+        "000505"
+      ],
+      "WALLS": [
+        "000305"
+      ]
+    },
+    "FORREST": {
+      "BAR MAC": [
+        "000301"
+      ],
+      "BROOKLYN": [
+        "000501"
+      ],
+      "BURGER CENTER": [
+        "000206"
+      ],
+      "CAMES": [
+        "000502"
+      ],
+      "CARNES": [
+        "000502"
+      ],
+      "DANTZLER": [
+        "000109"
+      ],
+      "DIXE PINE CENTRAL": [
+        "000409"
+      ],
+      "DIXIE": [
+        "000107"
+      ],
+      "DIXIE PINE CENTRAL": [
+        "000409"
+      ],
+      "EAST PETAL": [
+        "000305"
+      ],
+      "EATONVILLE": [
+        "000202"
+      ],
+      "EUREKA SCHOOL": [
+        "000206"
+      ],
+      "GLENDALE": [
+        "000203"
+      ],
+      "HATTIESBURG CULTURAL CENTER": [
+        "000205"
+      ],
+      "HIGHLAND PARK": [
+        "000504"
+      ],
+      "LEEVILLE": [
+        "000302"
+      ],
+      "MAXIE": [
+        "000503"
+      ],
+      "MCLAURIN": [
+        "000402"
+      ],
+      "RAWIS SPRINGS": [
+        "000201"
+      ],
+      "RAWLS SPRINGS": [
+        "000201"
+      ],
+      "RICHBURG": [
+        "000110"
+      ],
+      "ROWAN": [
+        "000406"
+      ],
+      "SALVATION ARMY": [
+        "000404"
+      ],
+      "SUNRISE": [
+        "000304"
+      ],
+      "TIMBERTON": [
+        "000101"
+      ]
+    },
+    "FRANKLIN": {
+      "ANTIOCH": [
+        "000202"
+      ],
+      "BAD BAYOU": [
+        "000501"
+      ],
+      "CAINS": [
+        "000503"
+      ],
+      "EDDICETON": [
+        "000401"
+      ],
+      "HAMBURG": [
+        "000103"
+      ],
+      "KNOXVILLE": [
+        "000101"
+      ],
+      "MCCALL": [
+        "000403"
+      ],
+      "WHITTINGTON": [
+        "000502"
+      ]
+    },
+    "GEORGE": {
+      "BASIN": [
+        "000303"
+      ],
+      "BENNDALE": [
+        "000504"
+      ],
+      "BEXLEY": [
+        "000402"
+      ],
+      "BROOME": [
+        "000505"
+      ],
+      "COURTHOUSE": [
+        "000201"
+      ],
+      "FAIRGROUNDS": [
+        "000301"
+      ],
+      "HOWELL": [
+        "000204"
+      ],
+      "MIDDLE SCHOOL": [
+        "000501"
+      ],
+      "MOVELLA": [
+        "000205"
+      ],
+      "MULTI MART": [
+        "000104"
+      ],
+      "MULTI-PURPOSE": [
+        "000301"
+      ],
+      "PINE LEVEL": [
+        "000202"
+      ],
+      "SALEM": [
+        "000404"
+      ],
+      "SHIPMAN": [
+        "000102"
+      ]
+    },
+    "GREENE": {
+      "JONATHAN": [
+        "000502"
+      ],
+      "JONES": [
+        "000302"
+      ],
+      "MAPLES": [
+        "000403"
+      ],
+      "MCLAIN": [
+        "000504"
+      ],
+      "MUTUAL RIGHTS": [
+        "000501"
+      ],
+      "PIAVE": [
+        "000303"
+      ],
+      "PLAVE": [
+        "000303"
+      ],
+      "VERNAL": [
+        "000402"
+      ],
+      "WADE": [
+        "000304"
+      ]
+    },
+    "GRENADA": {
+      "BOX 3 CITY AUDITORIUM": [
+        "000301"
+      ],
+      "BOX 5": [
+        "000501"
+      ],
+      "ELLIOTT VOL FIRE STATION": [
+        "000103"
+      ],
+      "FUTHEYVILLE 1ST PENTECOST": [
+        "000203"
+      ],
+      "GEESLIN": [
+        "000402"
+      ],
+      "GORE SPRINGS COMM CENTER": [
+        "000202"
+      ],
+      "HOLCOMB COMMUNITY CENTER": [
+        "000502"
+      ],
+      "MT. NEBO YOUNG WATER AND SEWER": [
+        "000403"
+      ],
+      "MT. NEBO YOUNG'S LANDING": [
+        "000403"
+      ],
+      "SWEETHOME HOL #2 FIRE STAT": [
+        "000104"
+      ]
+    },
+    "HANCOCK": {
+      "ANSLEY": [
+        "000003"
+      ],
+      "CITY HALL": [
+        "000009"
+      ],
+      "CLERMONT HARBOR": [
+        "000003"
+      ],
+      "COURTHOUSE": [
+        "000028"
+      ],
+      "DEDEAUX": [
+        "000022"
+      ],
+      "DIAMONDHEAD CENTRAL": [
+        "000018"
+      ],
+      "DIAMONDHEAD EAST": [
+        "000018"
+      ],
+      "EDWARDSVILLE": [
+        "000016"
+      ],
+      "FENTON": [
+        "000020"
+      ],
+      "GARDEN ISLE": [
+        "000012"
+      ],
+      "KILN WEST": [
+        "000014"
+      ],
+      "LAKESHORE": [
+        "000003"
+      ],
+      "NORTH BAY EAST": [
+        "000010"
+      ],
+      "NORTH BAY WEST": [
+        "000011"
+      ],
+      "PEARLINGTON": [
+        "000001"
+      ],
+      "SOUTH BAY": [
+        "000008"
+      ],
+      "WEST SHORELINE PARK": [
+        "000015"
+      ]
+    },
+    "HARRISON": {
+      "ADVANCE": [
+        "000201"
+      ],
+      "BAYOU VIEW": [
+        "000209"
+      ],
+      "BILOXI # 10": [
+        "000502"
+      ],
+      "BILOXI # 11": [
+        "000503"
+      ],
+      "BILOXI #1": [
+        "000101"
+      ],
+      "BILOXI #10": [
+        "000502"
+      ],
+      "BILOXI #11": [
+        "000503"
+      ],
+      "BILOXI #2": [
+        "000101"
+      ],
+      "BILOXI #4": [
+        "000101"
+      ],
+      "BILOXI #5": [
+        "000109"
+      ],
+      "BILOXI #6": [
+        "000109"
+      ],
+      "BILOXI #7": [
+        "000109"
+      ],
+      "BILOXI #8": [
+        "000108"
+      ],
+      "BILOXI CENTRAL": [
+        "000109"
+      ],
+      "BILOXY CENTRAL": [
+        "000109"
+      ],
+      "COUNTY FARM/GULF HAVEN": [
+        "000202"
+      ],
+      "DELISE": [
+        "000301"
+      ],
+      "DELISLE": [
+        "000301"
+      ],
+      "EAST BILOXI": [
+        "000101"
+      ],
+      "EAST HANDSBORO": [
+        "000504"
+      ],
+      "EAST LONG BEACH": [
+        "000308"
+      ],
+      "EAST MISS CITY": [
+        "000505"
+      ],
+      "EAST NORTH GULFPORT": [
+        "000407"
+      ],
+      "GULFPORT # 11": [
+        "000209"
+      ],
+      "GULFPORT # 12": [
+        "000209"
+      ],
+      "GULFPORT # 13": [
+        "000404"
+      ],
+      "GULFPORT # 14": [
+        "000405"
+      ],
+      "GULFPORT # 16": [
+        "000406"
+      ],
+      "GULFPORT # 3": [
+        "000401"
+      ],
+      "GULFPORT # 4": [
+        "000205"
+      ],
+      "GULFPORT # 5": [
+        "000206"
+      ],
+      "GULFPORT # 8": [
+        "000402"
+      ],
+      "GULFPORT #11": [
+        "000209"
+      ],
+      "GULFPORT #12": [
+        "000209"
+      ],
+      "GULFPORT #13": [
+        "000404"
+      ],
+      "GULFPORT #14": [
+        "000405"
+      ],
+      "GULFPORT #15": [
+        "000408"
+      ],
+      "GULFPORT #16": [
+        "000406"
+      ],
+      "GULFPORT #3": [
+        "000401"
+      ],
+      "GULFPORT #4": [
+        "000205"
+      ],
+      "GULFPORT #5": [
+        "000206"
+      ],
+      "GULFPORT #7": [
+        "000207"
+      ],
+      "GULFPORT #8": [
+        "000402"
+      ],
+      "GULFPORT #9": [
+        "000402"
+      ],
+      "HOWARD CREEK": [
+        "000506"
+      ],
+      "LADNER": [
+        "000305"
+      ],
+      "LONG BEACH # 1": [
+        "000310"
+      ],
+      "LONG BEACH # 2": [
+        "000308"
+      ],
+      "LONG BEACH # 3": [
+        "000308"
+      ],
+      "LONG BEACH # 4": [
+        "000310"
+      ],
+      "LONG BEACH # 6": [
+        "000312"
+      ],
+      "LONG BEACH #1": [
+        "000310"
+      ],
+      "LONG BEACH #3": [
+        "000308"
+      ],
+      "LONG BEACH #4": [
+        "000310"
+      ],
+      "LONG BEACH #5": [
+        "000311"
+      ],
+      "LONG BEACH #6": [
+        "000312"
+      ],
+      "LYMAN": [
+        "000210"
+      ],
+      "MAGNOLIA GROVE": [
+        "000408"
+      ],
+      "MAGNOLLA GROVE": [
+        "000408"
+      ],
+      "MARGARET SHERRY": [
+        "000510"
+      ],
+      "NEW HOPE": [
+        "000501"
+      ],
+      "NEW POPPS FERRY": [
+        "000115"
+      ],
+      "NORTHWOOD HILLS": [
+        "000204"
+      ],
+      "PEACE": [
+        "000508"
+      ],
+      "POPLAR HEAD": [
+        "000113"
+      ],
+      "RICEVILLE": [
+        "000212"
+      ],
+      "SAUCER": [
+        "000507"
+      ],
+      "SAUCIER": [
+        "000507"
+      ],
+      "SOUTH BEL-AIRE": [
+        "000410"
+      ],
+      "SOUTH BEL-ALRE": [
+        "000410"
+      ],
+      "STONEWALL": [
+        "000213"
+      ],
+      "VIDALIA": [
+        "000315"
+      ],
+      "VIDALLA": [
+        "000315"
+      ],
+      "VLDALLA": [
+        "000315"
+      ],
+      "W ORANGE GROVE": [
+        "000211"
+      ],
+      "W PASS CHRISTIAN": [
+        "000304"
+      ],
+      "WEST HANDSBORO": [
+        "000214"
+      ],
+      "WEST LIZANA": [
+        "000306"
+      ],
+      "WEST LONG BEACH": [
+        "000310"
+      ],
+      "WEST MISS CITY": [
+        "000207"
+      ],
+      "WEST NORTH GPT": [
+        "000411"
+      ],
+      "WEST NORTH GULFPORT": [
+        "000411"
+      ],
+      "WESTSIDE": [
+        "000303"
+      ],
+      "WHITE PLAINS": [
+        "000112"
+      ]
+    },
+    "HINDS": {
+      "B2": [
+        "000419"
+      ],
+      "BYRAM 3": [
+        "000422"
+      ],
+      "C1": [
+        "000401"
+      ],
+      "CLINTON 6": [
+        "000406"
+      ],
+      "DG": [
+        "000524"
+      ],
+      "JACKSON PREC 1": [
+        "000501"
+      ],
+      "JACKSON PREC 10": [
+        "000510"
+      ],
+      "JACKSON PREC 11": [
+        "000201"
+      ],
+      "JACKSON PREC 13": [
+        "000203"
+      ],
+      "JACKSON PREC 14": [
+        "000204"
+      ],
+      "JACKSON PREC 16": [
+        "000206"
+      ],
+      "JACKSON PREC 18": [
+        "000511"
+      ],
+      "JACKSON PREC 19": [
+        "000512"
+      ],
+      "JACKSON PREC 2": [
+        "000502"
+      ],
+      "JACKSON PREC 20": [
+        "000513"
+      ],
+      "JACKSON PREC 21": [
+        "000301"
+      ],
+      "JACKSON PREC 22": [
+        "000302"
+      ],
+      "JACKSON PREC 23": [
+        "000210"
+      ],
+      "JACKSON PREC 24": [
+        "000303"
+      ],
+      "JACKSON PREC 25": [
+        "000211"
+      ],
+      "JACKSON PREC 26": [
+        "000305"
+      ],
+      "JACKSON PREC 27": [
+        "000212"
+      ],
+      "JACKSON PREC 28": [
+        "000213"
+      ],
+      "JACKSON PREC 29": [
+        "000214"
+      ],
+      "JACKSON PREC 30": [
+        "000215"
+      ],
+      "JACKSON PREC 31": [
+        "000309"
+      ],
+      "JACKSON PREC 32": [
+        "000121"
+      ],
+      "JACKSON PREC 33": [
+        "000101"
+      ],
+      "JACKSON PREC 34": [
+        "000102"
+      ],
+      "JACKSON PREC 35": [
+        "000103"
+      ],
+      "JACKSON PREC 36": [
+        "000104"
+      ],
+      "JACKSON PREC 37": [
+        "000105"
+      ],
+      "JACKSON PREC 38": [
+        "000106"
+      ],
+      "JACKSON PREC 39": [
+        "000208"
+      ],
+      "JACKSON PREC 4": [
+        "000504"
+      ],
+      "JACKSON PREC 40": [
+        "000209"
+      ],
+      "JACKSON PREC 41": [
+        "000216"
+      ],
+      "JACKSON PREC 42": [
+        "000110"
+      ],
+      "JACKSON PREC 43": [
+        "000111"
+      ],
+      "JACKSON PREC 44": [
+        "000112"
+      ],
+      "JACKSON PREC 45": [
+        "000113"
+      ],
+      "JACKSON PREC 46": [
+        "000114"
+      ],
+      "JACKSON PREC 47": [
+        "000515"
+      ],
+      "JACKSON PREC 49": [
+        "000526"
+      ],
+      "JACKSON PREC 51": [
+        "000517"
+      ],
+      "JACKSON PREC 54": [
+        "000311"
+      ],
+      "JACKSON PREC 55": [
+        "000312"
+      ],
+      "JACKSON PREC 56": [
+        "000313"
+      ],
+      "JACKSON PREC 57": [
+        "000314"
+      ],
+      "JACKSON PREC 58": [
+        "000525"
+      ],
+      "JACKSON PREC 59": [
+        "000304"
+      ],
+      "JACKSON PREC 6": [
+        "000506"
+      ],
+      "JACKSON PREC 60": [
+        "000315"
+      ],
+      "JACKSON PREC 61": [
+        "000316"
+      ],
+      "JACKSON PREC 62": [
+        "000318"
+      ],
+      "JACKSON PREC 63": [
+        "000520"
+      ],
+      "JACKSON PREC 64": [
+        "000521"
+      ],
+      "JACKSON PREC 68": [
+        "000307"
+      ],
+      "JACKSON PREC 69": [
+        "000308"
+      ],
+      "JACKSON PREC 70": [
+        "000508"
+      ],
+      "JACKSON PREC 71": [
+        "000310"
+      ],
+      "JACKSON PREC 72": [
+        "000509"
+      ],
+      "JACKSON PREC 73": [
+        "000410"
+      ],
+      "JACKSON PREC 74": [
+        "000411"
+      ],
+      "JACKSON PREC 76": [
+        "000413"
+      ],
+      "JACKSON PREC 77": [
+        "000514"
+      ],
+      "JACKSON PREC 78": [
+        "000115"
+      ],
+      "JACKSON PREC 79": [
+        "000116"
+      ],
+      "JACKSON PREC 8": [
+        "000108"
+      ],
+      "JACKSON PREC 80": [
+        "000117"
+      ],
+      "JACKSON PREC 81": [
+        "000118"
+      ],
+      "JACKSON PREC 82": [
+        "000119"
+      ],
+      "JACKSON PREC 83": [
+        "000120"
+      ],
+      "JACKSON PREC 84": [
+        "000222"
+      ],
+      "JACKSON PREC 85": [
+        "000217"
+      ],
+      "JACKSON PREC 86": [
+        "000218"
+      ],
+      "JACKSON PREC 88": [
+        "000321"
+      ],
+      "JACKSON PREC 89": [
+        "000317"
+      ],
+      "JACKSON PREC 9": [
+        "000109"
+      ],
+      "JACKSON PREC 90": [
+        "000322"
+      ],
+      "JACKSON PREC 91": [
+        "000323"
+      ],
+      "JACKSON PREC 92": [
+        "000414"
+      ],
+      "JACKSON PREC 93": [
+        "000415"
+      ],
+      "JACKSON PREC 94": [
+        "000320"
+      ],
+      "JACKSON PREC 95": [
+        "000416"
+      ],
+      "JACKSON PREC 96": [
+        "000417"
+      ],
+      "JACKSON PREC 97": [
+        "000522"
+      ],
+      "LE": [
+        "000420"
+      ],
+      "PINEHAVEN": [
+        "000221"
+      ],
+      "PRECINCT 01": [
+        "000501"
+      ],
+      "PRECINCT 02": [
+        "000502"
+      ],
+      "PRECINCT 04": [
+        "000504"
+      ],
+      "PRECINCT 08": [
+        "000108"
+      ],
+      "PRECINCT 09": [
+        "000109"
+      ],
+      "PRECINCT 10": [
+        "000510"
+      ],
+      "PRECINCT 12": [
+        "000202"
+      ],
+      "PRECINCT 14": [
+        "000204"
+      ],
+      "PRECINCT 17": [
+        "000207"
+      ],
+      "PRECINCT 18": [
+        "000511"
+      ],
+      "PRECINCT 19": [
+        "000512"
+      ],
+      "PRECINCT 20": [
+        "000513"
+      ],
+      "PRECINCT 24": [
+        "000303"
+      ],
+      "PRECINCT 28": [
+        "000213"
+      ],
+      "PRECINCT 29": [
+        "000214"
+      ],
+      "PRECINCT 32": [
+        "000121"
+      ],
+      "PRECINCT 34": [
+        "000102"
+      ],
+      "PRECINCT 35": [
+        "000103"
+      ],
+      "PRECINCT 37": [
+        "000105"
+      ],
+      "PRECINCT 39": [
+        "000208"
+      ],
+      "PRECINCT 40": [
+        "000209"
+      ],
+      "PRECINCT 41": [
+        "000216"
+      ],
+      "PRECINCT 42": [
+        "000110"
+      ],
+      "PRECINCT 43": [
+        "000111"
+      ],
+      "PRECINCT 44": [
+        "000112"
+      ],
+      "PRECINCT 45": [
+        "000113"
+      ],
+      "PRECINCT 46": [
+        "000114"
+      ],
+      "PRECINCT 47": [
+        "000515"
+      ],
+      "PRECINCT 49": [
+        "000526"
+      ],
+      "PRECINCT 50": [
+        "000516"
+      ],
+      "PRECINCT 52": [
+        "000518"
+      ],
+      "PRECINCT 54": [
+        "000311"
+      ],
+      "PRECINCT 55": [
+        "000312"
+      ],
+      "PRECINCT 56": [
+        "000313"
+      ],
+      "PRECINCT 57": [
+        "000314"
+      ],
+      "PRECINCT 58": [
+        "000525"
+      ],
+      "PRECINCT 59": [
+        "000304"
+      ],
+      "PRECINCT 61": [
+        "000316"
+      ],
+      "PRECINCT 62": [
+        "000318"
+      ],
+      "PRECINCT 63": [
+        "000520"
+      ],
+      "PRECINCT 64": [
+        "000521"
+      ],
+      "PRECINCT 67": [
+        "000306"
+      ],
+      "PRECINCT 68": [
+        "000307"
+      ],
+      "PRECINCT 70": [
+        "000508"
+      ],
+      "PRECINCT 71": [
+        "000310"
+      ],
+      "PRECINCT 72": [
+        "000509"
+      ],
+      "PRECINCT 73": [
+        "000410"
+      ],
+      "PRECINCT 75": [
+        "000412"
+      ],
+      "PRECINCT 78": [
+        "000115"
+      ],
+      "PRECINCT 79": [
+        "000116"
+      ],
+      "PRECINCT 82": [
+        "000119"
+      ],
+      "PRECINCT 83": [
+        "000120"
+      ],
+      "PRECINCT 84": [
+        "000222"
+      ],
+      "PRECINCT 85": [
+        "000217"
+      ],
+      "PRECINCT 86": [
+        "000218"
+      ],
+      "PRECINCT 87": [
+        "000319"
+      ],
+      "PRECINCT 95": [
+        "000416"
+      ],
+      "PRECINCT 97": [
+        "000522"
+      ],
+      "R1": [
+        "000407"
+      ],
+      "RAYMOND 1": [
+        "000407"
+      ],
+      "SPRINGRIDGE": [
+        "000409"
+      ],
+      "TERRY 1": [
+        "000507"
+      ]
+    },
+    "HOLMES": {
+      "1 DURANT ST ANDERSON": [
+        "000103"
+      ],
+      "BEAT 1 LEXINGTON": [
+        "000101"
+      ],
+      "BEAT 2 WEST": [
+        "000201"
+      ],
+      "BEAT 3 COXBURG": [
+        "000301"
+      ],
+      "BEAT 3 COXBURG (A-Z)": [
+        "000301"
+      ],
+      "BEAT 3 EBENEZER": [
+        "000302"
+      ],
+      "BEAT 3 EBENEZER (A-Z)": [
+        "000302"
+      ],
+      "BEAT 3 GOODMAN": [
+        "000304"
+      ],
+      "BEAT 3 PICKENS": [
+        "000303"
+      ],
+      "BEAT 4 LEXINGTON": [
+        "000402"
+      ],
+      "BEAT 4 THORNTON": [
+        "000401"
+      ],
+      "BEAT 4 THORNTON (A-Z)": [
+        "000401"
+      ],
+      "BEAT 4 WALDEN CHAPEL": [
+        "000403"
+      ],
+      "BEAT 5 LEXINGTON": [
+        "000503"
+      ],
+      "BEAT 5 TCHULA": [
+        "000502"
+      ]
+    },
+    "HUMPHREYS": {
+      "BELZONI NORTH - 2BN 2020": [
+        "000204"
+      ],
+      "BELZONI SOUTH - 5BS 5010": [
+        "000504"
+      ],
+      "FOURMILE NORTH - 1FN 1010": [
+        "000101"
+      ],
+      "GOODEN LAKE NORTH - 2GN 2030": [
+        "000203"
+      ],
+      "ISOLA NORTH - 2IN 2010": [
+        "000201"
+      ],
+      "LAKE CITY SOUTH - 3LS 3030": [
+        "000302"
+      ],
+      "MIDNIGHT SOUTH - 5MS 5020": [
+        "000501"
+      ],
+      "PUTNAM SOUTH - 4PS 4030": [
+        "000401"
+      ],
+      "SILVER CITY SOUTH - 3SS 3020": [
+        "000301"
+      ]
+    },
+    "ISSAQUENA": {
+      "ADDIE VOTING": [
+        "000104"
+      ],
+      "ADDIE VOTING PRECINCT": [
+        "000104"
+      ],
+      "GRACE VOTING": [
+        "000105"
+      ],
+      "GRACE VOTING PRECINCT": [
+        "000105"
+      ],
+      "MAYERSVILLE COURTHOUSE": [
+        "000103"
+      ],
+      "TALLULA COMMUNITY CENTER": [
+        "000102"
+      ],
+      "VALLEY PARK COMMUNITY CENTER": [
+        "000101"
+      ]
+    },
+    "ITAWAMBA": {
+      "AMERICAN LEGION": [
+        "000401"
+      ],
+      "ARMORY": [
+        "000502"
+      ],
+      "BANNER-PINEVILLE": [
+        "000102"
+      ],
+      "BOUNDS": [
+        "000504"
+      ],
+      "CARDSVILLE": [
+        "000307"
+      ],
+      "CAROLINA": [
+        "000305"
+      ],
+      "DORSEY": [
+        "000301"
+      ],
+      "EAST FULTON": [
+        "000502"
+      ],
+      "EVERGREEN": [
+        "000306"
+      ],
+      "FAWN GROVE": [
+        "000206"
+      ],
+      "FRIENDSHIP": [
+        "000302"
+      ],
+      "FRIENDSHIP 1D": [
+        "000302"
+      ],
+      "FRIENDSHIP 4D": [
+        "000302"
+      ],
+      "FRIENDSHIP 5D": [
+        "000302"
+      ],
+      "FRIENDSHIP-4D": [
+        "000302"
+      ],
+      "FRIENDSHIP-5D": [
+        "000302"
+      ],
+      "JAMES CREEK": [
+        "000404"
+      ],
+      "KIRKVILLE": [
+        "000202"
+      ],
+      "MANTACHIE": [
+        "000204"
+      ],
+      "MANTACHIE - 3D": [
+        "000204"
+      ],
+      "MANTACHIE 3D": [
+        "000204"
+      ],
+      "MANTACHIE-3D": [
+        "000204"
+      ],
+      "MT. GILEAD": [
+        "000504"
+      ],
+      "RATLIFF": [
+        "000203"
+      ],
+      "SALEM -COPELAND": [
+        "000101"
+      ],
+      "SALEM-COPELAND": [
+        "000101"
+      ],
+      "TREMONT": [
+        "000407"
+      ]
+    },
+    "JACKSON": {
+      "AMERICAN LEGION": [
+        "000307"
+      ],
+      "BIG POINT": [
+        "0108-1"
+      ],
+      "EASTIAWN": [
+        "000305"
+      ],
+      "GULF PARK ESTATES": [
+        "000504"
+      ],
+      "HWY 57": [
+        "000101"
+      ],
+      "JEFFERSON STREET": [
+        "000207"
+      ],
+      "LARUE": [
+        "000408"
+      ],
+      "LATIMER": [
+        "000407"
+      ],
+      "NORTH PASCAGOULA": [
+        "000309"
+      ],
+      "NORTH VANCLEAVE": [
+        "000102"
+      ],
+      "OS SENIOR CENTER": [
+        "000402"
+      ],
+      "OS SENIOR CTR": [
+        "000402"
+      ],
+      "PELICAN LANDING": [
+        "000203"
+      ],
+      "REC CENTER": [
+        "000203"
+      ],
+      "RYAN YOUTH CENTER": [
+        "000403"
+      ],
+      "ST. PAUL UNITED METHODIST CHURCH": [
+        "000205"
+      ],
+      "VILLA MARIA": [
+        "000401"
+      ],
+      "YMBC - DANTZLER": [
+        "000205"
+      ]
+    },
+    "JASPER": {
+      "BAY SPRINGS BEAT 4": [
+        "000401"
+      ],
+      "CLAIBORNE": [
+        "000502"
+      ],
+      "FELLOWSHIP": [
+        "000202"
+      ],
+      "HOLDERS": [
+        "000102"
+      ],
+      "MOSS EAST": [
+        "000105"
+      ],
+      "PHILADELPHIA": [
+        "000501"
+      ],
+      "VOSSBURG": [
+        "000206"
+      ]
+    },
+    "JEFFERSON": {
+      "CANNONSBURG": [
+        "000011"
+      ],
+      "CHAMBLISS": [
+        "000015"
+      ],
+      "FAYETTE MANOR": [
+        "000015"
+      ],
+      "HARRISON": [
+        "000004"
+      ],
+      "LORMAN": [
+        "000014"
+      ],
+      "STAMPLEY": [
+        "000005"
+      ]
+    },
+    "JEFFERSON DAVIS": {
+      "11 - GRANBY": [
+        "000011"
+      ],
+      "11-GRANBY": [
+        "000011"
+      ],
+      "BASSFIELD 31": [
+        "000031"
+      ],
+      "BASSFIELD 32": [
+        "000031"
+      ],
+      "BASSFIELD HIGHWAY 42- 31": [
+        "000031"
+      ],
+      "BASSFIELD HIGHWAY 42-31": [
+        "000031"
+      ],
+      "CLEM 41": [
+        "000041"
+      ],
+      "GOOD HOPE 33": [
+        "000033"
+      ],
+      "GOOD HOPE/MELBA 33": [
+        "000033"
+      ],
+      "GRANBY 11": [
+        "000011"
+      ],
+      "GREEN'S CREEK 23": [
+        "000023"
+      ],
+      "GWINVILLE 51": [
+        "000051"
+      ],
+      "GWINVILLE/OLD HEBRON - 51": [
+        "000051"
+      ],
+      "GWINVILLE/OLD HEBRON -51": [
+        "000051"
+      ],
+      "GWINVILLE/OLD HEBRON- 51": [
+        "000051"
+      ],
+      "HATHOM 24": [
+        "000024"
+      ],
+      "HERBON 52": [
+        "000051"
+      ],
+      "MEIBA 34": [
+        "000033"
+      ],
+      "MT CARMEL 42": [
+        "000042"
+      ],
+      "NORTH EAST PRENTISS 43": [
+        "000043"
+      ],
+      "SON'S ACADEMY 25": [
+        "000024"
+      ],
+      "SON'S ACADEMY/HATHORN 25": [
+        "000024"
+      ],
+      "SOUTH PRENTISS 12": [
+        "000013"
+      ],
+      "SOUTH PRENTISS 13": [
+        "000013"
+      ],
+      "WHITING 56": [
+        "000056"
+      ],
+      "WILLIAMSON MILL 44": [
+        "000044"
+      ]
+    },
+    "JONES": {
+      "ANTIOCH": [
+        "000310"
+      ],
+      "BRUCE": [
+        "000201"
+      ],
+      "CAMERON CENTER": [
+        "000204"
+      ],
+      "CENTERVILLE": [
+        "000203"
+      ],
+      "COUNTY BARN": [
+        "000402"
+      ],
+      "CURRIE": [
+        "000509"
+      ],
+      "HEBRON": [
+        "000206"
+      ],
+      "JOHNSON": [
+        "000403"
+      ],
+      "MATTHEWS": [
+        "000207"
+      ],
+      "MOSELLE": [
+        "000406"
+      ],
+      "OAK PARK ALUMNI BLDG": [
+        "000505"
+      ],
+      "OAK PARK SCHOOL": [
+        "000505"
+      ],
+      "OVETT": [
+        "000306"
+      ],
+      "SAND HILL": [
+        "000409"
+      ],
+      "SANDERSVILLE CIVIC CENTER": [
+        "000308"
+      ],
+      "SHELTON": [
+        "000410"
+      ],
+      "UNION": [
+        "000412"
+      ]
+    },
+    "KEMPER": {
+      "BAND BUILDING": [
+        "000201"
+      ],
+      "COURTHOUSE": [
+        "000501"
+      ],
+      "DAMASCUS": [
+        "000302"
+      ],
+      "FARMERS MARKET": [
+        "000102"
+      ],
+      "FORT STEVENS": [
+        "000303"
+      ],
+      "KELLIS STORE": [
+        "000403"
+      ],
+      "KEMPER SPRINGS": [
+        "000204"
+      ],
+      "LIBRARY": [
+        "000201"
+      ],
+      "LITTLE ROCK COMM CTR": [
+        "000301"
+      ],
+      "LITTLE ROCK COMMUNITY CENTER": [
+        "000301"
+      ],
+      "LYNVILLE": [
+        "000404"
+      ],
+      "LYNWOOD": [
+        "000302"
+      ],
+      "MOUNT NEBO": [
+        "000502"
+      ],
+      "PORTERVILLE": [
+        "000202"
+      ],
+      "SATELLITE": [
+        "000301"
+      ],
+      "SCOOBA A-L": [
+        "000101"
+      ],
+      "SCOOBA M-Z": [
+        "000101"
+      ],
+      "UPPER ELEM CAFETERIA": [
+        "000201"
+      ]
+    },
+    "LAFAYETTE": {
+      "ABBEVILLE": [
+        "000302"
+      ],
+      "AIRPORT GROCERY": [
+        "000502"
+      ],
+      "BURGESS": [
+        "000401"
+      ],
+      "COLLEGE HILL": [
+        "000303"
+      ],
+      "DENMARK-LAF SPRINGS-PINE BLUFF": [
+        "000101"
+      ],
+      "HARMONTOWN": [
+        "000301"
+      ],
+      "PHILADELPHIA": [
+        "000201"
+      ],
+      "UNION WEST 4": [
+        "000403"
+      ]
+    },
+    "LAMAR": {
+      "ARNOLD LINE": [
+        "000008"
+      ],
+      "BAXTERVILLE": [
+        "000019"
+      ],
+      "BELLEVUE": [
+        "000006"
+      ],
+      "GREENVILLE": [
+        "000022"
+      ],
+      "KINGSMILL": [
+        "000006"
+      ],
+      "LAKE SERENE": [
+        "000007"
+      ],
+      "LAMAR PARK": [
+        "000010"
+      ],
+      "LUMBERTON": [
+        "000020"
+      ],
+      "MIDWAY": [
+        "000005"
+      ],
+      "MILL CREEK": [
+        "000023"
+      ],
+      "NORTHEAST LAMAR": [
+        "000009"
+      ],
+      "OAK GROVE": [
+        "000013"
+      ],
+      "OKAHOLA": [
+        "000014"
+      ],
+      "OLOH": [
+        "000004"
+      ],
+      "PINE GROVE": [
+        "000015"
+      ],
+      "PURVIS": [
+        "000016"
+      ],
+      "RICHBURG": [
+        "000012"
+      ],
+      "ROCKY BRANCH": [
+        "000003"
+      ],
+      "SOUTH PURVIS": [
+        "000017"
+      ],
+      "SUMRALL": [
+        "000001"
+      ],
+      "WESLEY MANOR": [
+        "000011"
+      ],
+      "WESTOVER": [
+        "000024"
+      ],
+      "YAWN": [
+        "000021"
+      ]
+    },
+    "LAUDERDALE": {
+      "101-ONE": [
+        "000101"
+      ],
+      "105 - FIVE": [
+        "000102"
+      ],
+      "105-FIVE": [
+        "000102"
+      ],
+      "126 - ANDREWS CHAPEL": [
+        "000103"
+      ],
+      "126 - THE LANDING ON 39": [
+        "000103"
+      ],
+      "126-ANDREWS CHAPEL": [
+        "000103"
+      ],
+      "127- BAILEY": [
+        "000104"
+      ],
+      "127-BAILEY": [
+        "000104"
+      ],
+      "142 - MARION": [
+        "000106"
+      ],
+      "142-MARION": [
+        "000106"
+      ],
+      "146-NEW LAUDERDALE": [
+        "000107"
+      ],
+      "175 - WEST DALEWOOD": [
+        "000105"
+      ],
+      "175- WEST DALEWOOD": [
+        "000105"
+      ],
+      "175-WEST DALEWOOD": [
+        "000105"
+      ],
+      "202 - TWO": [
+        "000301"
+      ],
+      "202-TWO": [
+        "000301"
+      ],
+      "204 - FOUR": [
+        "000401"
+      ],
+      "204-FOUR": [
+        "000401"
+      ],
+      "206 - SIX": [
+        "000201"
+      ],
+      "206-SIX": [
+        "000201"
+      ],
+      "214-FOURTEEN": [
+        "000204"
+      ],
+      "235 - DALEVILLE": [
+        "000203"
+      ],
+      "235-DALEVILLE": [
+        "000203"
+      ],
+      "238 - EAST MARION": [
+        "000207"
+      ],
+      "238-EAST MARION": [
+        "000207"
+      ],
+      "240 - KEWANEE": [
+        "000208"
+      ],
+      "240-KAWANEE": [
+        "000208"
+      ],
+      "240-KEWANEE": [
+        "000208"
+      ],
+      "242 - MARION": [
+        "000106"
+      ],
+      "262 - TOOMSUBA": [
+        "000209"
+      ],
+      "262-TOOMSUBA": [
+        "000209"
+      ],
+      "281 - SOUTH RUSSELL": [
+        "000510"
+      ],
+      "282 - CENTER RIDGE": [
+        "000211"
+      ],
+      "282-CENTER RIDGE": [
+        "000211"
+      ],
+      "303-THREE": [
+        "000302"
+      ],
+      "313-THIRTEEN": [
+        "000109"
+      ],
+      "331 - COLLINSVILLE": [
+        "000304"
+      ],
+      "331-COLLINSVILLE": [
+        "000304"
+      ],
+      "343 - MARTIN": [
+        "000305"
+      ],
+      "343- MARTIN": [
+        "000305"
+      ],
+      "343-MARTIN": [
+        "000305"
+      ],
+      "348 - OBADIAH": [
+        "000308"
+      ],
+      "348-OBADIAH": [
+        "000308"
+      ],
+      "361- SUQUALENA": [
+        "000309"
+      ],
+      "361-SUQUALENA": [
+        "000309"
+      ],
+      "409 - NINE": [
+        "000402"
+      ],
+      "409-NINE": [
+        "000402"
+      ],
+      "412-TWELVE": [
+        "000405"
+      ],
+      "415- FIFTEEN": [
+        "000406"
+      ],
+      "420 - TWENTY": [
+        "000403"
+      ],
+      "455 - SAGEVILLE": [
+        "000408"
+      ],
+      "455-SAGEVILLE": [
+        "000408"
+      ],
+      "516 - SIXTEEN": [
+        "000505"
+      ],
+      "518 - EIGHTEEN": [
+        "000505"
+      ],
+      "525 - ALAMUCHA": [
+        "000202"
+      ],
+      "525-ALAMUCHA": [
+        "000202"
+      ],
+      "528 - CAUSEYVILLE": [
+        "000512"
+      ],
+      "528 -CAUSEYVILLE": [
+        "000512"
+      ],
+      "528-CAUSEYVILLE": [
+        "000512"
+      ],
+      "533 - CULPEPPER": [
+        "000507"
+      ],
+      "533-CULPEPPER": [
+        "000507"
+      ],
+      "544 - MEEHAN": [
+        "000508"
+      ],
+      "544-MEEHAN": [
+        "000508"
+      ],
+      "549 - ODOM": [
+        "000205"
+      ],
+      "549-ODOM": [
+        "000205"
+      ],
+      "560 - SOUTH NELLIEBURG": [
+        "000509"
+      ],
+      "560-SOUTH NELLIEBURG": [
+        "000509"
+      ],
+      "563 - VALLEY": [
+        "000511"
+      ],
+      "563 - WHYNOT": [
+        "000515"
+      ],
+      "563-VALLEY": [
+        "000511"
+      ],
+      "564 - VIMVILLE": [
+        "000514"
+      ],
+      "564-VIMVILLE": [
+        "000514"
+      ],
+      "565 - WHYNOT": [
+        "000515"
+      ],
+      "565-WHYNOT": [
+        "000515"
+      ],
+      "581 - SOUTH RUSSELL": [
+        "000510"
+      ],
+      "581-SOUTH RUSSELL": [
+        "000510"
+      ],
+      "583 - MT. GILEAD": [
+        "000517"
+      ]
+    },
+    "LAWRENCE": {
+      "ARMORY": [
+        "000009"
+      ],
+      "COOPERS CREEK": [
+        "000003"
+      ],
+      "COURTHOSUE A-Z": [
+        "000004"
+      ],
+      "COURTHOUSE": [
+        "000004"
+      ],
+      "EAST ARM": [
+        "000022"
+      ],
+      "JAYESS": [
+        "000007"
+      ],
+      "MONTICELLO - BEAT 5": [
+        "000008"
+      ],
+      "MONTICELLO-BEAT 5": [
+        "000008"
+      ],
+      "NOLA": [
+        "000011"
+      ],
+      "NOLA 91": [
+        "000025"
+      ],
+      "NORTH SILVER CREEK": [
+        "000017"
+      ],
+      "OAKVALE": [
+        "000013"
+      ],
+      "OMA": [
+        "000014"
+      ],
+      "PEYTON TOWN": [
+        "000015"
+      ],
+      "SOUTH SILVER CREEK": [
+        "000017"
+      ],
+      "TILTON": [
+        "000019"
+      ],
+      "WANILLA": [
+        "000021"
+      ],
+      "WANILLA 91": [
+        "000026"
+      ],
+      "WEST ARM": [
+        "000022"
+      ],
+      "WEST MONTICELLO": [
+        "000023"
+      ]
+    },
+    "LEAKE": {
+      "CONWAY": [
+        "000202"
+      ],
+      "EBENEZER": [
+        "000501"
+      ],
+      "EDINBURG": [
+        "000101"
+      ],
+      "OFAHOMA": [
+        "000304"
+      ],
+      "RENFROE": [
+        "000104"
+      ],
+      "SALEM": [
+        "000503"
+      ],
+      "SINGLETON": [
+        "000203"
+      ],
+      "SOUTH CARTHAGE": [
+        "000401"
+      ],
+      "SUNRISE": [
+        "000103"
+      ]
+    },
+    "LEE": {
+      "AUBURN": [
+        "000113"
+      ],
+      "BALDWYN": [
+        "000101"
+      ],
+      "BELDEN": [
+        "000301"
+      ],
+      "BIRMINGHAM RIDGE": [
+        "000204"
+      ],
+      "BLAIR": [
+        "000202"
+      ],
+      "CEDAR HILL": [
+        "000202"
+      ],
+      "CORRONA": [
+        "000202"
+      ],
+      "DAVIS BOX": [
+        "000204"
+      ],
+      "EAST HEIGHTS": [
+        "000108"
+      ],
+      "FLOWERDALE": [
+        "000115"
+      ],
+      "FRIENDSHIP": [
+        "000103"
+      ],
+      "GILVO - 5": [
+        "000509"
+      ],
+      "HEBRON": [
+        "000106"
+      ],
+      "KEDRON": [
+        "000507"
+      ],
+      "MOOREVILLE - 5": [
+        "000112"
+      ],
+      "OLD UNION": [
+        "000402"
+      ],
+      "PLEASANT GROVE": [
+        "000401"
+      ],
+      "PRATTS": [
+        "000102"
+      ],
+      "RICHMOND": [
+        "000506"
+      ],
+      "SHANNON": [
+        "000503"
+      ],
+      "TUPELO 3": [
+        "000201"
+      ],
+      "TUPELO 4 NORTH": [
+        "000304"
+      ],
+      "TUPELO 5": [
+        "000508"
+      ]
+    },
+    "LEFLORE": {
+      "MINTER CITY": [
+        "000004"
+      ],
+      "MONEY": [
+        "000005"
+      ],
+      "MORGAN CITY": [
+        "000006"
+      ],
+      "MVSU": [
+        "000007"
+      ],
+      "NE GWD": [
+        "000010"
+      ],
+      "NORTH ITTA BENA": [
+        "000009"
+      ],
+      "SIDON": [
+        "000013"
+      ],
+      "SOUTH GWD": [
+        "000014"
+      ],
+      "SOUTH ITTA BENA": [
+        "000015"
+      ],
+      "SOUTHEAST GWD": [
+        "000016"
+      ],
+      "SWIFTOWN": [
+        "000006"
+      ]
+    },
+    "LINCOLN": {
+      "ALEXANDER": [
+        "000101"
+      ],
+      "ALEXANDER JR HIGH": [
+        "000101"
+      ],
+      "ARLINGTON": [
+        "000403"
+      ],
+      "BIG SPRINGS": [
+        "000203"
+      ],
+      "BRIGNAL / ROGERS CIRCLE": [
+        "000207"
+      ],
+      "BRIGNAL/ROGERS CIRCLE": [
+        "000207"
+      ],
+      "CASEYVILLE": [
+        "000505"
+      ],
+      "EAST LINCOLN": [
+        "000102"
+      ],
+      "FAIR RIVER": [
+        "000104"
+      ],
+      "FORRESTRY": [
+        "000103"
+      ],
+      "GOVERNMENTAL COMPLEX": [
+        "000105"
+      ],
+      "HALBERT HEIGHTS": [
+        "000405"
+      ],
+      "JOHNSON": [
+        "000404"
+      ],
+      "JOHNSON GROVE": [
+        "000402"
+      ],
+      "LITTLE BAHALA": [
+        "000201"
+      ],
+      "NORFIELD": [
+        "000305"
+      ],
+      "OLD BROOK": [
+        "000306"
+      ],
+      "OLD RED STAR": [
+        "000501"
+      ],
+      "RUTH": [
+        "000304"
+      ],
+      "VAUGHN": [
+        "000504"
+      ],
+      "WEST LINCOLN": [
+        "000401"
+      ]
+    },
+    "LOWNDES": {
+      "AIRBASE": [
+        "000204"
+      ],
+      "ARTESIA": [
+        "000508"
+      ],
+      "BRANDON": [
+        "000202"
+      ],
+      "CALEDONIA": [
+        "000101"
+      ],
+      "CALEDONNIA": [
+        "000101"
+      ],
+      "COLEMAN": [
+        "000401"
+      ],
+      "CRAWFORD": [
+        "000404"
+      ],
+      "FIRST ASSEMBLY": [
+        "000201"
+      ],
+      "HUNT": [
+        "000502"
+      ],
+      "LION HILLS": [
+        "000201"
+      ],
+      "LONE OAK": [
+        "000106"
+      ],
+      "NATIONAL GUARD ARMORY": [
+        "000409"
+      ],
+      "NEW HOPE": [
+        "000303"
+      ],
+      "PLUM GROVE": [
+        "000403"
+      ],
+      "PROPST PARIC COMMUNITY HUT": [
+        "000502"
+      ],
+      "PROPST PARK COMMUNITY HUT": [
+        "000502"
+      ],
+      "STEENS": [
+        "000102"
+      ],
+      "TRINITY": [
+        "000301"
+      ],
+      "UNION ACADEMY": [
+        "000504"
+      ]
+    },
+    "MADISON": {
+      "CAMDEN": [
+        "000503"
+      ],
+      "CAMDEN COMMUNITY CENTER": [
+        "000503"
+      ],
+      "CAMDEN FIRE STATION": [
+        "000503"
+      ],
+      "CANTON CATHOLIC PARISH CENTER": [
+        "000505"
+      ],
+      "CANTON NATIONAL GUARD ARMORY": [
+        "000105"
+      ],
+      "CANTON PRECINCT 1": [
+        "000505"
+      ],
+      "CANTON PRECINCT 3": [
+        "000105"
+      ],
+      "CANTON PRECINCT 7": [
+        "000106"
+      ],
+      "CANTON ST. PAUL METHODIST CHURCH": [
+        "000106"
+      ],
+      "CEDAR GROVE BAPTIST": [
+        "000996"
+      ],
+      "CEDAR GROVE BAPTIST CHURCH": [
+        "000996"
+      ],
+      "COLONIAL HEIGHTS": [
+        "000304"
+      ],
+      "COLONIAL HEIGHTS BAPTIST CHURCH": [
+        "000304"
+      ],
+      "COUPARIE UNITED METHODIST CHURCH": [
+        "000502"
+      ],
+      "COUPARLE": [
+        "000502"
+      ],
+      "COUPARLE UNITED METHODIST CHURCH": [
+        "000502"
+      ],
+      "DEERFIELD GOLF CLUB": [
+        "000107"
+      ],
+      "FIRST BAPTIST CHURCH OF MADISON": [
+        "000203"
+      ],
+      "FIRST BAPTIST MADISON": [
+        "000203"
+      ],
+      "FIRST PRESBYTERIAN MADISON": [
+        "000201"
+      ],
+      "FLORA": [
+        "000403"
+      ],
+      "FRANKLIN BAPTIST CHURCH": [
+        "000401"
+      ],
+      "GLUCKSTADT @ ST JOE CATHOLIC": [
+        "000302"
+      ],
+      "GREATER MT LEVI FULL GOSPEL": [
+        "000406"
+      ],
+      "GREATER MT. LEVI FULL GOSPEL": [
+        "000406"
+      ],
+      "HIGHLAND CHAPEL": [
+        "000211"
+      ],
+      "HIGHLAND CHAPEL CHURCH": [
+        "000211"
+      ],
+      "HIGHLAND COLONY BAPTIST": [
+        "000307"
+      ],
+      "HIGHLAND COLONY BAPTIST CHURCH": [
+        "000307"
+      ],
+      "HOLMES CC WORKFORCE BLDG": [
+        "000307"
+      ],
+      "JIMMIE M GOODLOE ELEM SCHOOL": [
+        "000505"
+      ],
+      "JIMMIE M. GOODLOE ELEM SCHOOL": [
+        "000505"
+      ],
+      "LAKE CAROLINE CLUBHOUSE": [
+        "000410"
+      ],
+      "LIBERTY M. B. CHURCH": [
+        "000406"
+      ],
+      "MADISON CULTURAL CENTER": [
+        "000203"
+      ],
+      "MARK APARTMENTS": [
+        "000204"
+      ],
+      "MOUNT CHARITY": [
+        "000204"
+      ],
+      "MOUNT PLEASANT": [
+        "000302"
+      ],
+      "NEW INDUSTRIAL PARK": [
+        "000407"
+      ],
+      "NEW LIFE": [
+        "000103"
+      ],
+      "NEW LIFE BAPTIST CHURCH": [
+        "000103"
+      ],
+      "NORTHBAY": [
+        "000999"
+      ],
+      "NORTHBAY BAYVIEW CLUBHOUSE": [
+        "000999"
+      ],
+      "OLD RICE ROAD BAPTIST CHURCH": [
+        "000103"
+      ],
+      "OLD TOWN WESLEY CHURCH": [
+        "000301"
+      ],
+      "PARKWAY PENTECOSTAL CHURCH": [
+        "000211"
+      ],
+      "PILGRIM REST MB CHURCH": [
+        "000203"
+      ],
+      "PLEASANT GIFT BAPTIST": [
+        "000101"
+      ],
+      "PLEASANT GIFT BAPTIST CHURCH": [
+        "000101"
+      ],
+      "RIDGECREST BAPTIST CHURCH": [
+        "000202"
+      ],
+      "RIDGELAND PRECINCT 4": [
+        "000204"
+      ],
+      "SMITH-SCHOOL": [
+        "000401"
+      ],
+      "THE LIGHTHOUSE CHURCH": [
+        "000103"
+      ],
+      "TRACE RIDGE BAPTIST CHURCH": [
+        "000306"
+      ],
+      "VERTICAL CHURCH": [
+        "000210"
+      ],
+      "VICTORY CHRISTIAN COMMUNITY": [
+        "000202"
+      ],
+      "VIRLILIA": [
+        "000404"
+      ],
+      "WHISPER LAKE": [
+        "000308"
+      ]
+    },
+    "MARION": {
+      "BALLS MILL": [
+        "000015"
+      ],
+      "CITY HALL": [
+        "000011"
+      ],
+      "CIVIL DEFENSE": [
+        "000014"
+      ],
+      "COMMUNITY ROOM": [
+        "000002"
+      ],
+      "COURT HOUSE": [
+        "000014"
+      ],
+      "COURTHOUSE": [
+        "000014"
+      ],
+      "DARBUN": [
+        "000013"
+      ],
+      "EAST COLUMBIA": [
+        "000022"
+      ],
+      "FOXWORTH": [
+        "000008"
+      ],
+      "GOSS": [
+        "000007"
+      ],
+      "HUB": [
+        "000021"
+      ],
+      "JEFFERSON SCHOOL": [
+        "000020"
+      ],
+      "KOKOMO": [
+        "000016"
+      ],
+      "LITTLE ROCK": [
+        "000010"
+      ],
+      "MLK DR.": [
+        "000020"
+      ],
+      "MORGANTOWN": [
+        "000009"
+      ],
+      "MORRIS": [
+        "000001"
+      ],
+      "NATIONAL GUARD": [
+        "000002"
+      ],
+      "PINE BURR": [
+        "000023"
+      ],
+      "PITTMAN": [
+        "000017"
+      ],
+      "SANDY HOOK": [
+        "000018"
+      ],
+      "UNION": [
+        "000003"
+      ]
+    },
+    "MARSHALL": {
+      "1 WEST HOLLY SPRINGS": [
+        "000102"
+      ],
+      "2 BARTON": [
+        "000303"
+      ],
+      "2 BYHALIA": [
+        "000301"
+      ],
+      "2 CAYCE": [
+        "000206"
+      ],
+      "2 EARLY GROVE": [
+        "000202"
+      ],
+      "2 HADSONVILLE": [
+        "000203"
+      ],
+      "2 HUDSONVILLE": [
+        "000203"
+      ],
+      "2 MT PLEASANT": [
+        "000205"
+      ],
+      "2 NORTH CAYCE": [
+        "000206"
+      ],
+      "2 NORTH HOLLY SPRINGS": [
+        "000201"
+      ],
+      "2 SLAYDEN": [
+        "000204"
+      ],
+      "3 BARTON": [
+        "000303"
+      ],
+      "3 BYHALIA": [
+        "000301"
+      ],
+      "3 CAYCE": [
+        "000302"
+      ],
+      "4 CHUAHOMA": [
+        "000406"
+      ],
+      "4 CHULAHOMA": [
+        "000406"
+      ],
+      "4 LAWS HILL": [
+        "000407"
+      ],
+      "4 MARIANNA": [
+        "000405"
+      ],
+      "4 MARLANNA": [
+        "000405"
+      ],
+      "4 VICTORIA": [
+        "000401"
+      ],
+      "4 WALL HILL": [
+        "000404"
+      ],
+      "4 WARSAW": [
+        "000402"
+      ],
+      "4 WATSON": [
+        "000403"
+      ],
+      "5 BETHLEHEM": [
+        "000504"
+      ],
+      "5 COMERSVILLE": [
+        "000503"
+      ],
+      "5 CORNERSVILLE": [
+        "000503"
+      ],
+      "5 WATERFORD": [
+        "000505"
+      ]
+    },
+    "MONROE": {
+      "1 BIGBEE": [
+        "000108"
+      ],
+      "1 SMITHVILLE": [
+        "000102"
+      ],
+      "2 BECKER": [
+        "000204"
+      ],
+      "2 PARHAM": [
+        "000104"
+      ],
+      "2 WILLIAMS": [
+        "000103"
+      ],
+      "3 ATHENS": [
+        "000307"
+      ],
+      "3 BARTAHATCHIE": [
+        "000302"
+      ],
+      "3 HAMILTON": [
+        "000304"
+      ],
+      "4 DARRACOTT": [
+        "000402"
+      ],
+      "4 GIBSON": [
+        "000406"
+      ],
+      "5 ABERDEEN FIFTH": [
+        "000407"
+      ],
+      "5 AMORY FIFTH": [
+        "000506"
+      ],
+      "5 NETTLETON": [
+        "000503"
+      ],
+      "5 WREN": [
+        "000505"
+      ]
+    },
+    "MONTGOMERY": {
+      "ALVA": [
+        "000103"
+      ],
+      "DUCK HILL": [
+        "000201"
+      ],
+      "EAST WINONA": [
+        "000302"
+      ],
+      "KILMICHAEL": [
+        "000401"
+      ],
+      "LODI": [
+        "000303"
+      ],
+      "MT PISGAH": [
+        "000101"
+      ],
+      "MT. PISGAH": [
+        "000101"
+      ],
+      "NATIONS": [
+        "000403"
+      ],
+      "NORTH KILMICHAEL": [
+        "000304"
+      ],
+      "NORTH MT PISGAH SWEETHOME": [
+        "000103"
+      ],
+      "NORTH WINONA": [
+        "000102"
+      ],
+      "POPLAR CREEK": [
+        "000501"
+      ],
+      "SOUTH WINONA": [
+        "000502"
+      ],
+      "SOUTHEAST WINONA": [
+        "000503"
+      ],
+      "STEWART": [
+        "000402"
+      ],
+      "WEST WINONA": [
+        "000202"
+      ]
+    },
+    "NESHOBA": {
+      "ARLINGTON": [
+        "000103"
+      ],
+      "BOGUE CHITTO": [
+        "000205"
+      ],
+      "BURNSIDE": [
+        "000502"
+      ],
+      "CENTER": [
+        "000202"
+      ],
+      "COUNTRY LINE": [
+        "000303"
+      ],
+      "COUNTY LINE": [
+        "000303"
+      ],
+      "DIXON": [
+        "000403"
+      ],
+      "FAIRVIEW": [
+        "000107"
+      ],
+      "FORK": [
+        "000104"
+      ],
+      "FUSKY": [
+        "000504"
+      ],
+      "HAYS": [
+        "000406"
+      ],
+      "HERBERT": [
+        "000306"
+      ],
+      "HOUSE": [
+        "000305"
+      ],
+      "NESHOBA": [
+        "000407"
+      ],
+      "NORTH BEND": [
+        "000201"
+      ],
+      "SOUTH PHILADELPHIA": [
+        "000401"
+      ],
+      "SOUTHEAST PHILADELPHIA": [
+        "000301"
+      ],
+      "TUCKER-DISTRICT ONE": [
+        "000102"
+      ]
+    },
+    "NEWTON": {
+      "CHAPEL HILL": [
+        "000203"
+      ],
+      "CHUNKY": [
+        "000501"
+      ],
+      "CONEHATTA": [
+        "000303"
+      ],
+      "DECATUR # 1": [
+        "000102"
+      ],
+      "DECATUR # 1A": [
+        "000102"
+      ],
+      "DECATUR #1A": [
+        "000102"
+      ],
+      "DECATUR #3": [
+        "000302"
+      ],
+      "DECATUR #3 / SCANLAN": [
+        "000302"
+      ],
+      "DECATUR 2": [
+        "000203"
+      ],
+      "DUFFEE": [
+        "000202"
+      ],
+      "HAZEL": [
+        "000401"
+      ],
+      "LAWRENCE": [
+        "000401"
+      ],
+      "LITTLE ROCK": [
+        "000204"
+      ],
+      "NEWTON # 1": [
+        "000104"
+      ],
+      "NEWTON # 4": [
+        "000402"
+      ],
+      "NEWTON # 5": [
+        "000504"
+      ],
+      "NEWTON #5": [
+        "000504"
+      ],
+      "PROSPECT": [
+        "000304"
+      ],
+      "SCANIAN": [
+        "000302"
+      ],
+      "SCANLAN": [
+        "000302"
+      ],
+      "UNION # 3": [
+        "000301"
+      ],
+      "UNION #3": [
+        "000301"
+      ]
+    },
+    "NOXUBEE": {
+      "BROOKSVILLE": [
+        "000501"
+      ],
+      "CLIFTONVILLE": [
+        "000101"
+      ],
+      "DISTRICT 3 CENTRAL": [
+        "000302"
+      ],
+      "EARL NASH GYM": [
+        "000203"
+      ],
+      "MASHULAVILLE": [
+        "000401"
+      ],
+      "NOXUBEE HUMAN RESOURCE BLDG": [
+        "000203"
+      ]
+    },
+    "OKTIBBEHA": {
+      "BELL SCHOOLHOUSE": [
+        "000303"
+      ],
+      "CENTER GROVE / NORTH ADATON": [
+        "000304"
+      ],
+      "CENTER GROVE/NORTH ADATON": [
+        "000304"
+      ],
+      "CENTRAL STARKVILLE": [
+        "000501"
+      ],
+      "CRAIG SPRINGS": [
+        "000403"
+      ],
+      "CRAIG SPRINGS / SOUTH BRADLEY": [
+        "000403"
+      ],
+      "CRAIG SPRINGS /SOUTH BRADLEY": [
+        "000403"
+      ],
+      "CRAIG SPRINGS/SOUTH BRADLEY": [
+        "000403"
+      ],
+      "DOUBLE SPRINGS": [
+        "000104"
+      ],
+      "HICKORY GROVE": [
+        "000203"
+      ],
+      "HICKORY GROVE/SOUTHEAST": [
+        "000203"
+      ],
+      "MABEN": [
+        "000305"
+      ],
+      "NORTH LONGVIEW": [
+        "000103"
+      ],
+      "NORTH STARKVILLE DISTRICT 2": [
+        "000204"
+      ],
+      "NORTHEAST STARKVILLE": [
+        "000203"
+      ],
+      "OKTOC": [
+        "000504"
+      ],
+      "OSBORN": [
+        "000201"
+      ],
+      "SELF CREEK/DOUBLE SPRINGS": [
+        "000104"
+      ],
+      "SESSUMS": [
+        "000503"
+      ],
+      "SOUTH ADATON": [
+        "000102"
+      ],
+      "SOUTH LONGVIEW": [
+        "000402"
+      ],
+      "STURGIS/NORTH BRADLEY": [
+        "000405"
+      ],
+      "WEST STARKVILLE": [
+        "000101"
+      ]
+    },
+    "PANOLA": {
+      "BATESVILLE # 3": [
+        "000306"
+      ],
+      "BATESVILLE 3": [
+        "000306"
+      ],
+      "BATESVILLE FIRE STATION #1": [
+        "000503"
+      ],
+      "COLE'S POINT": [
+        "000402"
+      ],
+      "COLE'S POINT FIRE DEPT.": [
+        "000402"
+      ],
+      "COMO": [
+        "000103"
+      ],
+      "COMO LIBRARY": [
+        "000103"
+      ],
+      "COURTLAND": [
+        "000305"
+      ],
+      "COURTLAND BAPTIST CHURCH": [
+        "000305"
+      ],
+      "COURTLAND FIRE STATION": [
+        "000305"
+      ],
+      "CRENSHAW": [
+        "000202"
+      ],
+      "CRENSHAW FIRE STATION": [
+        "000202"
+      ],
+      "CRENSHAW OLD CITY HALL": [
+        "000202"
+      ],
+      "CROWDER WASTEWATER TREATMENT BUILDING": [
+        "000307"
+      ],
+      "CURTIS": [
+        "000207"
+      ],
+      "EAST BATESVILLE # 4": [
+        "000405"
+      ],
+      "EAST CROWDER": [
+        "000307"
+      ],
+      "EAST SARDIS": [
+        "000101"
+      ],
+      "ENON": [
+        "000301"
+      ],
+      "ENON WATER BUILDING": [
+        "000301"
+      ],
+      "MACEDONIA CONCORD COMMUNITY CENTER": [
+        "000207"
+      ],
+      "MACEDONIA-CONCORD COMMUNITY CENTER": [
+        "000207"
+      ],
+      "NORTH BATESVILLE # B": [
+        "000503"
+      ],
+      "NORTH SARDIS": [
+        "000101"
+      ],
+      "PLEASANT GROVE": [
+        "000203"
+      ],
+      "PLEASANT GROVE FIRE STATION": [
+        "000203"
+      ],
+      "PLEASANT MOUNT": [
+        "000105"
+      ],
+      "PLEASANT MOUNT FIRE STATION": [
+        "000105"
+      ],
+      "POPE": [
+        "000304"
+      ],
+      "POPE CITY HALL": [
+        "000304"
+      ],
+      "POPE HOSANNA CHURCH": [
+        "000304"
+      ],
+      "SOUTH SARDIS": [
+        "000204"
+      ],
+      "SOUTH SPRINGPORT": [
+        "000403"
+      ],
+      "TOCOWA": [
+        "000303"
+      ],
+      "TOCOWA COMMUNITY CENTER": [
+        "000303"
+      ],
+      "UNION FIRE STATION": [
+        "000105"
+      ],
+      "WEST SARDIS": [
+        "000101"
+      ]
+    },
+    "PEARL RIVER": {
+      "AMACKERTOWN 2": [
+        "000250"
+      ],
+      "ANCHOR LAKE/WEST UNION BEAT 5": [
+        "000527"
+      ],
+      "BYRDLINE BEAT 2": [
+        "000269"
+      ],
+      "CAESAR BEAT 3": [
+        "000321"
+      ],
+      "CARRIERE 5": [
+        "000527"
+      ],
+      "CARRIERE BEAT 3": [
+        "000520"
+      ],
+      "CEASAR 3": [
+        "000321"
+      ],
+      "CROSSROADS 2": [
+        "000240"
+      ],
+      "DERBY BT. 1": [
+        "000130"
+      ],
+      "F Z GOSS 4": [
+        "000320"
+      ],
+      "FORD'S CREEK BEAT 2": [
+        "000250"
+      ],
+      "GUMPOND BEAT 3": [
+        "000390"
+      ],
+      "GUMPOND/HICKORY GROVE 3": [
+        "000390"
+      ],
+      "HENLEYFIELD 2": [
+        "000280"
+      ],
+      "HENLEYFIELD BEAT 2": [
+        "000280"
+      ],
+      "HICKORY GROVE BEAT 3": [
+        "000390"
+      ],
+      "MCNEILL BEAT 3": [
+        "000359"
+      ],
+      "MCNEILL BEAT 5": [
+        "000527"
+      ],
+      "MILL CREEK 2": [
+        "000210"
+      ],
+      "MILL CREEK BEAT 2": [
+        "000210"
+      ],
+      "PICAYUNE 1 EASTSIDE": [
+        "000140"
+      ],
+      "PICAYUNE 4": [
+        "000407"
+      ],
+      "PICAYUNE BEAT 2": [
+        "000270"
+      ],
+      "PICAYUNE BEAT 4 WEST": [
+        "000407"
+      ],
+      "PICAYUNE BT. 1 EASTSIDE ANNEX": [
+        "000140"
+      ],
+      "PICAYUNE BT.1 EASTSIDE ANNEX": [
+        "000140"
+      ],
+      "PINE GROVE 4": [
+        "000410"
+      ],
+      "POPLARVILLE BEAT 2": [
+        "000227"
+      ],
+      "POPLARVILLE BEAT 3": [
+        "000367"
+      ],
+      "PROGRESS 3": [
+        "000350"
+      ],
+      "PROGRESS BEAT 3": [
+        "000350"
+      ],
+      "SALEM BEAT 4": [
+        "000320"
+      ],
+      "STEEP HOLLOW 3": [
+        "000340"
+      ],
+      "STEEP HOLLOW BEAT 3": [
+        "000340"
+      ],
+      "SYCAMORE 5": [
+        "000525"
+      ],
+      "SYCAMORE BEAT 5": [
+        "000525"
+      ],
+      "WHITESAND BT 1": [
+        "000110"
+      ],
+      "WHITESAND BT. 1": [
+        "000110"
+      ]
+    },
+    "PERRY": {
+      "ARLINGTON 4100": [
+        "000403"
+      ],
+      "BEAUMONT SENIOR CITIZENS 5120": [
+        "000503"
+      ],
+      "DEEP CREEK 5150": [
+        "000505"
+      ],
+      "HINTONVILLE 4090": [
+        "000402"
+      ],
+      "MCSWAIN COMMUNITY CENTER": [
+        "000404"
+      ],
+      "MIRACLE TEMPLE COGIC 1040": [
+        "000404"
+      ],
+      "NEW AUGUSTA COMMUNITY CENTER": [
+        "000101"
+      ],
+      "PROSPECT 2050": [
+        "000201"
+      ],
+      "RICHTON CITY HALL 3070": [
+        "000301"
+      ],
+      "RICHTON HOLLY STREET 3060": [
+        "000301"
+      ],
+      "THOMPSON HILL 5130": [
+        "000502"
+      ]
+    },
+    "PIKE": {
+      "(01) NEW HOPE BAPTIST CHURCH": [
+        "000101"
+      ],
+      "(02) COMMUNITY OF BELIEVERS": [
+        "000102"
+      ],
+      "(02) LEGGETT COMMUNITY": [
+        "000301"
+      ],
+      "(02) S MCCOMB BAPTIST CHURCH": [
+        "000102"
+      ],
+      "(05) AMERICAN LEG. HUT": [
+        "000402"
+      ],
+      "(05) AMERICAN LEGION HUT": [
+        "000402"
+      ],
+      "(06) S. PIKE COMM. CTR.": [
+        "000206"
+      ],
+      "(07) ALPHA CENTER": [
+        "000201"
+      ],
+      "(08) FERNWOOD BAPTIST CHURCH": [
+        "000202"
+      ],
+      "(08) FERNWOOD SCHOOL": [
+        "000202"
+      ],
+      "(09) FERNWOOD SCHOOL": [
+        "000202"
+      ],
+      "(10) BRASWELL EDUCATION COMPLEX": [
+        "000204"
+      ],
+      "(11) LEGGETT COMMUNITY": [
+        "000301"
+      ],
+      "(11) ST. JAMES MISS. BAPT. CHURCH": [
+        "000301"
+      ],
+      "(11) ST. JAMES MISS. BAPTIST CHURCH": [
+        "000301"
+      ],
+      "(13) HOLMESVILLE COMM.": [
+        "000304"
+      ],
+      "(14) CALVARY BAPTIST CHURCH": [
+        "000305"
+      ],
+      "(16) NEW HOPE BAPTIST CHURCH": [
+        "000101"
+      ],
+      "(19) PISGAH METHODIST CHURCH": [
+        "000406"
+      ],
+      "(19) SUMMIT CITY HALL": [
+        "000404"
+      ],
+      "(20) PIKE CO. NAT. BANK": [
+        "000403"
+      ],
+      "(21) OLD PROGRESS VOLUNTEER FIRE": [
+        "000501"
+      ],
+      "(21) OLD PROGRESS VOLUNTEER FIRE STATION": [
+        "000501"
+      ],
+      "(21) UNITY MISSIONARY BAPTIST CHURCH": [
+        "000501"
+      ],
+      "(22) CHURCH OF CHRIST": [
+        "000503"
+      ],
+      "(22) PISGAH METHODIST CHURCH": [
+        "000406"
+      ],
+      "(24) OUR LADY OF HOPE": [
+        "000505"
+      ],
+      "(24) ST MARY OF THE PINES": [
+        "000505"
+      ],
+      "(24) ST. MARY OF THE PINES": [
+        "000505"
+      ],
+      "(25) OSYKA CITY HALL": [
+        "000506"
+      ],
+      "(28) CHURCH OF CHRIST": [
+        "000503"
+      ],
+      "(30) ST. MARY OF THE PINES": [
+        "000505"
+      ],
+      "(31) OSYKA CITY HALL": [
+        "000506"
+      ],
+      "(32) ST. MARY OF THE PINES": [
+        "000505"
+      ],
+      "BRASWELL EDUCATION COMPLEX": [
+        "000204"
+      ],
+      "CALVARY BAPTIST CHURCH": [
+        "000305"
+      ],
+      "CHURCH OF CHRIST": [
+        "000503"
+      ],
+      "FERNWOOD BAPTIST CHURCH": [
+        "000202"
+      ],
+      "HOLMESVILLE": [
+        "000304"
+      ],
+      "LEGGETT COMMUNITY": [
+        "000301"
+      ],
+      "MLK CENTER": [
+        "000103"
+      ],
+      "NEW HOPE BAPTIST CHURCH": [
+        "000101"
+      ],
+      "OLD PROGRESS VOLUNTEER FIRE": [
+        "000501"
+      ],
+      "OSYKA CITY HALL": [
+        "000506"
+      ],
+      "PIKE CO. NAT. BANK": [
+        "000403"
+      ],
+      "PISGAH METHODIST CHURCH": [
+        "000406"
+      ],
+      "S MCCOMB BAPTIST CHURCH": [
+        "000102"
+      ],
+      "ST MARY FREE WILL BAPT. CH.": [
+        "000201"
+      ],
+      "ST. MARY OF THE PINES": [
+        "000505"
+      ],
+      "WEST MCCOMB BAPT. CHURCH": [
+        "000504"
+      ]
+    },
+    "PONTOTOC": {
+      "BANKHEAD BA": [
+        "000401"
+      ],
+      "BECHAM BEC": [
+        "000502"
+      ],
+      "BECKHAM BEC": [
+        "000502"
+      ],
+      "ECRU EC": [
+        "000108"
+      ],
+      "FRIENDSHIP FR": [
+        "000101"
+      ],
+      "HURRICANE HU": [
+        "000201"
+      ],
+      "JUDAH JU": [
+        "000305"
+      ],
+      "PONTOTOC 2 P10": [
+        "000206"
+      ],
+      "PONTOTOC 2 P11": [
+        "000206"
+      ],
+      "PONTOTOC 2 P2": [
+        "000206"
+      ],
+      "PONTOTOC 2 P3": [
+        "000206"
+      ],
+      "PONTOTOC 2 P4": [
+        "000206"
+      ],
+      "PONTOTOC 2 P5": [
+        "000206"
+      ],
+      "SHERMAN SH": [
+        "000106"
+      ],
+      "TROY TR": [
+        "000503"
+      ],
+      "WOODLAND WO": [
+        "000406"
+      ],
+      "ZION Z": [
+        "000405"
+      ]
+    },
+    "PRENTISS": {
+      "BOONEVILLE": [
+        "000104"
+      ],
+      "BOONEVILLE/AG-CTR": [
+        "000104"
+      ],
+      "CROSS ROADS": [
+        "000202"
+      ],
+      "HILLS CHAPEL-NEW HOPE": [
+        "000502"
+      ],
+      "MARIETTA": [
+        "000404"
+      ],
+      "NEW SITE": [
+        "000402"
+      ],
+      "NORTH BOONEVILLE": [
+        "000504"
+      ],
+      "THRASHER": [
+        "000103"
+      ]
+    },
+    "QUITMAN": {
+      "CRENSHAW": [
+        "000102"
+      ],
+      "CROWDER": [
+        "000502"
+      ],
+      "DARLING": [
+        "000103"
+      ],
+      "DISTRICT 3 SOUTH": [
+        "000302"
+      ],
+      "LAMBERT": [
+        "000501"
+      ],
+      "NORTH LAMBERT": [
+        "000302"
+      ],
+      "SOUTH WEST MARKS": [
+        "000401"
+      ],
+      "WEST LAMBERT": [
+        "000402"
+      ]
+    },
+    "RANKIN": {
+      "110 CLEAR BRANCH": [
+        "000101"
+      ],
+      "111 CLEARY": [
+        "000102"
+      ],
+      "113 MOUNTAIN CREEK": [
+        "000104"
+      ],
+      "116 STAR": [
+        "000107"
+      ],
+      "119 BRIAR HILL": [
+        "000304"
+      ],
+      "209 GRANT'S FERRY": [
+        "000209"
+      ],
+      "212 FANNIN": [
+        "000203"
+      ],
+      "216 CASTLEWOODS W": [
+        "000201"
+      ],
+      "220 NORTHSHORE": [
+        "000207"
+      ],
+      "308 JOHNS": [
+        "000313"
+      ],
+      "312 DRY CREEK": [
+        "000303"
+      ],
+      "318 PUCKETT": [
+        "000309"
+      ],
+      "323 GREENFIELD": [
+        "000504"
+      ],
+      "324 BRANDON CENTRAL": [
+        "000413"
+      ],
+      "407 PISGAH": [
+        "000409"
+      ],
+      "408 OAKDALE": [
+        "000408"
+      ],
+      "409 SHILOH": [
+        "000410"
+      ],
+      "410 CROSSROADS": [
+        "000401"
+      ],
+      "411 LEESBURG": [
+        "000402"
+      ],
+      "413 E CROSSGATE": [
+        "000412"
+      ],
+      "414 PELAHATCHIE": [
+        "000405"
+      ],
+      "418 W CROSSGATES": [
+        "000404"
+      ],
+      "506 FLOWOOD LIBRARY": [
+        "000508"
+      ],
+      "508 ELDORADO": [
+        "000505"
+      ],
+      "509 LIBERTY": [
+        "000204"
+      ],
+      "512 CREST PARK": [
+        "000202"
+      ],
+      "516 SPRINGHILL": [
+        "000502"
+      ],
+      "ANTIOCH": [
+        "000311"
+      ],
+      "BRANDON CENTRAL": [
+        "000413"
+      ],
+      "CASTLEWOODS EAST": [
+        "000210"
+      ],
+      "CUNNINGHAM HEIGHTS": [
+        "000302"
+      ],
+      "DRY CREEK": [
+        "000303"
+      ],
+      "EAST BRANDON": [
+        "000312"
+      ],
+      "EAST STEEN CREEK": [
+        "000103"
+      ],
+      "ELDORADO": [
+        "000505"
+      ],
+      "FANNIN": [
+        "000203"
+      ],
+      "FLOWOOD": [
+        "000204"
+      ],
+      "GRANT'S FERRY": [
+        "000209"
+      ],
+      "HOLBROOK": [
+        "000205"
+      ],
+      "LAKELAND": [
+        "000205"
+      ],
+      "NORTH RICHLAND": [
+        "000105"
+      ],
+      "NORTHSHORE": [
+        "000207"
+      ],
+      "OAKDALE": [
+        "000408"
+      ],
+      "RESERVOIR WEST": [
+        "000206"
+      ],
+      "SOUTH BRANDON": [
+        "000315"
+      ],
+      "SPRINGHILL": [
+        "000502"
+      ]
+    },
+    "SCOTT": {
+      "BEAT 1 / HARPERVILLE": [
+        "000101"
+      ],
+      "BEAT 1 / HILLSBORO": [
+        "000102"
+      ],
+      "BEAT 1 / NORTH FOREST": [
+        "000103"
+      ],
+      "BEAT 1/HARPERVILLE": [
+        "000101"
+      ],
+      "BEAT 2 / HIGH HILL": [
+        "000204"
+      ],
+      "BEAT 2 / HOMEWOOD": [
+        "000205"
+      ],
+      "BEAT 2 / LAKE": [
+        "000203"
+      ],
+      "BEAT 2 / SOUTH FOREST": [
+        "000201"
+      ],
+      "BEAT 2 / SOUTHFOREST": [
+        "000201"
+      ],
+      "BEAT 2 / USRY": [
+        "000202"
+      ],
+      "BEAT 2/HOMEWOOD": [
+        "000205"
+      ],
+      "BEAT 2/LAKE": [
+        "000203"
+      ],
+      "BEAT 2/SOUTH FOREST": [
+        "000201"
+      ],
+      "BEAT 2/USRY": [
+        "000202"
+      ],
+      "BEAT 3 / EASTWEST MORTON": [
+        "000301"
+      ],
+      "BEAT 3 / NORTHWEST FOREST": [
+        "000302"
+      ],
+      "BEAT 3 / PULASKI": [
+        "000303"
+      ],
+      "BEAT 3/COOPERVILLE/SPRING": [
+        "000304"
+      ],
+      "BEAT 3/COOPERVILLE/SPRINGF": [
+        "000304"
+      ],
+      "BEAT 3/EASTWEST MORTON": [
+        "000301"
+      ],
+      "BEAT 3/PULASKI": [
+        "000303"
+      ],
+      "BEAT 4 / CLIFTON": [
+        "000402"
+      ],
+      "BEAT 4 / CONTRELL": [
+        "000401"
+      ],
+      "BEAT 4 / FORKVILLE": [
+        "000403"
+      ],
+      "BEAT 4 / LIBERTY": [
+        "000405"
+      ],
+      "BEAT 4 / LUDLOW": [
+        "000406"
+      ],
+      "BEAT 4 / NORTH MORTON": [
+        "000404"
+      ],
+      "BEAT 4/BRANCH": [
+        "000405"
+      ],
+      "BEAT 4/CLIFTON": [
+        "000402"
+      ],
+      "BEAT 4/CONTRELL": [
+        "000401"
+      ],
+      "BEAT 4/FORKVILLE": [
+        "000403"
+      ],
+      "BEAT 4/LIBERTY": [
+        "000405"
+      ],
+      "BEAT 4/NORTH MORTON": [
+        "000404"
+      ],
+      "BEAT 5 / LANGS MILL": [
+        "000504"
+      ],
+      "BEAT 5 / NORTHEAST FOREST": [
+        "000503"
+      ],
+      "BEAT 5 / SALEM": [
+        "000502"
+      ],
+      "BEAT 5 / STEELE": [
+        "000505"
+      ],
+      "BEAT 5/LANGS MILL": [
+        "000504"
+      ],
+      "BEAT 5/NORTHEAST FOREST": [
+        "000503"
+      ],
+      "BEAT 5/SALEM": [
+        "000502"
+      ],
+      "BEAT 5/SEBASTOPOL": [
+        "000501"
+      ],
+      "BEAT 5/STEELE": [
+        "000505"
+      ]
+    },
+    "SHARKEY": {
+      "CARY SECOND DISTRICT": [
+        "000101"
+      ],
+      "DELTA CITY FIFTH DISTRICT": [
+        "000109"
+      ],
+      "ROLLING FORK FIRST DISTRICT": [
+        "000104"
+      ],
+      "ROLLING FORK THIRD DISTRICT": [
+        "000105"
+      ],
+      "SPANISH FORT FIRST DISTRICT": [
+        "000103"
+      ],
+      "STRAIGHT BAYOU FOURTH DISTRICT": [
+        "000108"
+      ]
+    },
+    "SIMPSON": {
+      "BOWIE": [
+        "000203"
+      ],
+      "BRAXTON": [
+        "000501"
+      ],
+      "BRIDGEPORT": [
+        "000405"
+      ],
+      "D'LO": [
+        "000303"
+      ],
+      "DRY CREEK": [
+        "000304"
+      ],
+      "FORK CHURCH": [
+        "000503"
+      ],
+      "MAGEE 4 SOUTH": [
+        "000402"
+      ],
+      "MARTINVILLE": [
+        "000301"
+      ],
+      "MERIT": [
+        "000502"
+      ],
+      "NEW HOPE": [
+        "000202"
+      ],
+      "SUMRALL": [
+        "000301"
+      ]
+    },
+    "SMITH": {
+      "AG-COMPLEX": [
+        "000103"
+      ],
+      "BURNS": [
+        "000502"
+      ],
+      "CEDAR GROVE": [
+        "000505"
+      ],
+      "CLEAR SPRINGS - PINEVILLE": [
+        "000503"
+      ],
+      "CLEAR SPRINGS-PINEVILLE": [
+        "000503"
+      ],
+      "LORENA - SPINOLA": [
+        "000504"
+      ],
+      "LORENA-SOPHIA": [
+        "000504"
+      ],
+      "LORENA-SPINOLA": [
+        "000504"
+      ],
+      "MIZE": [
+        "000303"
+      ],
+      "NORTH RALEIGH": [
+        "000501"
+      ],
+      "POLKVILLE": [
+        "000404"
+      ],
+      "POLKVILLE - 79": [
+        "000404"
+      ],
+      "POLKVILLE -79": [
+        "000404"
+      ],
+      "POLKVILLE-79": [
+        "000404"
+      ],
+      "SHADY GROVE": [
+        "000402"
+      ],
+      "SUMMERLAND": [
+        "000202"
+      ],
+      "SYLVARENA": [
+        "000102"
+      ],
+      "TAYLORSVILLE": [
+        "000302"
+      ],
+      "UNION-NEW HOME": [
+        "000201"
+      ],
+      "WARREN HILL": [
+        "000203"
+      ],
+      "WEST RALEIGH": [
+        "000401"
+      ],
+      "WHITE OAK": [
+        "000403"
+      ]
+    },
+    "STONE": {
+      "BIG LEVEL": [
+        "000502"
+      ],
+      "BOND": [
+        "000101"
+      ],
+      "CRITZ STREET": [
+        "000103"
+      ],
+      "ELARBEE": [
+        "000302"
+      ],
+      "ELARBEE-SILVER RUN": [
+        "000302"
+      ],
+      "MAGNOLIA": [
+        "000304"
+      ],
+      "MCHENRY LIBRARY": [
+        "000303"
+      ],
+      "NEW HOPE": [
+        "000203"
+      ],
+      "OLD HEALTH DEPARTMENT": [
+        "000103"
+      ],
+      "OLD HOSPITAL": [
+        "000103"
+      ],
+      "PERKINSTON": [
+        "000301"
+      ],
+      "PROJECT ROAD": [
+        "000203"
+      ],
+      "SENIOR CENTER": [
+        "000103"
+      ],
+      "TUXECHANA": [
+        "000401"
+      ],
+      "TUXECHANA-SUNFLOWER": [
+        "000401"
+      ]
+    },
+    "SUNFLOWER": {
+      "11 - INVERNESS": [
+        "000101"
+      ],
+      "11-INVERNESS": [
+        "000101"
+      ],
+      "13 - INDIANOLA #1 SOUTHEAST": [
+        "000102"
+      ],
+      "13-INDIANOLA #1 SOUTHEAST": [
+        "000102"
+      ],
+      "13-INDIANOLA 1 SOUTHEAST": [
+        "000102"
+      ],
+      "21 - INDIANOLA # 2 WEST": [
+        "000201"
+      ],
+      "21 - INDIANOLA #2 WEST": [
+        "000201"
+      ],
+      "21-INDIANOLA # 2 WEST": [
+        "000201"
+      ],
+      "21-INDIANOLA #2 WEST": [
+        "000201"
+      ],
+      "21-INDIANOLA 2 WEST": [
+        "000201"
+      ],
+      "22 - INDIANOLA # 2 EAST": [
+        "000202"
+      ],
+      "22 - INDIANOLA #2 EAST": [
+        "000202"
+      ],
+      "22-INDIANOLA #2 EAST": [
+        "000202"
+      ],
+      "22-INDIANOLA 2 EAST": [
+        "000202"
+      ],
+      "31 - INDIANOLA # 3 SOUTH": [
+        "000303"
+      ],
+      "31 - INDIANOLA #3 SOUTH": [
+        "000303"
+      ],
+      "31- INDIANOLA #3 SOUTH": [
+        "000303"
+      ],
+      "31-INDIANOLA #3 SOUTH": [
+        "000303"
+      ],
+      "31-INDIANOLA 3 SOUTH": [
+        "000303"
+      ],
+      "32 - INDIANOLA # 3 NORTH": [
+        "000302"
+      ],
+      "32 - INDIANOLA #3 NORTH": [
+        "000302"
+      ],
+      "32 - INDIANOLA #3 SOUTHWEST": [
+        "000303"
+      ],
+      "32- INDIANOLA #3 NORTH": [
+        "000302"
+      ],
+      "32-INDIANOLA # 3 NORTH": [
+        "000302"
+      ],
+      "32-INDIANOLA #3 NORTH": [
+        "000302"
+      ],
+      "32-INDIANOLA 3 SOUTHWEST": [
+        "000303"
+      ],
+      "33 - INDIANOLA # 3 NORTHEAST": [
+        "000304"
+      ],
+      "33- INDIANOLA #3 NORTHEAST": [
+        "000304"
+      ],
+      "33-INDIANOLA #3 NORTHEAST": [
+        "000304"
+      ],
+      "41 - FAIRVIEW - HALE": [
+        "000404"
+      ],
+      "41 - FAIRVIEW-HALE": [
+        "000404"
+      ],
+      "41-FAIRVIEW -HALE": [
+        "000404"
+      ],
+      "41-FAIRVIEW-HALE": [
+        "000404"
+      ],
+      "42 - BOYER LINN": [
+        "000403"
+      ],
+      "42 - BOYER- LINN": [
+        "000403"
+      ],
+      "42 - BOYER-LINN": [
+        "000403"
+      ],
+      "42-BOYER-LINN": [
+        "000403"
+      ],
+      "43 - DODDSVILLE": [
+        "000402"
+      ],
+      "43-DODDSVILLE": [
+        "000402"
+      ],
+      "51 - RULEVILLE NORTH": [
+        "000504"
+      ],
+      "51-RULEVILLE NORTH": [
+        "000504"
+      ],
+      "52 - SUNFLOWER PLANTATION": [
+        "000502"
+      ],
+      "52-SUNFLOWER PLANTATION": [
+        "000502"
+      ],
+      "53 - ROME": [
+        "000501"
+      ],
+      "53-ROME": [
+        "000501"
+      ]
+    },
+    "TALLAHATCHIE": {
+      "CHARLESTON BEAT # 1": [
+        "000104"
+      ],
+      "CHARLESTON BEAT # 2": [
+        "000201"
+      ],
+      "CHARLESTON BEAT # 3": [
+        "000301"
+      ],
+      "CHARLESTON BEAT #1": [
+        "000104"
+      ],
+      "GLENDORA": [
+        "000403"
+      ],
+      "PHILLIP": [
+        "000402"
+      ],
+      "ROSEBLOOM": [
+        "000306"
+      ],
+      "SPRINGHILL": [
+        "000103"
+      ],
+      "SUMNER BEAT # 2": [
+        "000204"
+      ],
+      "SUMNER BEAT # 5": [
+        "000502"
+      ],
+      "TEASDALE": [
+        "000101"
+      ],
+      "WEBB BEAT # 2": [
+        "000203"
+      ],
+      "WEBB BEAT # 4": [
+        "000404"
+      ],
+      "WEBB BEAT # 5": [
+        "000501"
+      ],
+      "WEBB BEAT #2": [
+        "000203"
+      ]
+    },
+    "TATE": {
+      "ARKABUTLA": [
+        "000203"
+      ],
+      "COLDWATER 3": [
+        "000202"
+      ],
+      "EVANSVILLE": [
+        "000204"
+      ],
+      "INDEPENDENCE": [
+        "000504"
+      ],
+      "LOOXAHOMA": [
+        "000402"
+      ],
+      "POAGVILLE 4": [
+        "000302"
+      ],
+      "POAGVILLE 5": [
+        "000505"
+      ],
+      "SARAH": [
+        "000102"
+      ],
+      "SENATOBIA 1": [
+        "000101"
+      ],
+      "SENATOBIA 2": [
+        "000201"
+      ],
+      "SENATOBIA 3": [
+        "000305"
+      ],
+      "SENATOBIA 4": [
+        "000401"
+      ],
+      "STRAYHORN 1": [
+        "000104"
+      ],
+      "STRAYHORN 2": [
+        "000105"
+      ],
+      "THYATIRA": [
+        "000502"
+      ],
+      "TYRO": [
+        "000403"
+      ]
+    },
+    "TIPPAH": {
+      "DRY CREEK": [
+        "000404"
+      ],
+      "FALKNER": [
+        "000201"
+      ],
+      "NORTH FALKNER": [
+        "000106"
+      ],
+      "SHADY GROVE": [
+        "000306"
+      ]
+    },
+    "TISHOMINGO": {
+      "BURNSVILLE": [
+        "000204"
+      ],
+      "COLES MILL": [
+        "000201"
+      ],
+      "COTTON SPRINGS": [
+        "000501"
+      ],
+      "EAST BELMONT": [
+        "000502"
+      ],
+      "GOLDEN": [
+        "000504"
+      ],
+      "NORTH BURNSVILLE": [
+        "000202"
+      ],
+      "NORTH IUKA": [
+        "000103"
+      ],
+      "PADEN": [
+        "000401"
+      ],
+      "WEST BURNSVILLE": [
+        "000204"
+      ],
+      "WEST IUKA": [
+        "000301"
+      ],
+      "WEST TISHOMINGO": [
+        "000403"
+      ]
+    },
+    "TUNICA": {
+      "AUSTIN PARK": [
+        "000010"
+      ],
+      "DUNDEE COMMUNITY CENTER": [
+        "000012"
+      ],
+      "MHOON LANDING": [
+        "000005"
+      ],
+      "PRICHARD": [
+        "000003"
+      ],
+      "ROBINSONVILLE": [
+        "000013"
+      ],
+      "TUNICA CO. SUPT. OF EDUC.": [
+        "000009"
+      ],
+      "TWO-MILE LAKE": [
+        "000012"
+      ],
+      "WEST END STORE": [
+        "000010"
+      ],
+      "WESTEND STORE": [
+        "000010"
+      ],
+      "WIN JOB CENTER": [
+        "000001"
+      ],
+      "WORKFORCE CENTER": [
+        "000001"
+      ]
+    },
+    "UNION": {
+      "B F FORD": [
+        "000402"
+      ],
+      "B.F. FORD": [
+        "000402"
+      ],
+      "BEACON HILL": [
+        "000306"
+      ],
+      "BLUE SPRINGS": [
+        "000401"
+      ],
+      "BLYTHE": [
+        "000102"
+      ],
+      "CENTER": [
+        "000404"
+      ],
+      "CENTRAL MAINTENANCE": [
+        "000304"
+      ],
+      "COURTHOUSE": [
+        "000302"
+      ],
+      "EAST UNION": [
+        "000407"
+      ],
+      "ELLISTOWN BAPTIST CHURCH": [
+        "000407"
+      ],
+      "INGOMAR": [
+        "000206"
+      ],
+      "JERICHO": [
+        "000508"
+      ],
+      "KING'S CHAPEL": [
+        "000301"
+      ],
+      "MACEDONIA": [
+        "000101"
+      ],
+      "NE COMMUNITY COLLEGE": [
+        "000503"
+      ],
+      "PINEDALE": [
+        "000201"
+      ],
+      "PLEAANT RIDGE": [
+        "000505"
+      ],
+      "PLEASANT RIDGE": [
+        "000505"
+      ],
+      "SPORTSPLEX": [
+        "000205"
+      ],
+      "WEST UNION": [
+        "000202"
+      ]
+    },
+    "WALTHALL": {
+      "4TH DISTRCIT WEST TYLERTOWN": [
+        "000405"
+      ],
+      "4TH DISTRICT TYLERTOWN": [
+        "000404"
+      ],
+      "4TH DISTRICT WEST TYLERTOWN": [
+        "000405"
+      ],
+      "DARBUN": [
+        "000402"
+      ],
+      "DEXTER": [
+        "000302"
+      ],
+      "DINAN": [
+        "000502"
+      ],
+      "HOPE": [
+        "000503"
+      ],
+      "IMPROVE": [
+        "000301"
+      ],
+      "LEXIE": [
+        "000103"
+      ],
+      "MESA": [
+        "000201"
+      ],
+      "MIDWAY": [
+        "000101"
+      ],
+      "NORTH KNOXO": [
+        "000204"
+      ],
+      "SARTINSVILLE": [
+        "000401"
+      ],
+      "SOUTH KIRKLIN": [
+        "000104"
+      ],
+      "SOUTH KNOXO": [
+        "000205"
+      ],
+      "VAMEL": [
+        "000403"
+      ],
+      "VARNEL": [
+        "000403"
+      ]
+    },
+    "WARREN": {
+      "3-61": [
+        "000204"
+      ],
+      "3~61": [
+        "000204"
+      ],
+      "AMERICAN LEGION POST": [
+        "000302"
+      ],
+      "AUDITORIUM": [
+        "000205"
+      ],
+      "BEECHWOOD": [
+        "000502"
+      ],
+      "BRUNSWICK": [
+        "000206"
+      ],
+      "CEDAR GROVE": [
+        "000203"
+      ],
+      "CHERRY STREET": [
+        "000301"
+      ],
+      "EAGLE LAKE METHODIST": [
+        "000206"
+      ],
+      "KIINGS": [
+        "000202"
+      ],
+      "KINGS": [
+        "000202"
+      ],
+      "LEE ROAD": [
+        "000555"
+      ],
+      "LIFE": [
+        "000504"
+      ],
+      "MAR-61": [
+        "000204"
+      ],
+      "MOOSE LODGE": [
+        "000504"
+      ],
+      "NO. 7 FIRE STATION": [
+        "000303"
+      ],
+      "OAK RIDGE": [
+        "000104"
+      ],
+      "REDWOOD": [
+        "000104"
+      ],
+      "ST ALOYSIUS": [
+        "000201"
+      ],
+      "ST. ALOYSIUS": [
+        "000201"
+      ],
+      "TRIUMPH KINGS": [
+        "000202"
+      ],
+      "VICKSBURG JUNIOR HIGH SCHOOL": [
+        "000301"
+      ],
+      "YMCA": [
+        "000503"
+      ]
+    },
+    "WASHINGTON": {
+      "ARCOLA CITY HALL": [
+        "000204"
+      ],
+      "ARMS OF MERCY": [
+        "000103"
+      ],
+      "BRENT CENTER": [
+        "000302"
+      ],
+      "COVENANT PRESBYTERIAN": [
+        "000105"
+      ],
+      "DARLOVE": [
+        "000502"
+      ],
+      "EXTENSION BUILDING": [
+        "000303"
+      ],
+      "GLEN ALLAN LIBRARY": [
+        "000104"
+      ],
+      "GRACE METHODIST CHURCH": [
+        "000504"
+      ],
+      "LAKE VISTA MASONIC LODGE": [
+        "000304"
+      ],
+      "MOUNT BETHEL BAPTIST CHURCH": [
+        "000302"
+      ],
+      "RIVERSIDE FIRE DEPARTMENT": [
+        "000103"
+      ],
+      "SWIFTWATER BAPTIST CHURCH": [
+        "000103"
+      ],
+      "WASHINGTON COUNTY CONVENTION CENTER": [
+        "000504"
+      ]
+    },
+    "WAYNE": {
+      "BEAT FOUR": [
+        "000403"
+      ],
+      "BIG ROCK": [
+        "000202"
+      ],
+      "CHICORA": [
+        "000103"
+      ],
+      "CLARA": [
+        "000502"
+      ],
+      "CORINTH": [
+        "000503"
+      ],
+      "DENHAM": [
+        "000204"
+      ],
+      "HIWANNEE": [
+        "000303"
+      ],
+      "MATHERVILLE": [
+        "000305"
+      ],
+      "MATHERVILLE/COYT": [
+        "000305"
+      ],
+      "PLEASANT GROVE": [
+        "000404"
+      ],
+      "STATE LINE": [
+        "000105"
+      ],
+      "STRENGTHFORD": [
+        "000505"
+      ],
+      "WAYNESBORO CITY 3": [
+        "000301"
+      ],
+      "WINCHESTER": [
+        "000203"
+      ]
+    },
+    "WEBSTER": {
+      "BLUFF SPRINGS": [
+        "000101"
+      ],
+      "CADARETTA": [
+        "000201"
+      ],
+      "CUMBERLAND": [
+        "000503"
+      ],
+      "FAME": [
+        "000501"
+      ],
+      "FAY": [
+        "000301"
+      ],
+      "MANTEE": [
+        "000504"
+      ],
+      "MATHISTON": [
+        "000402"
+      ],
+      "MATHISTON NO. 3": [
+        "000402"
+      ],
+      "MATHISTON NO. 4": [
+        "000402"
+      ],
+      "WALTHALL": [
+        "000202"
+      ]
+    },
+    "WILKINSON": {
+      "CENTREVILLE 1ST 1020": [
+        "000102"
+      ],
+      "COLD SPRINGS 4020": [
+        "000402"
+      ],
+      "FORT ADAMS 2020": [
+        "000202"
+      ],
+      "WOODVILLE 1010": [
+        "000101"
+      ]
+    },
+    "WINSTON": {
+      "EAST WINSTON": [
+        "000201"
+      ],
+      "LOVORN TRACTOR": [
+        "000204"
+      ],
+      "MARS HILL": [
+        "000504"
+      ],
+      "MILL CREEK": [
+        "000303"
+      ],
+      "NANIH WAIYA": [
+        "000203"
+      ],
+      "NANIH WALYA": [
+        "000203"
+      ],
+      "NOXAPATER": [
+        "000502"
+      ],
+      "SHILOH": [
+        "000405"
+      ],
+      "ZION RIDGE": [
+        "000401"
+      ]
+    },
+    "YALOBUSHA": {
+      "BEAT ONE SOUTH": [
+        "000101"
+      ],
+      "FIVE SCOBEY": [
+        "000504"
+      ],
+      "FIVE SCUNA - VANN'S MILL": [
+        "000502"
+      ],
+      "FIVE SCUNA-VANN'S MILL": [
+        "000502"
+      ],
+      "FIVE TILLATOBA": [
+        "000505"
+      ],
+      "FOUR COFFEEVILLE": [
+        "000402"
+      ],
+      "FOUR OAKLAND": [
+        "000401"
+      ],
+      "SCUNA - VAN'S MILL NORTH": [
+        "000502"
+      ],
+      "SCUNA - VAN'S MILL SOUTH": [
+        "000502"
+      ],
+      "SCUNA - VANN'S MILL NORTH": [
+        "000502"
+      ],
+      "SCUNA - VANN'S MILL SOUTH": [
+        "000502"
+      ],
+      "SCUNA-VANN'S MILL NORTH": [
+        "000502"
+      ],
+      "SCUNA-VANN'S MILL SOUTH": [
+        "000502"
+      ],
+      "THREE NORTH WEST": [
+        "000302"
+      ],
+      "THREE SYLVA RENA": [
+        "000301"
+      ],
+      "THREE SYLVIA RENA": [
+        "000301"
+      ]
+    },
+    "YAZOO": {
+      "3-1 WEST": [
+        "000301"
+      ],
+      "3-2 EAST": [
+        "000302"
+      ],
+      "3-4 SOUTH": [
+        "000304"
+      ],
+      "EAST BENTONIA": [
+        "000103"
+      ],
+      "EAST MIDWAY": [
+        "000401"
+      ],
+      "FREE RUN": [
+        "000403"
+      ],
+      "FUGATES": [
+        "000104"
+      ],
+      "HARTTOWN": [
+        "000203"
+      ],
+      "JONESTOWN": [
+        "000303"
+      ],
+      "MOUND ST. BUILDING": [
+        "000301"
+      ],
+      "OLD JR HIGH": [
+        "000302"
+      ],
+      "OLD JR. HIGH": [
+        "000302"
+      ],
+      "ROBINETTE": [
+        "000107"
+      ],
+      "WARD 2": [
+        "000204"
+      ],
+      "WARD 4": [
+        "000405"
+      ],
+      "WARD 5": [
+        "000506"
+      ],
+      "WASHINGTON ST. FIRE STATION": [
+        "000304"
+      ],
+      "WEBSTER STREET SCHOOL": [
+        "000302"
+      ],
+      "WEST MIDWAY": [
+        "000404"
+      ],
+      "ZION": [
+        "000205"
+      ]
+    }
+  }
+}

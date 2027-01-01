@@ -1,0 +1,72 @@
+{
+  "year": 2015,
+  "scope": "congressional",
+  "contest_type": "agriculture_commissioner",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 36292,
+        "rep_votes": 72288,
+        "other_votes": 2634,
+        "total_votes": 111214,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 35996,
+        "margin_pct": 32.3664286870358,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "2": {
+        "dem_votes": 80515,
+        "rep_votes": 68582,
+        "other_votes": 3107,
+        "total_votes": 152204,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 11933,
+        "margin_pct": 7.840135607474179,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "3": {
+        "dem_votes": 40189,
+        "rep_votes": 99128,
+        "other_votes": 2641,
+        "total_votes": 141958,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 58939,
+        "margin_pct": 41.518618182842815,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 23000,
+        "rep_votes": 64566,
+        "other_votes": 2192,
+        "total_votes": 89758,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 41566,
+        "margin_pct": 46.30896410347824,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "match_coverage_pct": 70.47974366602564,
+    "matched_precinct_keys": 1264,
+    "district_lines_year": 2022
+  }
+}

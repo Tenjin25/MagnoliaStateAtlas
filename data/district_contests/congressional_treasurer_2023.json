@@ -1,0 +1,72 @@
+{
+  "year": 2023,
+  "scope": "congressional",
+  "contest_type": "treasurer",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 65734,
+        "rep_votes": 130617,
+        "other_votes": 0,
+        "total_votes": 196351,
+        "dem_candidate": "Addie L. Green",
+        "rep_candidate": "David McRae",
+        "margin": 64883,
+        "margin_pct": 33.04439498652923,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "2": {
+        "dem_votes": 137584,
+        "rep_votes": 83815,
+        "other_votes": 0,
+        "total_votes": 221399,
+        "dem_candidate": "Addie L. Green",
+        "rep_candidate": "David McRae",
+        "margin": 53769,
+        "margin_pct": 24.286017552021463,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "3": {
+        "dem_votes": 81751,
+        "rep_votes": 141363,
+        "other_votes": 0,
+        "total_votes": 223114,
+        "dem_candidate": "Addie L. Green",
+        "rep_candidate": "David McRae",
+        "margin": 59612,
+        "margin_pct": 26.71817994388519,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 51938,
+        "rep_votes": 116910,
+        "other_votes": 0,
+        "total_votes": 168848,
+        "dem_candidate": "Addie L. Green",
+        "rep_candidate": "David McRae",
+        "margin": 64972,
+        "margin_pct": 38.47957926655927,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "RDH election-year precincts, weighted to 2020 Census VTDs",
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1829,
+    "district_lines_year": 2022
+  }
+}

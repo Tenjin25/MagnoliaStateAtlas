@@ -1,0 +1,72 @@
+{
+  "year": 2024,
+  "scope": "congressional",
+  "contest_type": "president",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 99872,
+        "rep_votes": 219885,
+        "other_votes": 4300,
+        "total_votes": 324057,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 120013,
+        "margin_pct": 37.034534048022415,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "2": {
+        "dem_votes": 171369,
+        "rep_votes": 112794,
+        "other_votes": 2954,
+        "total_votes": 287117,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 58575,
+        "margin_pct": 20.40109084449893,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "3": {
+        "dem_votes": 112567,
+        "rep_votes": 207231,
+        "other_votes": 3154,
+        "total_votes": 322952,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 94664,
+        "margin_pct": 29.31209591518244,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 82859,
+        "rep_votes": 207834,
+        "other_votes": 3188,
+        "total_votes": 293881,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 124975,
+        "margin_pct": 42.525716191247476,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "RDH election-year precincts, weighted to 2020 Census VTDs",
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1829,
+    "district_lines_year": 2022
+  }
+}

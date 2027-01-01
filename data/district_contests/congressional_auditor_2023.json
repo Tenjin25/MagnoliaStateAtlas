@@ -1,0 +1,72 @@
+{
+  "year": 2023,
+  "scope": "congressional",
+  "contest_type": "auditor",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 66898,
+        "rep_votes": 129072,
+        "other_votes": 0,
+        "total_votes": 195970,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 62174,
+        "margin_pct": 31.726284635403378,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "2": {
+        "dem_votes": 134153,
+        "rep_votes": 87339,
+        "other_votes": 0,
+        "total_votes": 221492,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 46814,
+        "margin_pct": 21.13575208133928,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "3": {
+        "dem_votes": 81296,
+        "rep_votes": 141458,
+        "other_votes": 0,
+        "total_votes": 222754,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 60162,
+        "margin_pct": 27.00826921177622,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 52070,
+        "rep_votes": 116444,
+        "other_votes": 0,
+        "total_votes": 168514,
+        "dem_candidate": "Larry Bradford",
+        "rep_candidate": "Shad White",
+        "margin": 64374,
+        "margin_pct": 38.20098033397819,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "RDH election-year precincts, weighted to 2020 Census VTDs",
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1829,
+    "district_lines_year": 2022
+  }
+}

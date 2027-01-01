@@ -1,0 +1,72 @@
+{
+  "year": 2019,
+  "scope": "congressional",
+  "contest_type": "governor",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 84365,
+        "rep_votes": 127571,
+        "other_votes": 2481,
+        "total_votes": 214417,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 43206,
+        "margin_pct": 20.150454488216884,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "2": {
+        "dem_votes": 156949,
+        "rep_votes": 80058,
+        "other_votes": 2770,
+        "total_votes": 239777,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 76891,
+        "margin_pct": 32.067712916584995,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "3": {
+        "dem_votes": 105058,
+        "rep_votes": 134213,
+        "other_votes": 3064,
+        "total_votes": 242335,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 29155,
+        "margin_pct": 12.030866362679761,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "4": {
+        "dem_votes": 65397,
+        "rep_votes": 116915,
+        "other_votes": 2797,
+        "total_votes": 185109,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 51518,
+        "margin_pct": 27.831169743232365,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "VEST election-year precinct boundaries, area-weighted to 2020 Census VTDs",
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1831,
+    "district_lines_year": 2022
+  }
+}

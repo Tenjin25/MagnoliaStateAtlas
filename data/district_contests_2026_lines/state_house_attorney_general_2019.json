@@ -1,0 +1,1724 @@
+{
+  "year": 2019,
+  "scope": "state_house",
+  "contest_type": "attorney_general",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 1576,
+        "rep_votes": 6530,
+        "other_votes": 0,
+        "total_votes": 8106,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4954,
+        "margin_pct": 61.1152232913891,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 1598,
+        "rep_votes": 5895,
+        "other_votes": 0,
+        "total_votes": 7493,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4297,
+        "margin_pct": 57.34685706659549,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "3": {
+        "dem_votes": 1835,
+        "rep_votes": 5703,
+        "other_votes": 0,
+        "total_votes": 7538,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3868,
+        "margin_pct": 51.31334571504378,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 1523,
+        "rep_votes": 6052,
+        "other_votes": 0,
+        "total_votes": 7575,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4529,
+        "margin_pct": 59.78877887788779,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "5": {
+        "dem_votes": 3821,
+        "rep_votes": 2430,
+        "other_votes": 0,
+        "total_votes": 6251,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1391,
+        "margin_pct": 22.252439609662453,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "6": {
+        "dem_votes": 1770,
+        "rep_votes": 3270,
+        "other_votes": 0,
+        "total_votes": 5040,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1500,
+        "margin_pct": 29.761904761904763,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "7": {
+        "dem_votes": 1728,
+        "rep_votes": 3437,
+        "other_votes": 0,
+        "total_votes": 5165,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1709,
+        "margin_pct": 33.08809293320426,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "8": {
+        "dem_votes": 2035,
+        "rep_votes": 4696,
+        "other_votes": 0,
+        "total_votes": 6731,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2661,
+        "margin_pct": 39.53350170851285,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "9": {
+        "dem_votes": 4369,
+        "rep_votes": 2786,
+        "other_votes": 0,
+        "total_votes": 7155,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1583,
+        "margin_pct": 22.12438853948288,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "10": {
+        "dem_votes": 3156,
+        "rep_votes": 5186,
+        "other_votes": 0,
+        "total_votes": 8342,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2030,
+        "margin_pct": 24.334691920402783,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "11": {
+        "dem_votes": 3911,
+        "rep_votes": 2781,
+        "other_votes": 0,
+        "total_votes": 6692,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1130,
+        "margin_pct": 16.885833831440525,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "12": {
+        "dem_votes": 1245,
+        "rep_votes": 1643,
+        "other_votes": 0,
+        "total_votes": 2888,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 398,
+        "margin_pct": 13.781163434903046,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "13": {
+        "dem_votes": 3516,
+        "rep_votes": 6984,
+        "other_votes": 0,
+        "total_votes": 10500,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3468,
+        "margin_pct": 33.02857142857143,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "14": {
+        "dem_votes": 1476,
+        "rep_votes": 6004,
+        "other_votes": 0,
+        "total_votes": 7480,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4528,
+        "margin_pct": 60.53475935828877,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "15": {
+        "dem_votes": 1707,
+        "rep_votes": 5248,
+        "other_votes": 0,
+        "total_votes": 6955,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3541,
+        "margin_pct": 50.913012221423436,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "16": {
+        "dem_votes": 3545,
+        "rep_votes": 2238,
+        "other_votes": 0,
+        "total_votes": 5783,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1307,
+        "margin_pct": 22.600726266643612,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "17": {
+        "dem_votes": 2265,
+        "rep_votes": 5084,
+        "other_votes": 0,
+        "total_votes": 7349,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2819,
+        "margin_pct": 38.358960402775885,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "18": {
+        "dem_votes": 2009,
+        "rep_votes": 5298,
+        "other_votes": 0,
+        "total_votes": 7307,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3289,
+        "margin_pct": 45.01163268099083,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "19": {
+        "dem_votes": 1322,
+        "rep_votes": 5983,
+        "other_votes": 0,
+        "total_votes": 7305,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4661,
+        "margin_pct": 63.805612594113626,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "20": {
+        "dem_votes": 1653,
+        "rep_votes": 2509,
+        "other_votes": 0,
+        "total_votes": 4162,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 856,
+        "margin_pct": 20.567035079288804,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "21": {
+        "dem_votes": 1170,
+        "rep_votes": 6164,
+        "other_votes": 0,
+        "total_votes": 7334,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4994,
+        "margin_pct": 68.09380965366785,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "22": {
+        "dem_votes": 3459,
+        "rep_votes": 5093,
+        "other_votes": 0,
+        "total_votes": 8552,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1634,
+        "margin_pct": 19.106641721234798,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "23": {
+        "dem_votes": 2983,
+        "rep_votes": 5793,
+        "other_votes": 0,
+        "total_votes": 8776,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2810,
+        "margin_pct": 32.01914311759344,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "24": {
+        "dem_votes": 1537,
+        "rep_votes": 4039,
+        "other_votes": 0,
+        "total_votes": 5576,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2502,
+        "margin_pct": 44.87087517934003,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "25": {
+        "dem_votes": 1583,
+        "rep_votes": 3376,
+        "other_votes": 0,
+        "total_votes": 4959,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1793,
+        "margin_pct": 36.15648316192781,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "26": {
+        "dem_votes": 4341,
+        "rep_votes": 2039,
+        "other_votes": 0,
+        "total_votes": 6380,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2302,
+        "margin_pct": 36.08150470219436,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "27": {
+        "dem_votes": 3855,
+        "rep_votes": 2804,
+        "other_votes": 0,
+        "total_votes": 6659,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1051,
+        "margin_pct": 15.783150623216699,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "28": {
+        "dem_votes": 1047,
+        "rep_votes": 4495,
+        "other_votes": 0,
+        "total_votes": 5542,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3448,
+        "margin_pct": 62.21580656802599,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "29": {
+        "dem_votes": 3255,
+        "rep_votes": 3144,
+        "other_votes": 0,
+        "total_votes": 6399,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 111,
+        "margin_pct": 1.7346460384435067,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "30": {
+        "dem_votes": 4925,
+        "rep_votes": 3326,
+        "other_votes": 0,
+        "total_votes": 8251,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1599,
+        "margin_pct": 19.379469155253908,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "31": {
+        "dem_votes": 4050,
+        "rep_votes": 1955,
+        "other_votes": 0,
+        "total_votes": 6005,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2095,
+        "margin_pct": 34.887593671940046,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "32": {
+        "dem_votes": 5075,
+        "rep_votes": 1882,
+        "other_votes": 0,
+        "total_votes": 6957,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3193,
+        "margin_pct": 45.8962196349001,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "33": {
+        "dem_votes": 1832,
+        "rep_votes": 2576,
+        "other_votes": 0,
+        "total_votes": 4408,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 744,
+        "margin_pct": 16.878402903811253,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "34": {
+        "dem_votes": 3546,
+        "rep_votes": 5707,
+        "other_votes": 0,
+        "total_votes": 9253,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2161,
+        "margin_pct": 23.35458770128607,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "35": {
+        "dem_votes": 2551,
+        "rep_votes": 6091,
+        "other_votes": 0,
+        "total_votes": 8642,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3540,
+        "margin_pct": 40.96274010645684,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "36": {
+        "dem_votes": 5430,
+        "rep_votes": 3611,
+        "other_votes": 0,
+        "total_votes": 9041,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1819,
+        "margin_pct": 20.11945581241013,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "37": {
+        "dem_votes": 2910,
+        "rep_votes": 6036,
+        "other_votes": 0,
+        "total_votes": 8946,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3126,
+        "margin_pct": 34.942991281019445,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "38": {
+        "dem_votes": 2945,
+        "rep_votes": 1671,
+        "other_votes": 0,
+        "total_votes": 4616,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1274,
+        "margin_pct": 27.599653379549395,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "39": {
+        "dem_votes": 2516,
+        "rep_votes": 4402,
+        "other_votes": 0,
+        "total_votes": 6918,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1886,
+        "margin_pct": 27.26221451286499,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "40": {
+        "dem_votes": 1751,
+        "rep_votes": 1375,
+        "other_votes": 0,
+        "total_votes": 3126,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 376,
+        "margin_pct": 12.028150991682661,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "41": {
+        "dem_votes": 4437,
+        "rep_votes": 1536,
+        "other_votes": 0,
+        "total_votes": 5973,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2901,
+        "margin_pct": 48.568558513309895,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "42": {
+        "dem_votes": 5029,
+        "rep_votes": 4040,
+        "other_votes": 0,
+        "total_votes": 9069,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 989,
+        "margin_pct": 10.905281728966811,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "43": {
+        "dem_votes": 2662,
+        "rep_votes": 3410,
+        "other_votes": 0,
+        "total_votes": 6072,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 748,
+        "margin_pct": 12.318840579710146,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "44": {
+        "dem_votes": 2278,
+        "rep_votes": 4763,
+        "other_votes": 0,
+        "total_votes": 7041,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2485,
+        "margin_pct": 35.29328220423235,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "45": {
+        "dem_votes": 4036,
+        "rep_votes": 4805,
+        "other_votes": 0,
+        "total_votes": 8841,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 769,
+        "margin_pct": 8.698111073407985,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "46": {
+        "dem_votes": 2988,
+        "rep_votes": 5685,
+        "other_votes": 0,
+        "total_votes": 8673,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2697,
+        "margin_pct": 31.096506399169836,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "47": {
+        "dem_votes": 5649,
+        "rep_votes": 2218,
+        "other_votes": 0,
+        "total_votes": 7867,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3431,
+        "margin_pct": 43.61255878988178,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "48": {
+        "dem_votes": 2780,
+        "rep_votes": 5549,
+        "other_votes": 0,
+        "total_votes": 8329,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2769,
+        "margin_pct": 33.245287549525756,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "49": {
+        "dem_votes": 4221,
+        "rep_votes": 920,
+        "other_votes": 0,
+        "total_votes": 5141,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3301,
+        "margin_pct": 64.20929780198405,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "50": {
+        "dem_votes": 4212,
+        "rep_votes": 3054,
+        "other_votes": 0,
+        "total_votes": 7266,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1158,
+        "margin_pct": 15.937241948802642,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "51": {
+        "dem_votes": 6311,
+        "rep_votes": 1938,
+        "other_votes": 0,
+        "total_votes": 8249,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4373,
+        "margin_pct": 53.01248636198327,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "52": {
+        "dem_votes": 1877,
+        "rep_votes": 3102,
+        "other_votes": 0,
+        "total_votes": 4979,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1225,
+        "margin_pct": 24.60333400281181,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "53": {
+        "dem_votes": 2970,
+        "rep_votes": 5347,
+        "other_votes": 0,
+        "total_votes": 8317,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2377,
+        "margin_pct": 28.580016832992666,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "54": {
+        "dem_votes": 3011,
+        "rep_votes": 6446,
+        "other_votes": 0,
+        "total_votes": 9457,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3435,
+        "margin_pct": 36.32230094110183,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "55": {
+        "dem_votes": 4553,
+        "rep_votes": 2286,
+        "other_votes": 0,
+        "total_votes": 6839,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2267,
+        "margin_pct": 33.14812107033192,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "56": {
+        "dem_votes": 3666,
+        "rep_votes": 5300,
+        "other_votes": 0,
+        "total_votes": 8966,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1634,
+        "margin_pct": 18.224403301360695,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "57": {
+        "dem_votes": 5822,
+        "rep_votes": 2154,
+        "other_votes": 0,
+        "total_votes": 7976,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3668,
+        "margin_pct": 45.98796389167503,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "58": {
+        "dem_votes": 2483,
+        "rep_votes": 6636,
+        "other_votes": 0,
+        "total_votes": 9119,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4153,
+        "margin_pct": 45.54227437218994,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "59": {
+        "dem_votes": 2039,
+        "rep_votes": 5678,
+        "other_votes": 0,
+        "total_votes": 7717,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3639,
+        "margin_pct": 47.15563042633148,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "60": {
+        "dem_votes": 2145,
+        "rep_votes": 4945,
+        "other_votes": 0,
+        "total_votes": 7090,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2800,
+        "margin_pct": 39.492242595204516,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "61": {
+        "dem_votes": 1471,
+        "rep_votes": 4342,
+        "other_votes": 0,
+        "total_votes": 5813,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2871,
+        "margin_pct": 49.38929984517461,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "62": {
+        "dem_votes": 1990,
+        "rep_votes": 5464,
+        "other_votes": 0,
+        "total_votes": 7454,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3474,
+        "margin_pct": 46.605849208478666,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "63": {
+        "dem_votes": 4964,
+        "rep_votes": 3649,
+        "other_votes": 0,
+        "total_votes": 8613,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1315,
+        "margin_pct": 15.26761871589458,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "64": {
+        "dem_votes": 4177,
+        "rep_votes": 4869,
+        "other_votes": 0,
+        "total_votes": 9046,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 692,
+        "margin_pct": 7.649789962414327,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "65": {
+        "dem_votes": 5943,
+        "rep_votes": 1119,
+        "other_votes": 0,
+        "total_votes": 7062,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4824,
+        "margin_pct": 68.30926083262531,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "66": {
+        "dem_votes": 6100,
+        "rep_votes": 2631,
+        "other_votes": 0,
+        "total_votes": 8731,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3469,
+        "margin_pct": 39.73198946283358,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "67": {
+        "dem_votes": 7005,
+        "rep_votes": 397,
+        "other_votes": 0,
+        "total_votes": 7402,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 6608,
+        "margin_pct": 89.27316941367198,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "68": {
+        "dem_votes": 2626,
+        "rep_votes": 2912,
+        "other_votes": 0,
+        "total_votes": 5538,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 286,
+        "margin_pct": 5.164319248826291,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "69": {
+        "dem_votes": 5514,
+        "rep_votes": 279,
+        "other_votes": 0,
+        "total_votes": 5793,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 5235,
+        "margin_pct": 90.36768513723459,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "70": {
+        "dem_votes": 6196,
+        "rep_votes": 923,
+        "other_votes": 0,
+        "total_votes": 7119,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 5273,
+        "margin_pct": 74.0693917685068,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "71": {
+        "dem_votes": 5264,
+        "rep_votes": 1022,
+        "other_votes": 0,
+        "total_votes": 6286,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4242,
+        "margin_pct": 67.48329621380846,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "72": {
+        "dem_votes": 5052,
+        "rep_votes": 1603,
+        "other_votes": 0,
+        "total_votes": 6655,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3449,
+        "margin_pct": 51.82569496619084,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "73": {
+        "dem_votes": 3274,
+        "rep_votes": 7941,
+        "other_votes": 0,
+        "total_votes": 11215,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4667,
+        "margin_pct": 41.61390994204191,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "74": {
+        "dem_votes": 2595,
+        "rep_votes": 7691,
+        "other_votes": 0,
+        "total_votes": 10286,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 5096,
+        "margin_pct": 49.54306824810422,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "75": {
+        "dem_votes": 2589,
+        "rep_votes": 5602,
+        "other_votes": 0,
+        "total_votes": 8191,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3013,
+        "margin_pct": 36.78427542424612,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "76": {
+        "dem_votes": 4739,
+        "rep_votes": 3495,
+        "other_votes": 0,
+        "total_votes": 8234,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1244,
+        "margin_pct": 15.108088413893611,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "77": {
+        "dem_votes": 3136,
+        "rep_votes": 5800,
+        "other_votes": 0,
+        "total_votes": 8936,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2664,
+        "margin_pct": 29.811996418979408,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "78": {
+        "dem_votes": 2870,
+        "rep_votes": 5941,
+        "other_votes": 0,
+        "total_votes": 8811,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3071,
+        "margin_pct": 34.854159573260695,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "79": {
+        "dem_votes": 2919,
+        "rep_votes": 7446,
+        "other_votes": 0,
+        "total_votes": 10365,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4527,
+        "margin_pct": 43.67583212735167,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "80": {
+        "dem_votes": 4415,
+        "rep_votes": 2560,
+        "other_votes": 0,
+        "total_votes": 6975,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1855,
+        "margin_pct": 26.594982078853047,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "81": {
+        "dem_votes": 2373,
+        "rep_votes": 5433,
+        "other_votes": 0,
+        "total_votes": 7806,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3060,
+        "margin_pct": 39.20061491160646,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "82": {
+        "dem_votes": 4191,
+        "rep_votes": 1274,
+        "other_votes": 0,
+        "total_votes": 5465,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2917,
+        "margin_pct": 53.37602927721866,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "83": {
+        "dem_votes": 2113,
+        "rep_votes": 6401,
+        "other_votes": 0,
+        "total_votes": 8514,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4288,
+        "margin_pct": 50.364106178059664,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "84": {
+        "dem_votes": 2562,
+        "rep_votes": 6038,
+        "other_votes": 0,
+        "total_votes": 8600,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3476,
+        "margin_pct": 40.418604651162795,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "85": {
+        "dem_votes": 6295,
+        "rep_votes": 2685,
+        "other_votes": 0,
+        "total_votes": 8980,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3610,
+        "margin_pct": 40.200445434298445,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "86": {
+        "dem_votes": 3008,
+        "rep_votes": 5885,
+        "other_votes": 0,
+        "total_votes": 8893,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2877,
+        "margin_pct": 32.3512875295176,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "87": {
+        "dem_votes": 1624,
+        "rep_votes": 5921,
+        "other_votes": 0,
+        "total_votes": 7545,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4297,
+        "margin_pct": 56.95162359178264,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "88": {
+        "dem_votes": 1390,
+        "rep_votes": 7728,
+        "other_votes": 0,
+        "total_votes": 9118,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 6338,
+        "margin_pct": 69.51085764422022,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "89": {
+        "dem_votes": 1806,
+        "rep_votes": 5714,
+        "other_votes": 0,
+        "total_votes": 7520,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3908,
+        "margin_pct": 51.96808510638298,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "90": {
+        "dem_votes": 3632,
+        "rep_votes": 6215,
+        "other_votes": 0,
+        "total_votes": 9847,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2583,
+        "margin_pct": 26.231339494262212,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "91": {
+        "dem_votes": 4608,
+        "rep_votes": 5099,
+        "other_votes": 0,
+        "total_votes": 9707,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 491,
+        "margin_pct": 5.05820541876996,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "92": {
+        "dem_votes": 1924,
+        "rep_votes": 6099,
+        "other_votes": 0,
+        "total_votes": 8023,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4175,
+        "margin_pct": 52.03789106319332,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "93": {
+        "dem_votes": 1320,
+        "rep_votes": 5001,
+        "other_votes": 0,
+        "total_votes": 6321,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3681,
+        "margin_pct": 58.23445657332701,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "94": {
+        "dem_votes": 6598,
+        "rep_votes": 2078,
+        "other_votes": 0,
+        "total_votes": 8676,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4520,
+        "margin_pct": 52.0977408944214,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "95": {
+        "dem_votes": 1462,
+        "rep_votes": 5269,
+        "other_votes": 0,
+        "total_votes": 6731,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3807,
+        "margin_pct": 56.5592036844451,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "96": {
+        "dem_votes": 5485,
+        "rep_votes": 4176,
+        "other_votes": 0,
+        "total_votes": 9661,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1309,
+        "margin_pct": 13.549322016354415,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "97": {
+        "dem_votes": 3134,
+        "rep_votes": 6280,
+        "other_votes": 0,
+        "total_votes": 9414,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3146,
+        "margin_pct": 33.41831315062673,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "98": {
+        "dem_votes": 4003,
+        "rep_votes": 2433,
+        "other_votes": 0,
+        "total_votes": 6436,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1570,
+        "margin_pct": 24.394033561218148,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "99": {
+        "dem_votes": 2673,
+        "rep_votes": 5752,
+        "other_votes": 0,
+        "total_votes": 8425,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3079,
+        "margin_pct": 36.5459940652819,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "100": {
+        "dem_votes": 2647,
+        "rep_votes": 6002,
+        "other_votes": 0,
+        "total_votes": 8649,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3355,
+        "margin_pct": 38.79061163140247,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "101": {
+        "dem_votes": 1926,
+        "rep_votes": 4544,
+        "other_votes": 0,
+        "total_votes": 6470,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2618,
+        "margin_pct": 40.46367851622875,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "102": {
+        "dem_votes": 2191,
+        "rep_votes": 2897,
+        "other_votes": 0,
+        "total_votes": 5088,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 706,
+        "margin_pct": 13.875786163522013,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "103": {
+        "dem_votes": 4404,
+        "rep_votes": 1163,
+        "other_votes": 0,
+        "total_votes": 5567,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3241,
+        "margin_pct": 58.21807077420513,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "104": {
+        "dem_votes": 1525,
+        "rep_votes": 6324,
+        "other_votes": 0,
+        "total_votes": 7849,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4799,
+        "margin_pct": 61.14154669384635,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "105": {
+        "dem_votes": 1820,
+        "rep_votes": 5681,
+        "other_votes": 0,
+        "total_votes": 7501,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3861,
+        "margin_pct": 51.47313691507799,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "106": {
+        "dem_votes": 1435,
+        "rep_votes": 5091,
+        "other_votes": 0,
+        "total_votes": 6526,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3656,
+        "margin_pct": 56.02206558381857,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "107": {
+        "dem_votes": 1040,
+        "rep_votes": 5143,
+        "other_votes": 0,
+        "total_votes": 6183,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4103,
+        "margin_pct": 66.3593724729096,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "108": {
+        "dem_votes": 1138,
+        "rep_votes": 4056,
+        "other_votes": 0,
+        "total_votes": 5194,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2918,
+        "margin_pct": 56.1802079322295,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "109": {
+        "dem_votes": 772,
+        "rep_votes": 6184,
+        "other_votes": 0,
+        "total_votes": 6956,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 5412,
+        "margin_pct": 77.80333525014376,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "110": {
+        "dem_votes": 2965,
+        "rep_votes": 835,
+        "other_votes": 0,
+        "total_votes": 3800,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2130,
+        "margin_pct": 56.05263157894736,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "111": {
+        "dem_votes": 1955,
+        "rep_votes": 4632,
+        "other_votes": 0,
+        "total_votes": 6587,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2677,
+        "margin_pct": 40.6406558372552,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "112": {
+        "dem_votes": 2421,
+        "rep_votes": 4560,
+        "other_votes": 0,
+        "total_votes": 6981,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2139,
+        "margin_pct": 30.640309411259132,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "113": {
+        "dem_votes": 1808,
+        "rep_votes": 3567,
+        "other_votes": 0,
+        "total_votes": 5375,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1759,
+        "margin_pct": 32.72558139534883,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "114": {
+        "dem_votes": 1103,
+        "rep_votes": 3098,
+        "other_votes": 0,
+        "total_votes": 4201,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1995,
+        "margin_pct": 47.48869316829326,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "115": {
+        "dem_votes": 1597,
+        "rep_votes": 1764,
+        "other_votes": 0,
+        "total_votes": 3361,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 167,
+        "margin_pct": 4.9687592978280275,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "116": {
+        "dem_votes": 1351,
+        "rep_votes": 4391,
+        "other_votes": 0,
+        "total_votes": 5742,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3040,
+        "margin_pct": 52.94322535701846,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "117": {
+        "dem_votes": 1908,
+        "rep_votes": 3635,
+        "other_votes": 0,
+        "total_votes": 5543,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1727,
+        "margin_pct": 31.156413494497563,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "118": {
+        "dem_votes": 1976,
+        "rep_votes": 4050,
+        "other_votes": 0,
+        "total_votes": 6026,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2074,
+        "margin_pct": 34.41752406239628,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "119": {
+        "dem_votes": 3334,
+        "rep_votes": 728,
+        "other_votes": 0,
+        "total_votes": 4062,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2606,
+        "margin_pct": 64.15558838010831,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "120": {
+        "dem_votes": 2342,
+        "rep_votes": 4357,
+        "other_votes": 0,
+        "total_votes": 6699,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2015,
+        "margin_pct": 30.079116286012837,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "121": {
+        "dem_votes": 1910,
+        "rep_votes": 3681,
+        "other_votes": 0,
+        "total_votes": 5591,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1771,
+        "margin_pct": 31.67590770881774,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "122": {
+        "dem_votes": 1850,
+        "rep_votes": 4228,
+        "other_votes": 0,
+        "total_votes": 6078,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2378,
+        "margin_pct": 39.1247120763409,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "VEST election-year precinct boundaries, area-weighted to 2020 Census VTDs",
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1831,
+    "district_lines_year": 2026
+  }
+}

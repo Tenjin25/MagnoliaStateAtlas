@@ -1,0 +1,72 @@
+{
+  "year": 2008,
+  "scope": "congressional",
+  "contest_type": "president",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 74751,
+        "rep_votes": 136155,
+        "other_votes": 2074,
+        "total_votes": 212980,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 61404,
+        "margin_pct": 28.830876138604566,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "2": {
+        "dem_votes": 153443,
+        "rep_votes": 92357,
+        "other_votes": 1473,
+        "total_votes": 247273,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 61086,
+        "margin_pct": 24.703869811908298,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "3": {
+        "dem_votes": 66960,
+        "rep_votes": 134605,
+        "other_votes": 1479,
+        "total_votes": 203044,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 67645,
+        "margin_pct": 33.31543901814385,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "4": {
+        "dem_votes": 47057,
+        "rep_votes": 114307,
+        "other_votes": 1660,
+        "total_votes": 163024,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 67250,
+        "margin_pct": 41.251594857198945,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "match_coverage_pct": 72.48410749796273,
+    "matched_precinct_keys": 1159,
+    "district_lines_year": 2022
+  }
+}

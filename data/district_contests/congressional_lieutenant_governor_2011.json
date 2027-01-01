@@ -1,0 +1,72 @@
+{
+  "year": 2011,
+  "scope": "congressional",
+  "contest_type": "lieutenant_governor",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 0,
+        "rep_votes": 120991,
+        "other_votes": 28954,
+        "total_votes": 149945,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 120991,
+        "margin_pct": 80.69025309280069,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 0,
+        "rep_votes": 115381,
+        "other_votes": 46418,
+        "total_votes": 161799,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 115381,
+        "margin_pct": 71.31131836414316,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "3": {
+        "dem_votes": 0,
+        "rep_votes": 150712,
+        "other_votes": 28001,
+        "total_votes": 178713,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 150712,
+        "margin_pct": 84.33186170004421,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 0,
+        "rep_votes": 102230,
+        "other_votes": 33796,
+        "total_votes": 136026,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 102230,
+        "margin_pct": 75.1547498272389,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "match_coverage_pct": 78.11291724281534,
+    "matched_precinct_keys": 1388,
+    "district_lines_year": 2022
+  }
+}

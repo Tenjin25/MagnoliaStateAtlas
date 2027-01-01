@@ -1,0 +1,72 @@
+{
+  "year": 2015,
+  "scope": "congressional",
+  "contest_type": "insurance_commissioner",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 0,
+        "rep_votes": 96599,
+        "other_votes": 0,
+        "total_votes": 96599,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 96599,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 0,
+        "rep_votes": 114055,
+        "other_votes": 0,
+        "total_votes": 114055,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 114055,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "3": {
+        "dem_votes": 0,
+        "rep_votes": 117633,
+        "other_votes": 153,
+        "total_votes": 117786,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 117633,
+        "margin_pct": 99.8701034078753,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 0,
+        "rep_votes": 78945,
+        "other_votes": 132,
+        "total_votes": 79077,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 78945,
+        "margin_pct": 99.83307409234038,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "match_coverage_pct": 70.56718061674009,
+    "matched_precinct_keys": 1243,
+    "district_lines_year": 2022
+  }
+}

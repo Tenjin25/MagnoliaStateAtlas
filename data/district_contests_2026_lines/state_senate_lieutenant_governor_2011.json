@@ -1,0 +1,744 @@
+{
+  "year": 2011,
+  "scope": "state_senate",
+  "contest_type": "lieutenant_governor",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 0,
+        "rep_votes": 8679,
+        "other_votes": 1141,
+        "total_votes": 9820,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 8679,
+        "margin_pct": 88.38085539714868,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 0,
+        "rep_votes": 7841,
+        "other_votes": 1013,
+        "total_votes": 8854,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 7841,
+        "margin_pct": 88.55884346058279,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "3": {
+        "dem_votes": 0,
+        "rep_votes": 7046,
+        "other_votes": 5503,
+        "total_votes": 12549,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 7046,
+        "margin_pct": 56.147900231094106,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 0,
+        "rep_votes": 13042,
+        "other_votes": 1897,
+        "total_votes": 14939,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 13042,
+        "margin_pct": 87.3016935537854,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "5": {
+        "dem_votes": 0,
+        "rep_votes": 12172,
+        "other_votes": 2020,
+        "total_votes": 14192,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 12172,
+        "margin_pct": 85.76662908680946,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "6": {
+        "dem_votes": 0,
+        "rep_votes": 14761,
+        "other_votes": 1555,
+        "total_votes": 16316,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 14761,
+        "margin_pct": 90.4694778131895,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "7": {
+        "dem_votes": 0,
+        "rep_votes": 4732,
+        "other_votes": 1429,
+        "total_votes": 6161,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 4732,
+        "margin_pct": 76.80571335822107,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "8": {
+        "dem_votes": 0,
+        "rep_votes": 5936,
+        "other_votes": 4019,
+        "total_votes": 9955,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 5936,
+        "margin_pct": 59.62832747363134,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "9": {
+        "dem_votes": 0,
+        "rep_votes": 8677,
+        "other_votes": 1867,
+        "total_votes": 10544,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 8677,
+        "margin_pct": 82.2932473444613,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "10": {
+        "dem_votes": 0,
+        "rep_votes": 11676,
+        "other_votes": 3038,
+        "total_votes": 14714,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 11676,
+        "margin_pct": 79.35299714557564,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "11": {
+        "dem_votes": 0,
+        "rep_votes": 4548,
+        "other_votes": 2408,
+        "total_votes": 6956,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 4548,
+        "margin_pct": 65.38240368027603,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "12": {
+        "dem_votes": 0,
+        "rep_votes": 6126,
+        "other_votes": 3108,
+        "total_votes": 9234,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 6126,
+        "margin_pct": 66.3417803768681,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "13": {
+        "dem_votes": 0,
+        "rep_votes": 7456,
+        "other_votes": 4324,
+        "total_votes": 11780,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 7456,
+        "margin_pct": 63.293718166383705,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "14": {
+        "dem_votes": 0,
+        "rep_votes": 9890,
+        "other_votes": 1989,
+        "total_votes": 11879,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 9890,
+        "margin_pct": 83.25616634396835,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "15": {
+        "dem_votes": 0,
+        "rep_votes": 12330,
+        "other_votes": 2221,
+        "total_votes": 14551,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 12330,
+        "margin_pct": 84.73644423063706,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "16": {
+        "dem_votes": 0,
+        "rep_votes": 7793,
+        "other_votes": 3448,
+        "total_votes": 11241,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 7793,
+        "margin_pct": 69.32657236900631,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "17": {
+        "dem_votes": 0,
+        "rep_votes": 6879,
+        "other_votes": 1195,
+        "total_votes": 8074,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 6879,
+        "margin_pct": 85.19940549913302,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "18": {
+        "dem_votes": 0,
+        "rep_votes": 12785,
+        "other_votes": 2137,
+        "total_votes": 14922,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 12785,
+        "margin_pct": 85.67886342313363,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "19": {
+        "dem_votes": 0,
+        "rep_votes": 8473,
+        "other_votes": 1142,
+        "total_votes": 9615,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 8473,
+        "margin_pct": 88.12272490899636,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "20": {
+        "dem_votes": 0,
+        "rep_votes": 15143,
+        "other_votes": 1325,
+        "total_votes": 16468,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 15143,
+        "margin_pct": 91.95409278600923,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "21": {
+        "dem_votes": 0,
+        "rep_votes": 5203,
+        "other_votes": 2311,
+        "total_votes": 7514,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 5203,
+        "margin_pct": 69.24407772158638,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "22": {
+        "dem_votes": 0,
+        "rep_votes": 5283,
+        "other_votes": 1663,
+        "total_votes": 6946,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 5283,
+        "margin_pct": 76.05816297149438,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "23": {
+        "dem_votes": 0,
+        "rep_votes": 12030,
+        "other_votes": 2663,
+        "total_votes": 14693,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 12030,
+        "margin_pct": 81.87572313346492,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "24": {
+        "dem_votes": 0,
+        "rep_votes": 8228,
+        "other_votes": 3474,
+        "total_votes": 11702,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 8228,
+        "margin_pct": 70.3127670483678,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "25": {
+        "dem_votes": 0,
+        "rep_votes": 9644,
+        "other_votes": 1423,
+        "total_votes": 11067,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 9644,
+        "margin_pct": 87.14195355561579,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "26": {
+        "dem_votes": 0,
+        "rep_votes": 8580,
+        "other_votes": 5228,
+        "total_votes": 13808,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 8580,
+        "margin_pct": 62.137891077636155,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "27": {
+        "dem_votes": 0,
+        "rep_votes": 11577,
+        "other_votes": 4952,
+        "total_votes": 16529,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 11577,
+        "margin_pct": 70.04053481759333,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "28": {
+        "dem_votes": 0,
+        "rep_votes": 7529,
+        "other_votes": 5135,
+        "total_votes": 12664,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 7529,
+        "margin_pct": 59.45198989260897,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "29": {
+        "dem_votes": 0,
+        "rep_votes": 8407,
+        "other_votes": 2659,
+        "total_votes": 11066,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 8407,
+        "margin_pct": 75.97144406289536,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "30": {
+        "dem_votes": 0,
+        "rep_votes": 10195,
+        "other_votes": 1317,
+        "total_votes": 11512,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 10195,
+        "margin_pct": 88.55976372480889,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "31": {
+        "dem_votes": 0,
+        "rep_votes": 13025,
+        "other_votes": 2358,
+        "total_votes": 15383,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 13025,
+        "margin_pct": 84.67139049600208,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "32": {
+        "dem_votes": 0,
+        "rep_votes": 8873,
+        "other_votes": 4248,
+        "total_votes": 13121,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 8873,
+        "margin_pct": 67.62441887051291,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "33": {
+        "dem_votes": 0,
+        "rep_votes": 14665,
+        "other_votes": 2088,
+        "total_votes": 16753,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 14665,
+        "margin_pct": 87.53656061600907,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "34": {
+        "dem_votes": 0,
+        "rep_votes": 13316,
+        "other_votes": 3249,
+        "total_votes": 16565,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 13316,
+        "margin_pct": 80.38635677633565,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "35": {
+        "dem_votes": 0,
+        "rep_votes": 11207,
+        "other_votes": 2451,
+        "total_votes": 13658,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 11207,
+        "margin_pct": 82.05447356860448,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "36": {
+        "dem_votes": 0,
+        "rep_votes": 17354,
+        "other_votes": 2006,
+        "total_votes": 19360,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 17354,
+        "margin_pct": 89.63842975206612,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "37": {
+        "dem_votes": 0,
+        "rep_votes": 8457,
+        "other_votes": 3403,
+        "total_votes": 11860,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 8457,
+        "margin_pct": 71.30691399662732,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "38": {
+        "dem_votes": 0,
+        "rep_votes": 9048,
+        "other_votes": 2485,
+        "total_votes": 11533,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 9048,
+        "margin_pct": 78.45313448365559,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "39": {
+        "dem_votes": 0,
+        "rep_votes": 12058,
+        "other_votes": 2307,
+        "total_votes": 14365,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 12058,
+        "margin_pct": 83.94013226592412,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "40": {
+        "dem_votes": 0,
+        "rep_votes": 11662,
+        "other_votes": 1664,
+        "total_votes": 13326,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 11662,
+        "margin_pct": 87.5131322227225,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "41": {
+        "dem_votes": 0,
+        "rep_votes": 9682,
+        "other_votes": 9056,
+        "total_votes": 18738,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 9682,
+        "margin_pct": 51.67040239086349,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "42": {
+        "dem_votes": 0,
+        "rep_votes": 11850,
+        "other_votes": 1882,
+        "total_votes": 13732,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 11850,
+        "margin_pct": 86.29478590154383,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "43": {
+        "dem_votes": 0,
+        "rep_votes": 10443,
+        "other_votes": 1895,
+        "total_votes": 12338,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 10443,
+        "margin_pct": 84.64094666882801,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "44": {
+        "dem_votes": 0,
+        "rep_votes": 3304,
+        "other_votes": 8104,
+        "total_votes": 11408,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 3304,
+        "margin_pct": 28.962131837307155,
+        "winner": "OTHER",
+        "competitiveness": {
+          "color": "#9ca3af"
+        }
+      },
+      "45": {
+        "dem_votes": 0,
+        "rep_votes": 7596,
+        "other_votes": 1872,
+        "total_votes": 9468,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 7596,
+        "margin_pct": 80.22813688212928,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "46": {
+        "dem_votes": 0,
+        "rep_votes": 9916,
+        "other_votes": 1489,
+        "total_votes": 11405,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 9916,
+        "margin_pct": 86.94432266549758,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "47": {
+        "dem_votes": 0,
+        "rep_votes": 11371,
+        "other_votes": 1355,
+        "total_votes": 12726,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 11371,
+        "margin_pct": 89.35250667923935,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "48": {
+        "dem_votes": 0,
+        "rep_votes": 6485,
+        "other_votes": 2003,
+        "total_votes": 8488,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 6485,
+        "margin_pct": 76.40197926484448,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "49": {
+        "dem_votes": 0,
+        "rep_votes": 7828,
+        "other_votes": 1902,
+        "total_votes": 9730,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 7828,
+        "margin_pct": 80.45220966084275,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "50": {
+        "dem_votes": 0,
+        "rep_votes": 5395,
+        "other_votes": 982,
+        "total_votes": 6377,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 5395,
+        "margin_pct": 84.6009095185824,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "51": {
+        "dem_votes": 0,
+        "rep_votes": 6795,
+        "other_votes": 1768,
+        "total_votes": 8563,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 6795,
+        "margin_pct": 79.35303047997198,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "52": {
+        "dem_votes": 0,
+        "rep_votes": 6323,
+        "other_votes": 998,
+        "total_votes": 7321,
+        "dem_candidate": "",
+        "rep_candidate": "Tate Reeves",
+        "margin": 6323,
+        "margin_pct": 86.36798251604972,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "match_coverage_pct": 78.11291724281534,
+    "matched_precinct_keys": 1388,
+    "district_lines_year": 2026
+  }
+}

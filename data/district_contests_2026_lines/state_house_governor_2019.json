@@ -1,0 +1,1724 @@
+{
+  "year": 2019,
+  "scope": "state_house",
+  "contest_type": "governor",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 1907,
+        "rep_votes": 6237,
+        "other_votes": 138,
+        "total_votes": 8282,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 4330,
+        "margin_pct": 52.28205747404009,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 1931,
+        "rep_votes": 5612,
+        "other_votes": 92,
+        "total_votes": 7635,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 3681,
+        "margin_pct": 48.212180746561884,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "3": {
+        "dem_votes": 2341,
+        "rep_votes": 5126,
+        "other_votes": 130,
+        "total_votes": 7597,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2785,
+        "margin_pct": 36.65920758194024,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "4": {
+        "dem_votes": 1971,
+        "rep_votes": 5547,
+        "other_votes": 144,
+        "total_votes": 7662,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 3576,
+        "margin_pct": 46.671887235708695,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "5": {
+        "dem_votes": 4103,
+        "rep_votes": 2181,
+        "other_votes": 64,
+        "total_votes": 6348,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1922,
+        "margin_pct": 30.27725267800882,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "6": {
+        "dem_votes": 1914,
+        "rep_votes": 3097,
+        "other_votes": 66,
+        "total_votes": 5077,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1183,
+        "margin_pct": 23.301162103604494,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "7": {
+        "dem_votes": 1941,
+        "rep_votes": 3203,
+        "other_votes": 58,
+        "total_votes": 5202,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1262,
+        "margin_pct": 24.25990003844675,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "8": {
+        "dem_votes": 2435,
+        "rep_votes": 4298,
+        "other_votes": 115,
+        "total_votes": 6848,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1863,
+        "margin_pct": 27.20502336448598,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "9": {
+        "dem_votes": 4714,
+        "rep_votes": 2605,
+        "other_votes": 144,
+        "total_votes": 7463,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2109,
+        "margin_pct": 28.259413104649607,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "10": {
+        "dem_votes": 3584,
+        "rep_votes": 4784,
+        "other_votes": 109,
+        "total_votes": 8477,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1200,
+        "margin_pct": 14.155951397900202,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "11": {
+        "dem_votes": 4117,
+        "rep_votes": 2591,
+        "other_votes": 100,
+        "total_votes": 6808,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1526,
+        "margin_pct": 22.414806110458287,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "12": {
+        "dem_votes": 1636,
+        "rep_votes": 1232,
+        "other_votes": 37,
+        "total_votes": 2905,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 404,
+        "margin_pct": 13.907056798623064,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "13": {
+        "dem_votes": 4507,
+        "rep_votes": 6045,
+        "other_votes": 125,
+        "total_votes": 10677,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1538,
+        "margin_pct": 14.404795354500328,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "14": {
+        "dem_votes": 2293,
+        "rep_votes": 5122,
+        "other_votes": 101,
+        "total_votes": 7516,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2829,
+        "margin_pct": 37.63970196913252,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "15": {
+        "dem_votes": 2287,
+        "rep_votes": 4651,
+        "other_votes": 78,
+        "total_votes": 7016,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2364,
+        "margin_pct": 33.69441277080958,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "16": {
+        "dem_votes": 3810,
+        "rep_votes": 2019,
+        "other_votes": 50,
+        "total_votes": 5879,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1791,
+        "margin_pct": 30.464364687872088,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "17": {
+        "dem_votes": 2911,
+        "rep_votes": 4414,
+        "other_votes": 44,
+        "total_votes": 7369,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1503,
+        "margin_pct": 20.396254579997287,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "18": {
+        "dem_votes": 2589,
+        "rep_votes": 4707,
+        "other_votes": 72,
+        "total_votes": 7368,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2118,
+        "margin_pct": 28.745928338762216,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "19": {
+        "dem_votes": 1721,
+        "rep_votes": 5544,
+        "other_votes": 70,
+        "total_votes": 7335,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 3823,
+        "margin_pct": 52.119972733469666,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "20": {
+        "dem_votes": 1751,
+        "rep_votes": 2375,
+        "other_votes": 63,
+        "total_votes": 4189,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 624,
+        "margin_pct": 14.896156600620673,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "21": {
+        "dem_votes": 1580,
+        "rep_votes": 5708,
+        "other_votes": 89,
+        "total_votes": 7377,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 4128,
+        "margin_pct": 55.957706384709226,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "22": {
+        "dem_votes": 4492,
+        "rep_votes": 4089,
+        "other_votes": 61,
+        "total_votes": 8642,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 403,
+        "margin_pct": 4.663272390650312,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "23": {
+        "dem_votes": 3715,
+        "rep_votes": 5023,
+        "other_votes": 109,
+        "total_votes": 8847,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1308,
+        "margin_pct": 14.784672770430655,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "24": {
+        "dem_votes": 1856,
+        "rep_votes": 3686,
+        "other_votes": 66,
+        "total_votes": 5608,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1830,
+        "margin_pct": 32.631954350927245,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "25": {
+        "dem_votes": 1836,
+        "rep_votes": 3093,
+        "other_votes": 79,
+        "total_votes": 5008,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1257,
+        "margin_pct": 25.099840255591054,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "26": {
+        "dem_votes": 4610,
+        "rep_votes": 1633,
+        "other_votes": 61,
+        "total_votes": 6304,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2977,
+        "margin_pct": 47.223984771573605,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "27": {
+        "dem_votes": 4151,
+        "rep_votes": 2513,
+        "other_votes": 50,
+        "total_votes": 6714,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1638,
+        "margin_pct": 24.396782841823057,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "28": {
+        "dem_votes": 1512,
+        "rep_votes": 3987,
+        "other_votes": 69,
+        "total_votes": 5568,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2475,
+        "margin_pct": 44.450431034482754,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "29": {
+        "dem_votes": 3658,
+        "rep_votes": 2837,
+        "other_votes": 78,
+        "total_votes": 6573,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 821,
+        "margin_pct": 12.490491404229424,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "30": {
+        "dem_votes": 5335,
+        "rep_votes": 2983,
+        "other_votes": 139,
+        "total_votes": 8457,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2352,
+        "margin_pct": 27.811280595956013,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "31": {
+        "dem_votes": 4288,
+        "rep_votes": 1729,
+        "other_votes": 49,
+        "total_votes": 6066,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2559,
+        "margin_pct": 42.18595450049456,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "32": {
+        "dem_votes": 5357,
+        "rep_votes": 1544,
+        "other_votes": 209,
+        "total_votes": 7110,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 3813,
+        "margin_pct": 53.628691983122366,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "33": {
+        "dem_votes": 1911,
+        "rep_votes": 2454,
+        "other_votes": 62,
+        "total_votes": 4427,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 543,
+        "margin_pct": 12.26564264739101,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "34": {
+        "dem_votes": 4016,
+        "rep_votes": 5232,
+        "other_votes": 136,
+        "total_votes": 9384,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1216,
+        "margin_pct": 12.958226768968457,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "35": {
+        "dem_votes": 2916,
+        "rep_votes": 5698,
+        "other_votes": 91,
+        "total_votes": 8705,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2782,
+        "margin_pct": 31.9586444572085,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "36": {
+        "dem_votes": 5717,
+        "rep_votes": 3348,
+        "other_votes": 51,
+        "total_votes": 9116,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2369,
+        "margin_pct": 25.987275120666958,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "37": {
+        "dem_votes": 3229,
+        "rep_votes": 5676,
+        "other_votes": 79,
+        "total_votes": 8984,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2447,
+        "margin_pct": 27.2373107747106,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "38": {
+        "dem_votes": 3188,
+        "rep_votes": 1418,
+        "other_votes": 46,
+        "total_votes": 4652,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1770,
+        "margin_pct": 38.048151332760106,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "39": {
+        "dem_votes": 2794,
+        "rep_votes": 4117,
+        "other_votes": 54,
+        "total_votes": 6965,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1323,
+        "margin_pct": 18.99497487437186,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "40": {
+        "dem_votes": 1816,
+        "rep_votes": 1292,
+        "other_votes": 55,
+        "total_votes": 3163,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 524,
+        "margin_pct": 16.56655074296554,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "41": {
+        "dem_votes": 4620,
+        "rep_votes": 1369,
+        "other_votes": 44,
+        "total_votes": 6033,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 3251,
+        "margin_pct": 53.88695508039119,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "42": {
+        "dem_votes": 5370,
+        "rep_votes": 3697,
+        "other_votes": 66,
+        "total_votes": 9133,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1673,
+        "margin_pct": 18.31818679513851,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "43": {
+        "dem_votes": 3106,
+        "rep_votes": 2968,
+        "other_votes": 64,
+        "total_votes": 6138,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 138,
+        "margin_pct": 2.248289345063539,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "44": {
+        "dem_votes": 2608,
+        "rep_votes": 4340,
+        "other_votes": 82,
+        "total_votes": 7030,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1732,
+        "margin_pct": 24.637268847795163,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "45": {
+        "dem_votes": 4335,
+        "rep_votes": 4483,
+        "other_votes": 126,
+        "total_votes": 8944,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 148,
+        "margin_pct": 1.6547406082289804,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "46": {
+        "dem_votes": 3565,
+        "rep_votes": 5133,
+        "other_votes": 105,
+        "total_votes": 8803,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1568,
+        "margin_pct": 17.81210950812223,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "47": {
+        "dem_votes": 5901,
+        "rep_votes": 2013,
+        "other_votes": 62,
+        "total_votes": 7976,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 3888,
+        "margin_pct": 48.74623871614844,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "48": {
+        "dem_votes": 3260,
+        "rep_votes": 5057,
+        "other_votes": 77,
+        "total_votes": 8394,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1797,
+        "margin_pct": 21.408148677626876,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "49": {
+        "dem_votes": 4382,
+        "rep_votes": 803,
+        "other_votes": 58,
+        "total_votes": 5243,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 3579,
+        "margin_pct": 68.26244516498188,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "50": {
+        "dem_votes": 4578,
+        "rep_votes": 2735,
+        "other_votes": 72,
+        "total_votes": 7385,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1843,
+        "margin_pct": 24.955991875423155,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "51": {
+        "dem_votes": 6696,
+        "rep_votes": 1672,
+        "other_votes": 70,
+        "total_votes": 8438,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 5024,
+        "margin_pct": 59.540175397013506,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "52": {
+        "dem_votes": 1971,
+        "rep_votes": 3043,
+        "other_votes": 43,
+        "total_votes": 5057,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1072,
+        "margin_pct": 21.19833893612814,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "53": {
+        "dem_votes": 3390,
+        "rep_votes": 4877,
+        "other_votes": 87,
+        "total_votes": 8354,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1487,
+        "margin_pct": 17.799856356236536,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "54": {
+        "dem_votes": 3491,
+        "rep_votes": 5915,
+        "other_votes": 127,
+        "total_votes": 9533,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2424,
+        "margin_pct": 25.42746249868876,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "55": {
+        "dem_votes": 4770,
+        "rep_votes": 2041,
+        "other_votes": 69,
+        "total_votes": 6880,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2729,
+        "margin_pct": 39.6656976744186,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "56": {
+        "dem_votes": 4371,
+        "rep_votes": 4504,
+        "other_votes": 90,
+        "total_votes": 8965,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 133,
+        "margin_pct": 1.4835471277189067,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "57": {
+        "dem_votes": 6066,
+        "rep_votes": 1916,
+        "other_votes": 51,
+        "total_votes": 8033,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 4150,
+        "margin_pct": 51.661894684426734,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "58": {
+        "dem_votes": 3443,
+        "rep_votes": 5582,
+        "other_votes": 86,
+        "total_votes": 9111,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2139,
+        "margin_pct": 23.47711557458018,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "59": {
+        "dem_votes": 2726,
+        "rep_votes": 4884,
+        "other_votes": 116,
+        "total_votes": 7726,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2158,
+        "margin_pct": 27.931659332125292,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "60": {
+        "dem_votes": 2628,
+        "rep_votes": 4357,
+        "other_votes": 81,
+        "total_votes": 7066,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1729,
+        "margin_pct": 24.469289555618452,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "61": {
+        "dem_votes": 1863,
+        "rep_votes": 3859,
+        "other_votes": 71,
+        "total_votes": 5793,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1996,
+        "margin_pct": 34.45537717935439,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "62": {
+        "dem_votes": 2323,
+        "rep_votes": 4953,
+        "other_votes": 164,
+        "total_votes": 7440,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2630,
+        "margin_pct": 35.3494623655914,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "63": {
+        "dem_votes": 4280,
+        "rep_votes": 3242,
+        "other_votes": 70,
+        "total_votes": 7592,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1038,
+        "margin_pct": 13.672286617492096,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "64": {
+        "dem_votes": 5275,
+        "rep_votes": 3681,
+        "other_votes": 95,
+        "total_votes": 9051,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1594,
+        "margin_pct": 17.61131366699812,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "65": {
+        "dem_votes": 6331,
+        "rep_votes": 842,
+        "other_votes": 68,
+        "total_votes": 7241,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 5489,
+        "margin_pct": 75.8044468995995,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "66": {
+        "dem_votes": 6201,
+        "rep_votes": 2421,
+        "other_votes": 53,
+        "total_votes": 8675,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 3780,
+        "margin_pct": 43.57348703170029,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "67": {
+        "dem_votes": 7181,
+        "rep_votes": 213,
+        "other_votes": 56,
+        "total_votes": 7450,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 6968,
+        "margin_pct": 93.53020134228188,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "68": {
+        "dem_votes": 3021,
+        "rep_votes": 2456,
+        "other_votes": 82,
+        "total_votes": 5559,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 565,
+        "margin_pct": 10.163698506925705,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "69": {
+        "dem_votes": 5725,
+        "rep_votes": 204,
+        "other_votes": 67,
+        "total_votes": 5996,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 5521,
+        "margin_pct": 92.07805203468979,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "70": {
+        "dem_votes": 6317,
+        "rep_votes": 779,
+        "other_votes": 56,
+        "total_votes": 7152,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 5538,
+        "margin_pct": 77.43288590604027,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "71": {
+        "dem_votes": 4984,
+        "rep_votes": 892,
+        "other_votes": 60,
+        "total_votes": 5936,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 4092,
+        "margin_pct": 68.93530997304582,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "72": {
+        "dem_votes": 5593,
+        "rep_votes": 1275,
+        "other_votes": 61,
+        "total_votes": 6929,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 4318,
+        "margin_pct": 62.31779477558089,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "73": {
+        "dem_votes": 4514,
+        "rep_votes": 6580,
+        "other_votes": 109,
+        "total_votes": 11203,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2066,
+        "margin_pct": 18.441488886905294,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "74": {
+        "dem_votes": 3387,
+        "rep_votes": 6787,
+        "other_votes": 105,
+        "total_votes": 10279,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 3400,
+        "margin_pct": 33.077147582449655,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "75": {
+        "dem_votes": 3093,
+        "rep_votes": 5000,
+        "other_votes": 104,
+        "total_votes": 8197,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1907,
+        "margin_pct": 23.264609003293888,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "76": {
+        "dem_votes": 5117,
+        "rep_votes": 3149,
+        "other_votes": 50,
+        "total_votes": 8316,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1968,
+        "margin_pct": 23.665223665223664,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "77": {
+        "dem_votes": 3554,
+        "rep_votes": 5287,
+        "other_votes": 140,
+        "total_votes": 8981,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1733,
+        "margin_pct": 19.29629217236388,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "78": {
+        "dem_votes": 3328,
+        "rep_votes": 5322,
+        "other_votes": 171,
+        "total_votes": 8821,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1994,
+        "margin_pct": 22.60514680875184,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "79": {
+        "dem_votes": 3826,
+        "rep_votes": 6477,
+        "other_votes": 144,
+        "total_votes": 10447,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2651,
+        "margin_pct": 25.375705944290228,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "80": {
+        "dem_votes": 4798,
+        "rep_votes": 2188,
+        "other_votes": 75,
+        "total_votes": 7061,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2610,
+        "margin_pct": 36.96360288910919,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "81": {
+        "dem_votes": 2874,
+        "rep_votes": 4939,
+        "other_votes": 75,
+        "total_votes": 7888,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2065,
+        "margin_pct": 26.179006085192697,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "82": {
+        "dem_votes": 4232,
+        "rep_votes": 1159,
+        "other_votes": 96,
+        "total_votes": 5487,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 3073,
+        "margin_pct": 56.005102970657916,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "83": {
+        "dem_votes": 2573,
+        "rep_votes": 5828,
+        "other_votes": 131,
+        "total_votes": 8532,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 3255,
+        "margin_pct": 38.150492264416314,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "84": {
+        "dem_votes": 2942,
+        "rep_votes": 5638,
+        "other_votes": 166,
+        "total_votes": 8746,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2696,
+        "margin_pct": 30.825520237823007,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "85": {
+        "dem_votes": 6546,
+        "rep_votes": 2439,
+        "other_votes": 100,
+        "total_votes": 9085,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 4107,
+        "margin_pct": 45.20638414969731,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "86": {
+        "dem_votes": 3477,
+        "rep_votes": 5362,
+        "other_votes": 126,
+        "total_votes": 8965,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1885,
+        "margin_pct": 21.02621305075293,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "87": {
+        "dem_votes": 2153,
+        "rep_votes": 5299,
+        "other_votes": 119,
+        "total_votes": 7571,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 3146,
+        "margin_pct": 41.55329546955488,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "88": {
+        "dem_votes": 1877,
+        "rep_votes": 7080,
+        "other_votes": 181,
+        "total_votes": 9138,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 5203,
+        "margin_pct": 56.93806084482381,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "89": {
+        "dem_votes": 2251,
+        "rep_votes": 5201,
+        "other_votes": 114,
+        "total_votes": 7566,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2950,
+        "margin_pct": 38.99021940259054,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "90": {
+        "dem_votes": 4229,
+        "rep_votes": 5543,
+        "other_votes": 156,
+        "total_votes": 9928,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1314,
+        "margin_pct": 13.23529411764706,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "91": {
+        "dem_votes": 5034,
+        "rep_votes": 4661,
+        "other_votes": 116,
+        "total_votes": 9811,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 373,
+        "margin_pct": 3.8018550606462136,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "92": {
+        "dem_votes": 2581,
+        "rep_votes": 5367,
+        "other_votes": 91,
+        "total_votes": 8039,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2786,
+        "margin_pct": 34.65605174772982,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "93": {
+        "dem_votes": 1453,
+        "rep_votes": 4831,
+        "other_votes": 87,
+        "total_votes": 6371,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 3378,
+        "margin_pct": 53.02150368858892,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "94": {
+        "dem_votes": 6809,
+        "rep_votes": 1861,
+        "other_votes": 104,
+        "total_votes": 8774,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 4948,
+        "margin_pct": 56.39389104171415,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "95": {
+        "dem_votes": 1668,
+        "rep_votes": 5040,
+        "other_votes": 73,
+        "total_votes": 6781,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 3372,
+        "margin_pct": 49.72717888217077,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "96": {
+        "dem_votes": 5614,
+        "rep_votes": 3979,
+        "other_votes": 193,
+        "total_votes": 9786,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1635,
+        "margin_pct": 16.707541385652974,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "97": {
+        "dem_votes": 3528,
+        "rep_votes": 5858,
+        "other_votes": 141,
+        "total_votes": 9527,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2330,
+        "margin_pct": 24.456806969665163,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "98": {
+        "dem_votes": 4190,
+        "rep_votes": 2240,
+        "other_votes": 69,
+        "total_votes": 6499,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1950,
+        "margin_pct": 30.004616094783813,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "99": {
+        "dem_votes": 2966,
+        "rep_votes": 5424,
+        "other_votes": 104,
+        "total_votes": 8494,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2458,
+        "margin_pct": 28.93807393454203,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "100": {
+        "dem_votes": 2994,
+        "rep_votes": 5592,
+        "other_votes": 101,
+        "total_votes": 8687,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2598,
+        "margin_pct": 29.906757223437317,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "101": {
+        "dem_votes": 2415,
+        "rep_votes": 3985,
+        "other_votes": 81,
+        "total_votes": 6481,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1570,
+        "margin_pct": 24.224656688782595,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "102": {
+        "dem_votes": 2737,
+        "rep_votes": 2329,
+        "other_votes": 83,
+        "total_votes": 5149,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 408,
+        "margin_pct": 7.923868712371335,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "103": {
+        "dem_votes": 4662,
+        "rep_votes": 923,
+        "other_votes": 61,
+        "total_votes": 5646,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 3739,
+        "margin_pct": 66.22387530995395,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "104": {
+        "dem_votes": 2075,
+        "rep_votes": 5675,
+        "other_votes": 149,
+        "total_votes": 7899,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 3600,
+        "margin_pct": 45.575389289783516,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "105": {
+        "dem_votes": 2199,
+        "rep_votes": 5293,
+        "other_votes": 128,
+        "total_votes": 7620,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 3094,
+        "margin_pct": 40.60367454068242,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "106": {
+        "dem_votes": 1681,
+        "rep_votes": 4772,
+        "other_votes": 125,
+        "total_votes": 6578,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 3091,
+        "margin_pct": 46.98996655518395,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "107": {
+        "dem_votes": 1311,
+        "rep_votes": 4830,
+        "other_votes": 88,
+        "total_votes": 6229,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 3519,
+        "margin_pct": 56.49381923262161,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "108": {
+        "dem_votes": 1296,
+        "rep_votes": 3885,
+        "other_votes": 65,
+        "total_votes": 5246,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2589,
+        "margin_pct": 49.3518871521159,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "109": {
+        "dem_votes": 832,
+        "rep_votes": 6071,
+        "other_votes": 76,
+        "total_votes": 6979,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 5239,
+        "margin_pct": 75.06806132683765,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "110": {
+        "dem_votes": 3000,
+        "rep_votes": 796,
+        "other_votes": 28,
+        "total_votes": 3824,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2204,
+        "margin_pct": 57.63598326359832,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "111": {
+        "dem_votes": 2079,
+        "rep_votes": 4459,
+        "other_votes": 85,
+        "total_votes": 6623,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2380,
+        "margin_pct": 35.93537671749962,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "112": {
+        "dem_votes": 2533,
+        "rep_votes": 4390,
+        "other_votes": 102,
+        "total_votes": 7025,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1857,
+        "margin_pct": 26.434163701067614,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "113": {
+        "dem_votes": 1955,
+        "rep_votes": 3371,
+        "other_votes": 87,
+        "total_votes": 5413,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1416,
+        "margin_pct": 26.159246259006096,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "114": {
+        "dem_votes": 1157,
+        "rep_votes": 2964,
+        "other_votes": 99,
+        "total_votes": 4220,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1807,
+        "margin_pct": 42.81990521327014,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "115": {
+        "dem_votes": 1657,
+        "rep_votes": 1667,
+        "other_votes": 61,
+        "total_votes": 3385,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 10,
+        "margin_pct": 0.29542097488921715,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "116": {
+        "dem_votes": 1503,
+        "rep_votes": 4185,
+        "other_votes": 83,
+        "total_votes": 5771,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2682,
+        "margin_pct": 46.47374805059782,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "117": {
+        "dem_votes": 2055,
+        "rep_votes": 3425,
+        "other_votes": 89,
+        "total_votes": 5569,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1370,
+        "margin_pct": 24.600466870174177,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "118": {
+        "dem_votes": 2232,
+        "rep_votes": 3696,
+        "other_votes": 126,
+        "total_votes": 6054,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1464,
+        "margin_pct": 24.182358771060457,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "119": {
+        "dem_votes": 3333,
+        "rep_votes": 701,
+        "other_votes": 60,
+        "total_votes": 4094,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 2632,
+        "margin_pct": 64.28920371275036,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "120": {
+        "dem_votes": 2539,
+        "rep_votes": 4096,
+        "other_votes": 92,
+        "total_votes": 6727,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1557,
+        "margin_pct": 23.145532927010553,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "121": {
+        "dem_votes": 2002,
+        "rep_votes": 3517,
+        "other_votes": 86,
+        "total_votes": 5605,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1515,
+        "margin_pct": 27.029438001784122,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "122": {
+        "dem_votes": 2099,
+        "rep_votes": 3943,
+        "other_votes": 103,
+        "total_votes": 6145,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Tate Reeves",
+        "margin": 1844,
+        "margin_pct": 30.008136696501218,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "VEST election-year precinct boundaries, area-weighted to 2020 Census VTDs",
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1831,
+    "district_lines_year": 2026
+  }
+}

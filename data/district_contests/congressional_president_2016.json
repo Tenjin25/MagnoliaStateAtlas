@@ -1,0 +1,72 @@
+{
+  "year": 2016,
+  "scope": "congressional",
+  "contest_type": "president",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 96616,
+        "rep_votes": 198299,
+        "other_votes": 6587,
+        "total_votes": 301502,
+        "dem_candidate": "Hillary Clinton",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 101683,
+        "margin_pct": 33.72548109133604,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "2": {
+        "dem_votes": 201777,
+        "rep_votes": 117788,
+        "other_votes": 4331,
+        "total_votes": 323896,
+        "dem_candidate": "Hillary Clinton",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 83989,
+        "margin_pct": 25.930854348309335,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "3": {
+        "dem_votes": 111899,
+        "rep_votes": 199703,
+        "other_votes": 6159,
+        "total_votes": 317761,
+        "dem_candidate": "Hillary Clinton",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 87804,
+        "margin_pct": 27.632088267597343,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 74839,
+        "rep_votes": 184923,
+        "other_votes": 6497,
+        "total_votes": 266259,
+        "dem_candidate": "Hillary Clinton",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 110084,
+        "margin_pct": 41.34470571886772,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "VEST election-year precinct boundaries, area-weighted to 2020 Census VTDs",
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1831,
+    "district_lines_year": 2022
+  }
+}

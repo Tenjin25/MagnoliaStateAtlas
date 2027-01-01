@@ -1,0 +1,1724 @@
+{
+  "year": 2023,
+  "scope": "state_house",
+  "contest_type": "agriculture_commissioner",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 986,
+        "rep_votes": 5874,
+        "other_votes": 0,
+        "total_votes": 6860,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 4888,
+        "margin_pct": 71.25364431486881,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 1157,
+        "rep_votes": 4191,
+        "other_votes": 0,
+        "total_votes": 5348,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3034,
+        "margin_pct": 56.731488406881084,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "3": {
+        "dem_votes": 1202,
+        "rep_votes": 5032,
+        "other_votes": 0,
+        "total_votes": 6234,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3830,
+        "margin_pct": 61.43727943535451,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 1144,
+        "rep_votes": 4844,
+        "other_votes": 0,
+        "total_votes": 5988,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3700,
+        "margin_pct": 61.79024716098864,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "5": {
+        "dem_votes": 3791,
+        "rep_votes": 2512,
+        "other_votes": 0,
+        "total_votes": 6303,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1279,
+        "margin_pct": 20.291924480406156,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "6": {
+        "dem_votes": 1921,
+        "rep_votes": 2871,
+        "other_votes": 0,
+        "total_votes": 4792,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 950,
+        "margin_pct": 19.824707846410686,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "7": {
+        "dem_votes": 2273,
+        "rep_votes": 2857,
+        "other_votes": 0,
+        "total_votes": 5130,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 584,
+        "margin_pct": 11.38401559454191,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "8": {
+        "dem_votes": 2275,
+        "rep_votes": 5071,
+        "other_votes": 0,
+        "total_votes": 7346,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2796,
+        "margin_pct": 38.06153008439968,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "9": {
+        "dem_votes": 4037,
+        "rep_votes": 2351,
+        "other_votes": 0,
+        "total_votes": 6388,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1686,
+        "margin_pct": 26.393237319974954,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "10": {
+        "dem_votes": 2964,
+        "rep_votes": 5088,
+        "other_votes": 0,
+        "total_votes": 8052,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2124,
+        "margin_pct": 26.37853949329359,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "11": {
+        "dem_votes": 4542,
+        "rep_votes": 3446,
+        "other_votes": 0,
+        "total_votes": 7988,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1096,
+        "margin_pct": 13.72058087130696,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "12": {
+        "dem_votes": 1360,
+        "rep_votes": 1787,
+        "other_votes": 0,
+        "total_votes": 3147,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 427,
+        "margin_pct": 13.568477915475055,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "13": {
+        "dem_votes": 2800,
+        "rep_votes": 6371,
+        "other_votes": 0,
+        "total_votes": 9171,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3571,
+        "margin_pct": 38.93795660233344,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "14": {
+        "dem_votes": 1197,
+        "rep_votes": 5345,
+        "other_votes": 0,
+        "total_votes": 6542,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 4148,
+        "margin_pct": 63.405686334454295,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "15": {
+        "dem_votes": 1397,
+        "rep_votes": 5134,
+        "other_votes": 0,
+        "total_votes": 6531,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3737,
+        "margin_pct": 57.2194150972286,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "16": {
+        "dem_votes": 3869,
+        "rep_votes": 2106,
+        "other_votes": 0,
+        "total_votes": 5975,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1763,
+        "margin_pct": 29.506276150627613,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "17": {
+        "dem_votes": 2351,
+        "rep_votes": 3815,
+        "other_votes": 0,
+        "total_votes": 6166,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1464,
+        "margin_pct": 23.743107362958156,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "18": {
+        "dem_votes": 2090,
+        "rep_votes": 5889,
+        "other_votes": 0,
+        "total_votes": 7979,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3799,
+        "margin_pct": 47.61248276726407,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "19": {
+        "dem_votes": 1232,
+        "rep_votes": 6024,
+        "other_votes": 0,
+        "total_votes": 7256,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 4792,
+        "margin_pct": 66.04189636163176,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "20": {
+        "dem_votes": 1700,
+        "rep_votes": 2192,
+        "other_votes": 0,
+        "total_votes": 3892,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 492,
+        "margin_pct": 12.64131551901336,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "21": {
+        "dem_votes": 960,
+        "rep_votes": 6094,
+        "other_votes": 0,
+        "total_votes": 7054,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 5134,
+        "margin_pct": 72.78140062375957,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "22": {
+        "dem_votes": 2905,
+        "rep_votes": 4520,
+        "other_votes": 0,
+        "total_votes": 7425,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1615,
+        "margin_pct": 21.75084175084175,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "23": {
+        "dem_votes": 1681,
+        "rep_votes": 6322,
+        "other_votes": 0,
+        "total_votes": 8003,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 4641,
+        "margin_pct": 57.99075346744971,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "24": {
+        "dem_votes": 1926,
+        "rep_votes": 3949,
+        "other_votes": 0,
+        "total_votes": 5875,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2023,
+        "margin_pct": 34.43404255319149,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "25": {
+        "dem_votes": 1711,
+        "rep_votes": 3042,
+        "other_votes": 0,
+        "total_votes": 4753,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1331,
+        "margin_pct": 28.0033662949716,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "26": {
+        "dem_votes": 3348,
+        "rep_votes": 1325,
+        "other_votes": 0,
+        "total_votes": 4673,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2023,
+        "margin_pct": 43.29124759255296,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "27": {
+        "dem_votes": 4493,
+        "rep_votes": 2563,
+        "other_votes": 0,
+        "total_votes": 7056,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1930,
+        "margin_pct": 27.352607709750565,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "28": {
+        "dem_votes": 1165,
+        "rep_votes": 4901,
+        "other_votes": 0,
+        "total_votes": 6066,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3736,
+        "margin_pct": 61.58918562479393,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "29": {
+        "dem_votes": 4367,
+        "rep_votes": 1881,
+        "other_votes": 0,
+        "total_votes": 6248,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2486,
+        "margin_pct": 39.7887323943662,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "30": {
+        "dem_votes": 4486,
+        "rep_votes": 2977,
+        "other_votes": 0,
+        "total_votes": 7463,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1509,
+        "margin_pct": 20.21975077046764,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "31": {
+        "dem_votes": 4557,
+        "rep_votes": 2070,
+        "other_votes": 0,
+        "total_votes": 6627,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2487,
+        "margin_pct": 37.52829334540516,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "32": {
+        "dem_votes": 4694,
+        "rep_votes": 1578,
+        "other_votes": 0,
+        "total_votes": 6272,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3116,
+        "margin_pct": 49.68112244897959,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "33": {
+        "dem_votes": 1738,
+        "rep_votes": 2529,
+        "other_votes": 0,
+        "total_votes": 4267,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 791,
+        "margin_pct": 18.537614248886804,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "34": {
+        "dem_votes": 3866,
+        "rep_votes": 5601,
+        "other_votes": 0,
+        "total_votes": 9467,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1735,
+        "margin_pct": 18.326819478187385,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "35": {
+        "dem_votes": 2518,
+        "rep_votes": 5735,
+        "other_votes": 0,
+        "total_votes": 8253,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3217,
+        "margin_pct": 38.97976493396341,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "36": {
+        "dem_votes": 5772,
+        "rep_votes": 3364,
+        "other_votes": 0,
+        "total_votes": 9136,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2408,
+        "margin_pct": 26.35726795096322,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "37": {
+        "dem_votes": 3161,
+        "rep_votes": 5669,
+        "other_votes": 0,
+        "total_votes": 8830,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2508,
+        "margin_pct": 28.40317100792752,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "38": {
+        "dem_votes": 4710,
+        "rep_votes": 2948,
+        "other_votes": 0,
+        "total_votes": 7658,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1762,
+        "margin_pct": 23.008618438234528,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "39": {
+        "dem_votes": 1947,
+        "rep_votes": 4484,
+        "other_votes": 0,
+        "total_votes": 6431,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2537,
+        "margin_pct": 39.44954128440367,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "40": {
+        "dem_votes": 1733,
+        "rep_votes": 1092,
+        "other_votes": 0,
+        "total_votes": 2825,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 641,
+        "margin_pct": 22.690265486725664,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "41": {
+        "dem_votes": 3556,
+        "rep_votes": 1542,
+        "other_votes": 0,
+        "total_votes": 5098,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2014,
+        "margin_pct": 39.50568850529619,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "42": {
+        "dem_votes": 5532,
+        "rep_votes": 2861,
+        "other_votes": 0,
+        "total_votes": 8393,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2671,
+        "margin_pct": 31.824139163588704,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "43": {
+        "dem_votes": 1781,
+        "rep_votes": 2601,
+        "other_votes": 0,
+        "total_votes": 4382,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 820,
+        "margin_pct": 18.71291647649475,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "44": {
+        "dem_votes": 1099,
+        "rep_votes": 4336,
+        "other_votes": 0,
+        "total_votes": 5435,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3237,
+        "margin_pct": 59.558417663293476,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "45": {
+        "dem_votes": 3784,
+        "rep_votes": 3428,
+        "other_votes": 0,
+        "total_votes": 7212,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 356,
+        "margin_pct": 4.936217415418747,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "46": {
+        "dem_votes": 2738,
+        "rep_votes": 4731,
+        "other_votes": 0,
+        "total_votes": 7469,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1993,
+        "margin_pct": 26.683625652697817,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "47": {
+        "dem_votes": 4909,
+        "rep_votes": 1990,
+        "other_votes": 0,
+        "total_votes": 6899,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2919,
+        "margin_pct": 42.31047977967821,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "48": {
+        "dem_votes": 2874,
+        "rep_votes": 5456,
+        "other_votes": 0,
+        "total_votes": 8330,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2582,
+        "margin_pct": 30.99639855942377,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "49": {
+        "dem_votes": 3221,
+        "rep_votes": 1145,
+        "other_votes": 0,
+        "total_votes": 4366,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2076,
+        "margin_pct": 47.549244159413654,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "50": {
+        "dem_votes": 4278,
+        "rep_votes": 1886,
+        "other_votes": 0,
+        "total_votes": 6164,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2392,
+        "margin_pct": 38.80597014925373,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "51": {
+        "dem_votes": 5918,
+        "rep_votes": 1811,
+        "other_votes": 0,
+        "total_votes": 7729,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 4107,
+        "margin_pct": 53.13753396299651,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "52": {
+        "dem_votes": 2136,
+        "rep_votes": 3194,
+        "other_votes": 0,
+        "total_votes": 5330,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1058,
+        "margin_pct": 19.849906191369605,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "53": {
+        "dem_votes": 2555,
+        "rep_votes": 5150,
+        "other_votes": 0,
+        "total_votes": 7705,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2595,
+        "margin_pct": 33.679428942245295,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "54": {
+        "dem_votes": 2613,
+        "rep_votes": 5529,
+        "other_votes": 0,
+        "total_votes": 8142,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2916,
+        "margin_pct": 35.814296241709656,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "55": {
+        "dem_votes": 4009,
+        "rep_votes": 2300,
+        "other_votes": 0,
+        "total_votes": 6309,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1709,
+        "margin_pct": 27.088286574734504,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "56": {
+        "dem_votes": 3216,
+        "rep_votes": 5032,
+        "other_votes": 0,
+        "total_votes": 8248,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1816,
+        "margin_pct": 22.017458777885548,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "57": {
+        "dem_votes": 5222,
+        "rep_votes": 2146,
+        "other_votes": 0,
+        "total_votes": 7368,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3076,
+        "margin_pct": 41.74809989142237,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "58": {
+        "dem_votes": 2342,
+        "rep_votes": 7563,
+        "other_votes": 0,
+        "total_votes": 9905,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 5221,
+        "margin_pct": 52.71075214538112,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "59": {
+        "dem_votes": 1812,
+        "rep_votes": 5568,
+        "other_votes": 0,
+        "total_votes": 7380,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3756,
+        "margin_pct": 50.89430894308943,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "60": {
+        "dem_votes": 2045,
+        "rep_votes": 4785,
+        "other_votes": 0,
+        "total_votes": 6830,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2740,
+        "margin_pct": 40.11713030746706,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "61": {
+        "dem_votes": 1631,
+        "rep_votes": 4103,
+        "other_votes": 0,
+        "total_votes": 5734,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2472,
+        "margin_pct": 43.111266131845134,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "62": {
+        "dem_votes": 1570,
+        "rep_votes": 5316,
+        "other_votes": 0,
+        "total_votes": 6886,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3746,
+        "margin_pct": 54.40023235550392,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "63": {
+        "dem_votes": 5249,
+        "rep_votes": 3738,
+        "other_votes": 0,
+        "total_votes": 8987,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1511,
+        "margin_pct": 16.813174585512407,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "64": {
+        "dem_votes": 3256,
+        "rep_votes": 4420,
+        "other_votes": 0,
+        "total_votes": 7676,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1164,
+        "margin_pct": 15.164147993746743,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "65": {
+        "dem_votes": 5780,
+        "rep_votes": 1250,
+        "other_votes": 0,
+        "total_votes": 7030,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 4530,
+        "margin_pct": 64.43812233285917,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "66": {
+        "dem_votes": 5334,
+        "rep_votes": 2761,
+        "other_votes": 0,
+        "total_votes": 8095,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2573,
+        "margin_pct": 31.785052501544165,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "67": {
+        "dem_votes": 5372,
+        "rep_votes": 1137,
+        "other_votes": 0,
+        "total_votes": 6509,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 4235,
+        "margin_pct": 65.06375787371333,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "68": {
+        "dem_votes": 3135,
+        "rep_votes": 1917,
+        "other_votes": 0,
+        "total_votes": 5052,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1218,
+        "margin_pct": 24.109263657957243,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "69": {
+        "dem_votes": 4573,
+        "rep_votes": 543,
+        "other_votes": 0,
+        "total_votes": 5116,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 4030,
+        "margin_pct": 78.77247849882721,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "70": {
+        "dem_votes": 5790,
+        "rep_votes": 1250,
+        "other_votes": 0,
+        "total_votes": 7040,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 4540,
+        "margin_pct": 64.48863636363636,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "71": {
+        "dem_votes": 4521,
+        "rep_votes": 1316,
+        "other_votes": 0,
+        "total_votes": 5837,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3205,
+        "margin_pct": 54.90834332705157,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "72": {
+        "dem_votes": 5235,
+        "rep_votes": 1788,
+        "other_votes": 0,
+        "total_votes": 7023,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3447,
+        "margin_pct": 49.08158906450235,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "73": {
+        "dem_votes": 2613,
+        "rep_votes": 6765,
+        "other_votes": 0,
+        "total_votes": 9378,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 4152,
+        "margin_pct": 44.27383237364044,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "74": {
+        "dem_votes": 2120,
+        "rep_votes": 6668,
+        "other_votes": 0,
+        "total_votes": 8788,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 4548,
+        "margin_pct": 51.7523896222121,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "75": {
+        "dem_votes": 2589,
+        "rep_votes": 6201,
+        "other_votes": 0,
+        "total_votes": 8790,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3612,
+        "margin_pct": 41.09215017064846,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "76": {
+        "dem_votes": 4668,
+        "rep_votes": 2693,
+        "other_votes": 0,
+        "total_votes": 7361,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1975,
+        "margin_pct": 26.830593669338406,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "77": {
+        "dem_votes": 2320,
+        "rep_votes": 5642,
+        "other_votes": 0,
+        "total_votes": 7962,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3322,
+        "margin_pct": 41.72318512936448,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "78": {
+        "dem_votes": 2349,
+        "rep_votes": 4718,
+        "other_votes": 0,
+        "total_votes": 7067,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2369,
+        "margin_pct": 33.522003679071744,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "79": {
+        "dem_votes": 1991,
+        "rep_votes": 6186,
+        "other_votes": 0,
+        "total_votes": 8177,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 4195,
+        "margin_pct": 51.302433655374834,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "80": {
+        "dem_votes": 4297,
+        "rep_votes": 1987,
+        "other_votes": 0,
+        "total_votes": 6284,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2310,
+        "margin_pct": 36.7600254614895,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "81": {
+        "dem_votes": 1838,
+        "rep_votes": 4822,
+        "other_votes": 0,
+        "total_votes": 6660,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2984,
+        "margin_pct": 44.8048048048048,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "82": {
+        "dem_votes": 2881,
+        "rep_votes": 784,
+        "other_votes": 0,
+        "total_votes": 3665,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2097,
+        "margin_pct": 57.21691678035471,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "83": {
+        "dem_votes": 2030,
+        "rep_votes": 5488,
+        "other_votes": 0,
+        "total_votes": 7518,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3458,
+        "margin_pct": 45.99627560521415,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "84": {
+        "dem_votes": 3431,
+        "rep_votes": 5886,
+        "other_votes": 0,
+        "total_votes": 9317,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2455,
+        "margin_pct": 26.34968337447676,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "85": {
+        "dem_votes": 5140,
+        "rep_votes": 3014,
+        "other_votes": 0,
+        "total_votes": 8154,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2126,
+        "margin_pct": 26.07309296051018,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "86": {
+        "dem_votes": 3235,
+        "rep_votes": 5567,
+        "other_votes": 0,
+        "total_votes": 8802,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2332,
+        "margin_pct": 26.493978641217904,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "87": {
+        "dem_votes": 1797,
+        "rep_votes": 5598,
+        "other_votes": 0,
+        "total_votes": 7395,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3801,
+        "margin_pct": 51.39959432048682,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "88": {
+        "dem_votes": 1087,
+        "rep_votes": 7136,
+        "other_votes": 0,
+        "total_votes": 8223,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 6049,
+        "margin_pct": 73.56196035510155,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "89": {
+        "dem_votes": 2080,
+        "rep_votes": 5621,
+        "other_votes": 0,
+        "total_votes": 7701,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3541,
+        "margin_pct": 45.98104142319179,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "90": {
+        "dem_votes": 3004,
+        "rep_votes": 4822,
+        "other_votes": 0,
+        "total_votes": 7826,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1818,
+        "margin_pct": 23.230258113979044,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "91": {
+        "dem_votes": 4751,
+        "rep_votes": 3735,
+        "other_votes": 0,
+        "total_votes": 8486,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1016,
+        "margin_pct": 11.972660853169927,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "92": {
+        "dem_votes": 2131,
+        "rep_votes": 6919,
+        "other_votes": 0,
+        "total_votes": 9050,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 4788,
+        "margin_pct": 52.90607734806629,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "93": {
+        "dem_votes": 1188,
+        "rep_votes": 4777,
+        "other_votes": 0,
+        "total_votes": 5965,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3589,
+        "margin_pct": 60.16764459346186,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "94": {
+        "dem_votes": 5174,
+        "rep_votes": 1822,
+        "other_votes": 0,
+        "total_votes": 6996,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3352,
+        "margin_pct": 47.913093196112065,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "95": {
+        "dem_votes": 1528,
+        "rep_votes": 5293,
+        "other_votes": 0,
+        "total_votes": 6821,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3765,
+        "margin_pct": 55.19718516346577,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "96": {
+        "dem_votes": 5003,
+        "rep_votes": 4191,
+        "other_votes": 0,
+        "total_votes": 9194,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 812,
+        "margin_pct": 8.831846856645639,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "97": {
+        "dem_votes": 2549,
+        "rep_votes": 5328,
+        "other_votes": 0,
+        "total_votes": 7877,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2779,
+        "margin_pct": 35.27992890694427,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "98": {
+        "dem_votes": 4391,
+        "rep_votes": 2431,
+        "other_votes": 0,
+        "total_votes": 6822,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1960,
+        "margin_pct": 28.730577543242454,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "99": {
+        "dem_votes": 2190,
+        "rep_votes": 5451,
+        "other_votes": 0,
+        "total_votes": 7641,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3261,
+        "margin_pct": 42.677659992147625,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "100": {
+        "dem_votes": 2069,
+        "rep_votes": 4611,
+        "other_votes": 0,
+        "total_votes": 6680,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2542,
+        "margin_pct": 38.053892215568865,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "101": {
+        "dem_votes": 1838,
+        "rep_votes": 4411,
+        "other_votes": 0,
+        "total_votes": 6249,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2573,
+        "margin_pct": 41.17458793406945,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "102": {
+        "dem_votes": 2201,
+        "rep_votes": 2576,
+        "other_votes": 0,
+        "total_votes": 4777,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 375,
+        "margin_pct": 7.85011513502198,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "103": {
+        "dem_votes": 4015,
+        "rep_votes": 1146,
+        "other_votes": 0,
+        "total_votes": 5161,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2869,
+        "margin_pct": 55.59000193760899,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "104": {
+        "dem_votes": 1406,
+        "rep_votes": 5495,
+        "other_votes": 0,
+        "total_votes": 6901,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 4089,
+        "margin_pct": 59.25228227793073,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "105": {
+        "dem_votes": 1320,
+        "rep_votes": 5299,
+        "other_votes": 0,
+        "total_votes": 6619,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3979,
+        "margin_pct": 60.11482096993503,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "106": {
+        "dem_votes": 1153,
+        "rep_votes": 3988,
+        "other_votes": 0,
+        "total_votes": 5141,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2835,
+        "margin_pct": 55.14491344096479,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "107": {
+        "dem_votes": 892,
+        "rep_votes": 4802,
+        "other_votes": 0,
+        "total_votes": 5694,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 3910,
+        "margin_pct": 68.6687741482262,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "108": {
+        "dem_votes": 984,
+        "rep_votes": 3474,
+        "other_votes": 0,
+        "total_votes": 4458,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2490,
+        "margin_pct": 55.85464333781965,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "109": {
+        "dem_votes": 502,
+        "rep_votes": 4781,
+        "other_votes": 0,
+        "total_votes": 5283,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 4279,
+        "margin_pct": 80.99564641302291,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "110": {
+        "dem_votes": 3297,
+        "rep_votes": 1221,
+        "other_votes": 0,
+        "total_votes": 4518,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2076,
+        "margin_pct": 45.949535192563076,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "111": {
+        "dem_votes": 1184,
+        "rep_votes": 3571,
+        "other_votes": 0,
+        "total_votes": 4755,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2387,
+        "margin_pct": 50.19978969505784,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "112": {
+        "dem_votes": 1645,
+        "rep_votes": 3411,
+        "other_votes": 0,
+        "total_votes": 5056,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1766,
+        "margin_pct": 34.928797468354425,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "113": {
+        "dem_votes": 1680,
+        "rep_votes": 3695,
+        "other_votes": 0,
+        "total_votes": 5375,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2015,
+        "margin_pct": 37.48837209302325,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "114": {
+        "dem_votes": 1062,
+        "rep_votes": 3185,
+        "other_votes": 0,
+        "total_votes": 4247,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2123,
+        "margin_pct": 49.988226983753236,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "115": {
+        "dem_votes": 1352,
+        "rep_votes": 1445,
+        "other_votes": 0,
+        "total_votes": 2797,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 93,
+        "margin_pct": 3.324991061851984,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "116": {
+        "dem_votes": 1407,
+        "rep_votes": 4393,
+        "other_votes": 0,
+        "total_votes": 5800,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2986,
+        "margin_pct": 51.48275862068965,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "117": {
+        "dem_votes": 1703,
+        "rep_votes": 3125,
+        "other_votes": 0,
+        "total_votes": 4828,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1422,
+        "margin_pct": 29.453189726594864,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "118": {
+        "dem_votes": 2190,
+        "rep_votes": 3533,
+        "other_votes": 0,
+        "total_votes": 5723,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1343,
+        "margin_pct": 23.46671326227503,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "119": {
+        "dem_votes": 3190,
+        "rep_votes": 725,
+        "other_votes": 0,
+        "total_votes": 3915,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2465,
+        "margin_pct": 62.96296296296296,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "120": {
+        "dem_votes": 1772,
+        "rep_votes": 3942,
+        "other_votes": 0,
+        "total_votes": 5714,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 2170,
+        "margin_pct": 37.97689884494225,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "121": {
+        "dem_votes": 2223,
+        "rep_votes": 4036,
+        "other_votes": 0,
+        "total_votes": 6259,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1813,
+        "margin_pct": 28.966288544495928,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "122": {
+        "dem_votes": 1600,
+        "rep_votes": 3457,
+        "other_votes": 0,
+        "total_votes": 5057,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 1857,
+        "margin_pct": 36.72137631006526,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "RDH election-year precincts, weighted to 2020 Census VTDs",
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1829,
+    "district_lines_year": 2022
+  }
+}

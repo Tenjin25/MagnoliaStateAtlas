@@ -1,0 +1,72 @@
+{
+  "year": 2019,
+  "scope": "congressional",
+  "contest_type": "lieutenant_governor",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 70470,
+        "rep_votes": 140514,
+        "other_votes": 0,
+        "total_votes": 210984,
+        "dem_candidate": "Jay Hughes",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 70044,
+        "margin_pct": 33.19872596974178,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "2": {
+        "dem_votes": 136952,
+        "rep_votes": 98793,
+        "other_votes": 0,
+        "total_votes": 235745,
+        "dem_candidate": "Jay Hughes",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 38159,
+        "margin_pct": 16.186557509173046,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "3": {
+        "dem_votes": 84736,
+        "rep_votes": 156357,
+        "other_votes": 0,
+        "total_votes": 241093,
+        "dem_candidate": "Jay Hughes",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 71621,
+        "margin_pct": 29.706793643946526,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 55508,
+        "rep_votes": 128057,
+        "other_votes": 0,
+        "total_votes": 183565,
+        "dem_candidate": "Jay Hughes",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 72549,
+        "margin_pct": 39.52224007844632,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "VEST election-year precinct boundaries, area-weighted to 2020 Census VTDs",
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1831,
+    "district_lines_year": 2022
+  }
+}

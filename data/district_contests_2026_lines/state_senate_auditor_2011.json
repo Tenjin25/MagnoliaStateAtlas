@@ -1,0 +1,744 @@
+{
+  "year": 2011,
+  "scope": "state_senate",
+  "contest_type": "auditor",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 0,
+        "rep_votes": 7922,
+        "other_votes": 1707,
+        "total_votes": 9629,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 7922,
+        "margin_pct": 82.2723024197736,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 0,
+        "rep_votes": 7286,
+        "other_votes": 1409,
+        "total_votes": 8695,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 7286,
+        "margin_pct": 83.79528464634848,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "3": {
+        "dem_votes": 0,
+        "rep_votes": 9993,
+        "other_votes": 2247,
+        "total_votes": 12240,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 9993,
+        "margin_pct": 81.6421568627451,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 0,
+        "rep_votes": 11377,
+        "other_votes": 3126,
+        "total_votes": 14503,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 11377,
+        "margin_pct": 78.44583879197408,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "5": {
+        "dem_votes": 0,
+        "rep_votes": 11141,
+        "other_votes": 2827,
+        "total_votes": 13968,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 11141,
+        "margin_pct": 79.76088201603666,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "6": {
+        "dem_votes": 0,
+        "rep_votes": 13854,
+        "other_votes": 2122,
+        "total_votes": 15976,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 13854,
+        "margin_pct": 86.71757636454683,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "7": {
+        "dem_votes": 0,
+        "rep_votes": 4220,
+        "other_votes": 1792,
+        "total_votes": 6012,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 4220,
+        "margin_pct": 70.19294743845641,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "8": {
+        "dem_votes": 0,
+        "rep_votes": 7583,
+        "other_votes": 2204,
+        "total_votes": 9787,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 7583,
+        "margin_pct": 77.4803310513947,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "9": {
+        "dem_votes": 0,
+        "rep_votes": 7943,
+        "other_votes": 2383,
+        "total_votes": 10326,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 7943,
+        "margin_pct": 76.92233197753244,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "10": {
+        "dem_votes": 0,
+        "rep_votes": 10198,
+        "other_votes": 4025,
+        "total_votes": 14223,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 10198,
+        "margin_pct": 71.70076636433946,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "11": {
+        "dem_votes": 0,
+        "rep_votes": 3793,
+        "other_votes": 2955,
+        "total_votes": 6748,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 3793,
+        "margin_pct": 56.20924718435092,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "12": {
+        "dem_votes": 0,
+        "rep_votes": 5207,
+        "other_votes": 3664,
+        "total_votes": 8871,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 5207,
+        "margin_pct": 58.69687746590012,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "13": {
+        "dem_votes": 0,
+        "rep_votes": 6437,
+        "other_votes": 5171,
+        "total_votes": 11608,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 6437,
+        "margin_pct": 55.45313576843556,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "14": {
+        "dem_votes": 0,
+        "rep_votes": 9355,
+        "other_votes": 2357,
+        "total_votes": 11712,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 9355,
+        "margin_pct": 79.87534153005464,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "15": {
+        "dem_votes": 0,
+        "rep_votes": 11487,
+        "other_votes": 2881,
+        "total_votes": 14368,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 11487,
+        "margin_pct": 79.94849665924276,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "16": {
+        "dem_votes": 0,
+        "rep_votes": 6813,
+        "other_votes": 4052,
+        "total_votes": 10865,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 6813,
+        "margin_pct": 62.705936493327194,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "17": {
+        "dem_votes": 0,
+        "rep_votes": 6362,
+        "other_votes": 1537,
+        "total_votes": 7899,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 6362,
+        "margin_pct": 80.54184073933409,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "18": {
+        "dem_votes": 0,
+        "rep_votes": 12234,
+        "other_votes": 2602,
+        "total_votes": 14836,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 12234,
+        "margin_pct": 82.46157994068483,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "19": {
+        "dem_votes": 0,
+        "rep_votes": 7883,
+        "other_votes": 1497,
+        "total_votes": 9380,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 7883,
+        "margin_pct": 84.0405117270789,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "20": {
+        "dem_votes": 0,
+        "rep_votes": 14957,
+        "other_votes": 1465,
+        "total_votes": 16422,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 14957,
+        "margin_pct": 91.07904031177688,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "21": {
+        "dem_votes": 0,
+        "rep_votes": 4654,
+        "other_votes": 2620,
+        "total_votes": 7274,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 4654,
+        "margin_pct": 63.981303271927416,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "22": {
+        "dem_votes": 0,
+        "rep_votes": 4815,
+        "other_votes": 1907,
+        "total_votes": 6722,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 4815,
+        "margin_pct": 71.63046712288009,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "23": {
+        "dem_votes": 0,
+        "rep_votes": 11219,
+        "other_votes": 3291,
+        "total_votes": 14510,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 11219,
+        "margin_pct": 77.31909028256375,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "24": {
+        "dem_votes": 0,
+        "rep_votes": 6935,
+        "other_votes": 4529,
+        "total_votes": 11464,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 6935,
+        "margin_pct": 60.493719469644105,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "25": {
+        "dem_votes": 0,
+        "rep_votes": 9311,
+        "other_votes": 1690,
+        "total_votes": 11001,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 9311,
+        "margin_pct": 84.63776020361784,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "26": {
+        "dem_votes": 0,
+        "rep_votes": 7423,
+        "other_votes": 6098,
+        "total_votes": 13521,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 7423,
+        "margin_pct": 54.899785518822576,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "27": {
+        "dem_votes": 0,
+        "rep_votes": 10433,
+        "other_votes": 5849,
+        "total_votes": 16282,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 10433,
+        "margin_pct": 64.07689473037709,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "28": {
+        "dem_votes": 0,
+        "rep_votes": 6281,
+        "other_votes": 6140,
+        "total_votes": 12421,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 6281,
+        "margin_pct": 50.56758715079302,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "29": {
+        "dem_votes": 0,
+        "rep_votes": 7822,
+        "other_votes": 3080,
+        "total_votes": 10902,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 7822,
+        "margin_pct": 71.74830306365804,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "30": {
+        "dem_votes": 0,
+        "rep_votes": 10009,
+        "other_votes": 1418,
+        "total_votes": 11427,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 10009,
+        "margin_pct": 87.59079373413844,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "31": {
+        "dem_votes": 0,
+        "rep_votes": 12456,
+        "other_votes": 2711,
+        "total_votes": 15167,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 12456,
+        "margin_pct": 82.12566756774577,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "32": {
+        "dem_votes": 0,
+        "rep_votes": 8032,
+        "other_votes": 4847,
+        "total_votes": 12879,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 8032,
+        "margin_pct": 62.365090457333636,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "33": {
+        "dem_votes": 0,
+        "rep_votes": 14031,
+        "other_votes": 2559,
+        "total_votes": 16590,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 14031,
+        "margin_pct": 84.5750452079566,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "34": {
+        "dem_votes": 0,
+        "rep_votes": 12963,
+        "other_votes": 3545,
+        "total_votes": 16508,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 12963,
+        "margin_pct": 78.52556336321783,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "35": {
+        "dem_votes": 0,
+        "rep_votes": 10534,
+        "other_votes": 2929,
+        "total_votes": 13463,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 10534,
+        "margin_pct": 78.24407635742405,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "36": {
+        "dem_votes": 0,
+        "rep_votes": 16901,
+        "other_votes": 2320,
+        "total_votes": 19221,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 16901,
+        "margin_pct": 87.92986837313356,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "37": {
+        "dem_votes": 0,
+        "rep_votes": 7858,
+        "other_votes": 3649,
+        "total_votes": 11507,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 7858,
+        "margin_pct": 68.28886764578083,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "38": {
+        "dem_votes": 0,
+        "rep_votes": 8491,
+        "other_votes": 2866,
+        "total_votes": 11357,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 8491,
+        "margin_pct": 74.7644624460685,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "39": {
+        "dem_votes": 0,
+        "rep_votes": 11342,
+        "other_votes": 2799,
+        "total_votes": 14141,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 11342,
+        "margin_pct": 80.20649176154444,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "40": {
+        "dem_votes": 0,
+        "rep_votes": 10894,
+        "other_votes": 2178,
+        "total_votes": 13072,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 10894,
+        "margin_pct": 83.33843329253367,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "41": {
+        "dem_votes": 0,
+        "rep_votes": 15430,
+        "other_votes": 3124,
+        "total_votes": 18554,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 15430,
+        "margin_pct": 83.16266034278323,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "42": {
+        "dem_votes": 0,
+        "rep_votes": 11708,
+        "other_votes": 2045,
+        "total_votes": 13753,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 11708,
+        "margin_pct": 85.13051697811387,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "43": {
+        "dem_votes": 0,
+        "rep_votes": 9818,
+        "other_votes": 2375,
+        "total_votes": 12193,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 9818,
+        "margin_pct": 80.5216107602723,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "44": {
+        "dem_votes": 0,
+        "rep_votes": 9034,
+        "other_votes": 2281,
+        "total_votes": 11315,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 9034,
+        "margin_pct": 79.84091913389307,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "45": {
+        "dem_votes": 0,
+        "rep_votes": 7325,
+        "other_votes": 2023,
+        "total_votes": 9348,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 7325,
+        "margin_pct": 78.35900727428327,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "46": {
+        "dem_votes": 0,
+        "rep_votes": 9213,
+        "other_votes": 2001,
+        "total_votes": 11214,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 9213,
+        "margin_pct": 82.15623327982878,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "47": {
+        "dem_votes": 0,
+        "rep_votes": 10584,
+        "other_votes": 1910,
+        "total_votes": 12494,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 10584,
+        "margin_pct": 84.71266207779735,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "48": {
+        "dem_votes": 0,
+        "rep_votes": 5886,
+        "other_votes": 2460,
+        "total_votes": 8346,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 5886,
+        "margin_pct": 70.52480230050323,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "49": {
+        "dem_votes": 0,
+        "rep_votes": 7317,
+        "other_votes": 2308,
+        "total_votes": 9625,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 7317,
+        "margin_pct": 76.02077922077922,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "50": {
+        "dem_votes": 0,
+        "rep_votes": 5076,
+        "other_votes": 1229,
+        "total_votes": 6305,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 5076,
+        "margin_pct": 80.50753370340999,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "51": {
+        "dem_votes": 0,
+        "rep_votes": 6170,
+        "other_votes": 2215,
+        "total_votes": 8385,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 6170,
+        "margin_pct": 73.58378056052474,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "52": {
+        "dem_votes": 0,
+        "rep_votes": 5949,
+        "other_votes": 1260,
+        "total_votes": 7209,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 5949,
+        "margin_pct": 82.52184769038702,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "match_coverage_pct": 78.1368792365843,
+    "matched_precinct_keys": 1388,
+    "district_lines_year": 2026
+  }
+}

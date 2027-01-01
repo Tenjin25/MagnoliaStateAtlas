@@ -1,0 +1,730 @@
+{
+  "year": 2015,
+  "scope": "state_senate",
+  "contest_type": "insurance_commissioner",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "3": {
+        "dem_votes": 0,
+        "rep_votes": 9624,
+        "other_votes": 0,
+        "total_votes": 9624,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 9624,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 0,
+        "rep_votes": 11975,
+        "other_votes": 0,
+        "total_votes": 11975,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 11975,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "5": {
+        "dem_votes": 0,
+        "rep_votes": 10913,
+        "other_votes": 0,
+        "total_votes": 10913,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 10913,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "6": {
+        "dem_votes": 0,
+        "rep_votes": 9823,
+        "other_votes": 0,
+        "total_votes": 9823,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 9823,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "7": {
+        "dem_votes": 0,
+        "rep_votes": 8481,
+        "other_votes": 0,
+        "total_votes": 8481,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 8481,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "8": {
+        "dem_votes": 0,
+        "rep_votes": 7879,
+        "other_votes": 0,
+        "total_votes": 7879,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 7879,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "9": {
+        "dem_votes": 0,
+        "rep_votes": 5613,
+        "other_votes": 0,
+        "total_votes": 5613,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 5613,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "10": {
+        "dem_votes": 0,
+        "rep_votes": 8327,
+        "other_votes": 0,
+        "total_votes": 8327,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 8327,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "11": {
+        "dem_votes": 0,
+        "rep_votes": 5541,
+        "other_votes": 0,
+        "total_votes": 5541,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 5541,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "12": {
+        "dem_votes": 0,
+        "rep_votes": 7114,
+        "other_votes": 0,
+        "total_votes": 7114,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 7114,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "13": {
+        "dem_votes": 0,
+        "rep_votes": 9111,
+        "other_votes": 0,
+        "total_votes": 9111,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 9111,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "14": {
+        "dem_votes": 0,
+        "rep_votes": 8135,
+        "other_votes": 0,
+        "total_votes": 8135,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 8135,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "15": {
+        "dem_votes": 0,
+        "rep_votes": 11840,
+        "other_votes": 0,
+        "total_votes": 11840,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 11840,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "16": {
+        "dem_votes": 0,
+        "rep_votes": 8741,
+        "other_votes": 0,
+        "total_votes": 8741,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 8741,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "17": {
+        "dem_votes": 0,
+        "rep_votes": 10671,
+        "other_votes": 0,
+        "total_votes": 10671,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 10671,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "18": {
+        "dem_votes": 0,
+        "rep_votes": 12623,
+        "other_votes": 0,
+        "total_votes": 12623,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 12623,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "19": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "20": {
+        "dem_votes": 0,
+        "rep_votes": 8230,
+        "other_votes": 54,
+        "total_votes": 8284,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 8230,
+        "margin_pct": 99.34814099468856,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "21": {
+        "dem_votes": 0,
+        "rep_votes": 5720,
+        "other_votes": 0,
+        "total_votes": 5720,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 5720,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "22": {
+        "dem_votes": 0,
+        "rep_votes": 4432,
+        "other_votes": 0,
+        "total_votes": 4432,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 4432,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "23": {
+        "dem_votes": 0,
+        "rep_votes": 10236,
+        "other_votes": 0,
+        "total_votes": 10236,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 10236,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "24": {
+        "dem_votes": 0,
+        "rep_votes": 8592,
+        "other_votes": 0,
+        "total_votes": 8592,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 8592,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "25": {
+        "dem_votes": 0,
+        "rep_votes": 8499,
+        "other_votes": 0,
+        "total_votes": 8499,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 8499,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "26": {
+        "dem_votes": 0,
+        "rep_votes": 8674,
+        "other_votes": 0,
+        "total_votes": 8674,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 8674,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "27": {
+        "dem_votes": 0,
+        "rep_votes": 11548,
+        "other_votes": 0,
+        "total_votes": 11548,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 11548,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "28": {
+        "dem_votes": 0,
+        "rep_votes": 7775,
+        "other_votes": 0,
+        "total_votes": 7775,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 7775,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "29": {
+        "dem_votes": 0,
+        "rep_votes": 10120,
+        "other_votes": 0,
+        "total_votes": 10120,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 10120,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "30": {
+        "dem_votes": 0,
+        "rep_votes": 4342,
+        "other_votes": 44,
+        "total_votes": 4386,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 4342,
+        "margin_pct": 98.9968080255358,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "31": {
+        "dem_votes": 0,
+        "rep_votes": 12673,
+        "other_votes": 0,
+        "total_votes": 12673,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 12673,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "32": {
+        "dem_votes": 0,
+        "rep_votes": 6348,
+        "other_votes": 0,
+        "total_votes": 6348,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 6348,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "33": {
+        "dem_votes": 0,
+        "rep_votes": 11814,
+        "other_votes": 0,
+        "total_votes": 11814,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 11814,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "34": {
+        "dem_votes": 0,
+        "rep_votes": 10520,
+        "other_votes": 0,
+        "total_votes": 10520,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 10520,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "35": {
+        "dem_votes": 0,
+        "rep_votes": 5171,
+        "other_votes": 0,
+        "total_votes": 5171,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 5171,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "36": {
+        "dem_votes": 0,
+        "rep_votes": 9757,
+        "other_votes": 23,
+        "total_votes": 9780,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 9757,
+        "margin_pct": 99.76482617586913,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "37": {
+        "dem_votes": 0,
+        "rep_votes": 9511,
+        "other_votes": 0,
+        "total_votes": 9511,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 9511,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "38": {
+        "dem_votes": 0,
+        "rep_votes": 6921,
+        "other_votes": 31,
+        "total_votes": 6952,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 6921,
+        "margin_pct": 99.55408515535098,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "39": {
+        "dem_votes": 0,
+        "rep_votes": 11506,
+        "other_votes": 0,
+        "total_votes": 11506,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 11506,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "40": {
+        "dem_votes": 0,
+        "rep_votes": 843,
+        "other_votes": 0,
+        "total_votes": 843,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 843,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "41": {
+        "dem_votes": 0,
+        "rep_votes": 14625,
+        "other_votes": 0,
+        "total_votes": 14625,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 14625,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "42": {
+        "dem_votes": 0,
+        "rep_votes": 10080,
+        "other_votes": 0,
+        "total_votes": 10080,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 10080,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "43": {
+        "dem_votes": 0,
+        "rep_votes": 8980,
+        "other_votes": 0,
+        "total_votes": 8980,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 8980,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "44": {
+        "dem_votes": 0,
+        "rep_votes": 9537,
+        "other_votes": 0,
+        "total_votes": 9537,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 9537,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "45": {
+        "dem_votes": 0,
+        "rep_votes": 7123,
+        "other_votes": 0,
+        "total_votes": 7123,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 7123,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "46": {
+        "dem_votes": 0,
+        "rep_votes": 6658,
+        "other_votes": 0,
+        "total_votes": 6658,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 6658,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "47": {
+        "dem_votes": 0,
+        "rep_votes": 8133,
+        "other_votes": 16,
+        "total_votes": 8149,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 8133,
+        "margin_pct": 99.80365689041601,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "48": {
+        "dem_votes": 0,
+        "rep_votes": 5326,
+        "other_votes": 0,
+        "total_votes": 5326,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 5326,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "49": {
+        "dem_votes": 0,
+        "rep_votes": 5806,
+        "other_votes": 0,
+        "total_votes": 5806,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 5806,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "50": {
+        "dem_votes": 0,
+        "rep_votes": 4467,
+        "other_votes": 0,
+        "total_votes": 4467,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 4467,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "51": {
+        "dem_votes": 0,
+        "rep_votes": 3008,
+        "other_votes": 59,
+        "total_votes": 3067,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 3008,
+        "margin_pct": 98.07629605477666,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "52": {
+        "dem_votes": 0,
+        "rep_votes": 3847,
+        "other_votes": 57,
+        "total_votes": 3904,
+        "dem_candidate": "",
+        "rep_candidate": "Mike Chaney",
+        "margin": 3847,
+        "margin_pct": 98.53995901639344,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "match_coverage_pct": 70.56718061674009,
+    "matched_precinct_keys": 1243,
+    "district_lines_year": 2022
+  }
+}

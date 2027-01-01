@@ -1,0 +1,72 @@
+{
+  "year": 2015,
+  "scope": "congressional",
+  "contest_type": "auditor",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 33527,
+        "rep_votes": 78365,
+        "other_votes": 1272,
+        "total_votes": 113164,
+        "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 44838,
+        "margin_pct": 39.62214131702662,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "2": {
+        "dem_votes": 80197,
+        "rep_votes": 70304,
+        "other_votes": 1895,
+        "total_votes": 152396,
+        "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 9893,
+        "margin_pct": 6.491640200530198,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "3": {
+        "dem_votes": 42278,
+        "rep_votes": 98170,
+        "other_votes": 1378,
+        "total_votes": 141826,
+        "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 55892,
+        "margin_pct": 39.40885310168799,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "4": {
+        "dem_votes": 24312,
+        "rep_votes": 62835,
+        "other_votes": 1773,
+        "total_votes": 88920,
+        "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 38523,
+        "margin_pct": 43.323211875843455,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "match_coverage_pct": 69.4382883941663,
+    "matched_precinct_keys": 1261,
+    "district_lines_year": 2022
+  }
+}

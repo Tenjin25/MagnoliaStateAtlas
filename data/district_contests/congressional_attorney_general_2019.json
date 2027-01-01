@@ -1,0 +1,72 @@
+{
+  "year": 2019,
+  "scope": "congressional",
+  "contest_type": "attorney_general",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 71432,
+        "rep_votes": 140851,
+        "other_votes": 0,
+        "total_votes": 212283,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 69419,
+        "margin_pct": 32.70115835935991,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "2": {
+        "dem_votes": 148735,
+        "rep_votes": 89179,
+        "other_votes": 0,
+        "total_votes": 237914,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 59556,
+        "margin_pct": 25.032574795934664,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "3": {
+        "dem_votes": 90171,
+        "rep_votes": 151159,
+        "other_votes": 0,
+        "total_votes": 241330,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 60988,
+        "margin_pct": 25.271619773753777,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 58108,
+        "rep_votes": 125743,
+        "other_votes": 0,
+        "total_votes": 183851,
+        "dem_candidate": "Jennifer Riley Collins",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 67635,
+        "margin_pct": 36.78794240988626,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "VEST election-year precinct boundaries, area-weighted to 2020 Census VTDs",
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1831,
+    "district_lines_year": 2022
+  }
+}

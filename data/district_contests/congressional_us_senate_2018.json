@@ -1,0 +1,72 @@
+{
+  "year": 2018,
+  "scope": "congressional",
+  "contest_type": "us_senate",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 72001,
+        "rep_votes": 151312,
+        "other_votes": 4720,
+        "total_votes": 228033,
+        "dem_candidate": "David Baria",
+        "rep_candidate": "Roger F. Wicker",
+        "margin": 79311,
+        "margin_pct": 34.78049229716751,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "2": {
+        "dem_votes": 148082,
+        "rep_votes": 95831,
+        "other_votes": 4793,
+        "total_votes": 248706,
+        "dem_candidate": "David Baria",
+        "rep_candidate": "Roger F. Wicker",
+        "margin": 52251,
+        "margin_pct": 21.009143325854623,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "3": {
+        "dem_votes": 86752,
+        "rep_votes": 159131,
+        "other_votes": 4747,
+        "total_votes": 250630,
+        "dem_candidate": "David Baria",
+        "rep_candidate": "Roger F. Wicker",
+        "margin": 72379,
+        "margin_pct": 28.87882536009257,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 62314,
+        "rep_votes": 141295,
+        "other_votes": 4766,
+        "total_votes": 208375,
+        "dem_candidate": "David Baria",
+        "rep_candidate": "Roger F. Wicker",
+        "margin": 78981,
+        "margin_pct": 37.90329934013197,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "VEST election-year precinct boundaries, area-weighted to 2020 Census VTDs",
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1831,
+    "district_lines_year": 2022
+  }
+}

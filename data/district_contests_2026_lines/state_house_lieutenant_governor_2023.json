@@ -1,0 +1,1724 @@
+{
+  "year": 2023,
+  "scope": "state_house",
+  "contest_type": "lieutenant_governor",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 963,
+        "rep_votes": 5566,
+        "other_votes": 0,
+        "total_votes": 6529,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 4603,
+        "margin_pct": 70.50084239546638,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 1083,
+        "rep_votes": 4492,
+        "other_votes": 0,
+        "total_votes": 5575,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3409,
+        "margin_pct": 61.14798206278027,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "3": {
+        "dem_votes": 1028,
+        "rep_votes": 4804,
+        "other_votes": 0,
+        "total_votes": 5832,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3776,
+        "margin_pct": 64.74622770919068,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 1109,
+        "rep_votes": 4878,
+        "other_votes": 0,
+        "total_votes": 5987,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3769,
+        "margin_pct": 62.953064974110575,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "5": {
+        "dem_votes": 3462,
+        "rep_votes": 2434,
+        "other_votes": 0,
+        "total_votes": 5896,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 1028,
+        "margin_pct": 17.435549525101766,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "6": {
+        "dem_votes": 1920,
+        "rep_votes": 3149,
+        "other_votes": 0,
+        "total_votes": 5069,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 1229,
+        "margin_pct": 24.245413296508186,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "7": {
+        "dem_votes": 2117,
+        "rep_votes": 2827,
+        "other_votes": 0,
+        "total_votes": 4944,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 710,
+        "margin_pct": 14.36084142394822,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "8": {
+        "dem_votes": 2064,
+        "rep_votes": 4936,
+        "other_votes": 0,
+        "total_votes": 7000,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2872,
+        "margin_pct": 41.02857142857143,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "9": {
+        "dem_votes": 3933,
+        "rep_votes": 2660,
+        "other_votes": 0,
+        "total_votes": 6593,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 1273,
+        "margin_pct": 19.30835734870317,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "10": {
+        "dem_votes": 3064,
+        "rep_votes": 5243,
+        "other_votes": 0,
+        "total_votes": 8307,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2179,
+        "margin_pct": 26.2308896111713,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "11": {
+        "dem_votes": 3563,
+        "rep_votes": 2814,
+        "other_votes": 0,
+        "total_votes": 6377,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 749,
+        "margin_pct": 11.745334796926453,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "12": {
+        "dem_votes": 956,
+        "rep_votes": 1766,
+        "other_votes": 0,
+        "total_votes": 2722,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 810,
+        "margin_pct": 29.757531227038942,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "13": {
+        "dem_votes": 2992,
+        "rep_votes": 6927,
+        "other_votes": 0,
+        "total_votes": 9919,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3935,
+        "margin_pct": 39.67133783647545,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "14": {
+        "dem_votes": 1055,
+        "rep_votes": 5132,
+        "other_votes": 0,
+        "total_votes": 6187,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 4077,
+        "margin_pct": 65.89623403911428,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "15": {
+        "dem_votes": 1179,
+        "rep_votes": 5403,
+        "other_votes": 0,
+        "total_votes": 6582,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 4224,
+        "margin_pct": 64.17502278942571,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "16": {
+        "dem_votes": 2951,
+        "rep_votes": 2258,
+        "other_votes": 0,
+        "total_votes": 5209,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 693,
+        "margin_pct": 13.30389710117105,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "17": {
+        "dem_votes": 1797,
+        "rep_votes": 4648,
+        "other_votes": 0,
+        "total_votes": 6445,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2851,
+        "margin_pct": 44.23584173778123,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "18": {
+        "dem_votes": 1620,
+        "rep_votes": 5489,
+        "other_votes": 0,
+        "total_votes": 7109,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3869,
+        "margin_pct": 54.423969615979736,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "19": {
+        "dem_votes": 993,
+        "rep_votes": 5632,
+        "other_votes": 0,
+        "total_votes": 6625,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 4639,
+        "margin_pct": 70.02264150943395,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "20": {
+        "dem_votes": 1679,
+        "rep_votes": 2213,
+        "other_votes": 0,
+        "total_votes": 3892,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 534,
+        "margin_pct": 13.720452209660843,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "21": {
+        "dem_votes": 738,
+        "rep_votes": 5766,
+        "other_votes": 0,
+        "total_votes": 6504,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 5028,
+        "margin_pct": 77.30627306273063,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "22": {
+        "dem_votes": 2786,
+        "rep_votes": 4710,
+        "other_votes": 0,
+        "total_votes": 7496,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 1924,
+        "margin_pct": 25.667022411953045,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "23": {
+        "dem_votes": 2390,
+        "rep_votes": 5685,
+        "other_votes": 0,
+        "total_votes": 8075,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3295,
+        "margin_pct": 40.804953560371516,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "24": {
+        "dem_votes": 1894,
+        "rep_votes": 3962,
+        "other_votes": 0,
+        "total_votes": 5856,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2068,
+        "margin_pct": 35.31420765027322,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "25": {
+        "dem_votes": 1754,
+        "rep_votes": 3283,
+        "other_votes": 0,
+        "total_votes": 5037,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 1529,
+        "margin_pct": 30.355370260075443,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "26": {
+        "dem_votes": 4390,
+        "rep_votes": 1776,
+        "other_votes": 0,
+        "total_votes": 6166,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2614,
+        "margin_pct": 42.393772299708075,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "27": {
+        "dem_votes": 3701,
+        "rep_votes": 3190,
+        "other_votes": 0,
+        "total_votes": 6891,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 511,
+        "margin_pct": 7.415469452909592,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "28": {
+        "dem_votes": 1005,
+        "rep_votes": 4437,
+        "other_votes": 0,
+        "total_votes": 5442,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3432,
+        "margin_pct": 63.06504961411245,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "29": {
+        "dem_votes": 3686,
+        "rep_votes": 2603,
+        "other_votes": 0,
+        "total_votes": 6289,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 1083,
+        "margin_pct": 17.220543806646525,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "30": {
+        "dem_votes": 4680,
+        "rep_votes": 3051,
+        "other_votes": 0,
+        "total_votes": 7731,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 1629,
+        "margin_pct": 21.071012805587895,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "31": {
+        "dem_votes": 4259,
+        "rep_votes": 1867,
+        "other_votes": 0,
+        "total_votes": 6126,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2392,
+        "margin_pct": 39.04668625530526,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "32": {
+        "dem_votes": 4598,
+        "rep_votes": 1839,
+        "other_votes": 0,
+        "total_votes": 6437,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2759,
+        "margin_pct": 42.86158148205686,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "33": {
+        "dem_votes": 1826,
+        "rep_votes": 2795,
+        "other_votes": 0,
+        "total_votes": 4621,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 969,
+        "margin_pct": 20.969487123999134,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "34": {
+        "dem_votes": 3081,
+        "rep_votes": 5672,
+        "other_votes": 0,
+        "total_votes": 8753,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2591,
+        "margin_pct": 29.60127956129327,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "35": {
+        "dem_votes": 2237,
+        "rep_votes": 5607,
+        "other_votes": 0,
+        "total_votes": 7844,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3370,
+        "margin_pct": 42.962774094849564,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "36": {
+        "dem_votes": 4996,
+        "rep_votes": 3812,
+        "other_votes": 0,
+        "total_votes": 8808,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 1184,
+        "margin_pct": 13.44232515894641,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "37": {
+        "dem_votes": 2725,
+        "rep_votes": 6148,
+        "other_votes": 0,
+        "total_votes": 8873,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3423,
+        "margin_pct": 38.577707652428714,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "38": {
+        "dem_votes": 2556,
+        "rep_votes": 1953,
+        "other_votes": 0,
+        "total_votes": 4509,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 603,
+        "margin_pct": 13.373253493013973,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "39": {
+        "dem_votes": 2181,
+        "rep_votes": 4302,
+        "other_votes": 0,
+        "total_votes": 6483,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2121,
+        "margin_pct": 32.71633503007867,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "40": {
+        "dem_votes": 1855,
+        "rep_votes": 1141,
+        "other_votes": 0,
+        "total_votes": 2996,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 714,
+        "margin_pct": 23.83177570093458,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "41": {
+        "dem_votes": 4394,
+        "rep_votes": 1723,
+        "other_votes": 0,
+        "total_votes": 6117,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2671,
+        "margin_pct": 43.66519535720124,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "42": {
+        "dem_votes": 4834,
+        "rep_votes": 4063,
+        "other_votes": 0,
+        "total_votes": 8897,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 771,
+        "margin_pct": 8.665842418792852,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "43": {
+        "dem_votes": 2415,
+        "rep_votes": 3758,
+        "other_votes": 0,
+        "total_votes": 6173,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 1343,
+        "margin_pct": 21.75603434310708,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "44": {
+        "dem_votes": 1699,
+        "rep_votes": 4069,
+        "other_votes": 0,
+        "total_votes": 5768,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2370,
+        "margin_pct": 41.08876560332871,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "45": {
+        "dem_votes": 3359,
+        "rep_votes": 4285,
+        "other_votes": 0,
+        "total_votes": 7644,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 926,
+        "margin_pct": 12.114076399790685,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "46": {
+        "dem_votes": 2715,
+        "rep_votes": 4919,
+        "other_votes": 0,
+        "total_votes": 7634,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2204,
+        "margin_pct": 28.87084097458737,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "47": {
+        "dem_votes": 4548,
+        "rep_votes": 2473,
+        "other_votes": 0,
+        "total_votes": 7021,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2075,
+        "margin_pct": 29.554194559179603,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "48": {
+        "dem_votes": 2465,
+        "rep_votes": 5592,
+        "other_votes": 0,
+        "total_votes": 8057,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3127,
+        "margin_pct": 38.81097182574159,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "49": {
+        "dem_votes": 3732,
+        "rep_votes": 1247,
+        "other_votes": 0,
+        "total_votes": 4979,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2485,
+        "margin_pct": 49.90962040570396,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "50": {
+        "dem_votes": 3423,
+        "rep_votes": 2186,
+        "other_votes": 0,
+        "total_votes": 5609,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 1237,
+        "margin_pct": 22.053842039579248,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "51": {
+        "dem_votes": 5644,
+        "rep_votes": 2295,
+        "other_votes": 0,
+        "total_votes": 7939,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3349,
+        "margin_pct": 42.184154175588866,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "52": {
+        "dem_votes": 2060,
+        "rep_votes": 3196,
+        "other_votes": 0,
+        "total_votes": 5256,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 1136,
+        "margin_pct": 21.61339421613394,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "53": {
+        "dem_votes": 2788,
+        "rep_votes": 5252,
+        "other_votes": 0,
+        "total_votes": 8040,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2464,
+        "margin_pct": 30.646766169154226,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "54": {
+        "dem_votes": 2470,
+        "rep_votes": 5978,
+        "other_votes": 0,
+        "total_votes": 8448,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3508,
+        "margin_pct": 41.52462121212121,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "55": {
+        "dem_votes": 3467,
+        "rep_votes": 3000,
+        "other_votes": 0,
+        "total_votes": 6467,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 467,
+        "margin_pct": 7.221277253749807,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "56": {
+        "dem_votes": 2779,
+        "rep_votes": 5512,
+        "other_votes": 0,
+        "total_votes": 8291,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2733,
+        "margin_pct": 32.96345434808829,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "57": {
+        "dem_votes": 5487,
+        "rep_votes": 2693,
+        "other_votes": 0,
+        "total_votes": 8180,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2794,
+        "margin_pct": 34.156479217603916,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "58": {
+        "dem_votes": 1995,
+        "rep_votes": 7283,
+        "other_votes": 0,
+        "total_votes": 9278,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 5288,
+        "margin_pct": 56.99504203492132,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "59": {
+        "dem_votes": 1508,
+        "rep_votes": 5526,
+        "other_votes": 0,
+        "total_votes": 7034,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 4018,
+        "margin_pct": 57.122547625817454,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "60": {
+        "dem_votes": 2017,
+        "rep_votes": 4958,
+        "other_votes": 0,
+        "total_votes": 6975,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2941,
+        "margin_pct": 42.16487455197132,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "61": {
+        "dem_votes": 1299,
+        "rep_votes": 3949,
+        "other_votes": 0,
+        "total_votes": 5248,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2650,
+        "margin_pct": 50.4954268292683,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "62": {
+        "dem_votes": 1444,
+        "rep_votes": 5183,
+        "other_votes": 0,
+        "total_votes": 6627,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3739,
+        "margin_pct": 56.42070318394447,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "63": {
+        "dem_votes": 3906,
+        "rep_votes": 4409,
+        "other_votes": 0,
+        "total_votes": 8315,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 503,
+        "margin_pct": 6.049308478653036,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "64": {
+        "dem_votes": 2620,
+        "rep_votes": 5166,
+        "other_votes": 0,
+        "total_votes": 7786,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2546,
+        "margin_pct": 32.69971744156177,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "65": {
+        "dem_votes": 5132,
+        "rep_votes": 1901,
+        "other_votes": 0,
+        "total_votes": 7033,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3231,
+        "margin_pct": 45.940565903597324,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "66": {
+        "dem_votes": 5242,
+        "rep_votes": 3178,
+        "other_votes": 0,
+        "total_votes": 8420,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2064,
+        "margin_pct": 24.513064133016627,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "67": {
+        "dem_votes": 5341,
+        "rep_votes": 1335,
+        "other_votes": 0,
+        "total_votes": 6676,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 4006,
+        "margin_pct": 60.00599161174356,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "68": {
+        "dem_votes": 2094,
+        "rep_votes": 2954,
+        "other_votes": 0,
+        "total_votes": 5048,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 860,
+        "margin_pct": 17.0364500792393,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "69": {
+        "dem_votes": 4243,
+        "rep_votes": 930,
+        "other_votes": 0,
+        "total_votes": 5173,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3313,
+        "margin_pct": 64.04407500483279,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "70": {
+        "dem_votes": 5172,
+        "rep_votes": 1784,
+        "other_votes": 0,
+        "total_votes": 6956,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3388,
+        "margin_pct": 48.70615296147211,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "71": {
+        "dem_votes": 4175,
+        "rep_votes": 1559,
+        "other_votes": 0,
+        "total_votes": 5734,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2616,
+        "margin_pct": 45.62260202302058,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "72": {
+        "dem_votes": 4498,
+        "rep_votes": 2359,
+        "other_votes": 0,
+        "total_votes": 6857,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2139,
+        "margin_pct": 31.194399883330902,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "73": {
+        "dem_votes": 2465,
+        "rep_votes": 8347,
+        "other_votes": 0,
+        "total_votes": 10812,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 5882,
+        "margin_pct": 54.40251572327044,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "74": {
+        "dem_votes": 2073,
+        "rep_votes": 7556,
+        "other_votes": 0,
+        "total_votes": 9629,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 5483,
+        "margin_pct": 56.942569321840274,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "75": {
+        "dem_votes": 2311,
+        "rep_votes": 5747,
+        "other_votes": 0,
+        "total_votes": 8058,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3436,
+        "margin_pct": 42.64085380987838,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "76": {
+        "dem_votes": 4021,
+        "rep_votes": 3711,
+        "other_votes": 0,
+        "total_votes": 7732,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 310,
+        "margin_pct": 4.009311950336265,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "77": {
+        "dem_votes": 2363,
+        "rep_votes": 4968,
+        "other_votes": 0,
+        "total_votes": 7331,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2605,
+        "margin_pct": 35.5340335561315,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "78": {
+        "dem_votes": 2487,
+        "rep_votes": 5249,
+        "other_votes": 0,
+        "total_votes": 7736,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2762,
+        "margin_pct": 35.70320579110651,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "79": {
+        "dem_votes": 2575,
+        "rep_votes": 6180,
+        "other_votes": 0,
+        "total_votes": 8755,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3605,
+        "margin_pct": 41.17647058823529,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "80": {
+        "dem_votes": 4100,
+        "rep_votes": 2706,
+        "other_votes": 0,
+        "total_votes": 6806,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 1394,
+        "margin_pct": 20.481927710843372,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "81": {
+        "dem_votes": 2031,
+        "rep_votes": 5136,
+        "other_votes": 0,
+        "total_votes": 7167,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3105,
+        "margin_pct": 43.32356634575136,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "82": {
+        "dem_votes": 3344,
+        "rep_votes": 1172,
+        "other_votes": 0,
+        "total_votes": 4516,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2172,
+        "margin_pct": 48.09565987599645,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "83": {
+        "dem_votes": 1669,
+        "rep_votes": 5812,
+        "other_votes": 0,
+        "total_votes": 7481,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 4143,
+        "margin_pct": 55.380296751771155,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "84": {
+        "dem_votes": 2299,
+        "rep_votes": 5498,
+        "other_votes": 0,
+        "total_votes": 7797,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3199,
+        "margin_pct": 41.02860074387585,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "85": {
+        "dem_votes": 4851,
+        "rep_votes": 3169,
+        "other_votes": 0,
+        "total_votes": 8020,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 1682,
+        "margin_pct": 20.972568578553616,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "86": {
+        "dem_votes": 2920,
+        "rep_votes": 5939,
+        "other_votes": 0,
+        "total_votes": 8859,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3019,
+        "margin_pct": 34.078338412913425,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "87": {
+        "dem_votes": 1556,
+        "rep_votes": 5718,
+        "other_votes": 0,
+        "total_votes": 7274,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 4162,
+        "margin_pct": 57.21748693978553,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "88": {
+        "dem_votes": 1441,
+        "rep_votes": 6930,
+        "other_votes": 0,
+        "total_votes": 8371,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 5489,
+        "margin_pct": 65.57161629434954,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "89": {
+        "dem_votes": 1821,
+        "rep_votes": 5150,
+        "other_votes": 0,
+        "total_votes": 6971,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3329,
+        "margin_pct": 47.75498493759862,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "90": {
+        "dem_votes": 3044,
+        "rep_votes": 5402,
+        "other_votes": 0,
+        "total_votes": 8446,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2358,
+        "margin_pct": 27.918541321335542,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "91": {
+        "dem_votes": 3937,
+        "rep_votes": 4699,
+        "other_votes": 0,
+        "total_votes": 8636,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 762,
+        "margin_pct": 8.823529411764707,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "92": {
+        "dem_votes": 1748,
+        "rep_votes": 6295,
+        "other_votes": 0,
+        "total_votes": 8043,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 4547,
+        "margin_pct": 56.53363172945418,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "93": {
+        "dem_votes": 1106,
+        "rep_votes": 4660,
+        "other_votes": 0,
+        "total_votes": 5766,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3554,
+        "margin_pct": 61.63718348942074,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "94": {
+        "dem_votes": 5308,
+        "rep_votes": 2259,
+        "other_votes": 0,
+        "total_votes": 7567,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3049,
+        "margin_pct": 40.29337914629311,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "95": {
+        "dem_votes": 1342,
+        "rep_votes": 5353,
+        "other_votes": 0,
+        "total_votes": 6695,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 4011,
+        "margin_pct": 59.91038088125467,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "96": {
+        "dem_votes": 4767,
+        "rep_votes": 4149,
+        "other_votes": 0,
+        "total_votes": 8916,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 618,
+        "margin_pct": 6.9313593539703895,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "97": {
+        "dem_votes": 2745,
+        "rep_votes": 5491,
+        "other_votes": 0,
+        "total_votes": 8236,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2746,
+        "margin_pct": 33.34142787761049,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "98": {
+        "dem_votes": 3595,
+        "rep_votes": 2200,
+        "other_votes": 0,
+        "total_votes": 5795,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 1395,
+        "margin_pct": 24.072476272648835,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "99": {
+        "dem_votes": 2640,
+        "rep_votes": 5587,
+        "other_votes": 0,
+        "total_votes": 8227,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2947,
+        "margin_pct": 35.82107694177707,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "100": {
+        "dem_votes": 2240,
+        "rep_votes": 5091,
+        "other_votes": 0,
+        "total_votes": 7331,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2851,
+        "margin_pct": 38.88964670577002,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "101": {
+        "dem_votes": 1721,
+        "rep_votes": 4520,
+        "other_votes": 0,
+        "total_votes": 6241,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2799,
+        "margin_pct": 44.848581958019544,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "102": {
+        "dem_votes": 1736,
+        "rep_votes": 2856,
+        "other_votes": 0,
+        "total_votes": 4592,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 1120,
+        "margin_pct": 24.390243902439025,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "103": {
+        "dem_votes": 3702,
+        "rep_votes": 1286,
+        "other_votes": 0,
+        "total_votes": 4988,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2416,
+        "margin_pct": 48.43624699278268,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "104": {
+        "dem_votes": 1250,
+        "rep_votes": 5403,
+        "other_votes": 0,
+        "total_votes": 6653,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 4153,
+        "margin_pct": 62.422967082519165,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "105": {
+        "dem_votes": 1502,
+        "rep_votes": 4967,
+        "other_votes": 0,
+        "total_votes": 6469,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3465,
+        "margin_pct": 53.56314731797804,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "106": {
+        "dem_votes": 1174,
+        "rep_votes": 4209,
+        "other_votes": 0,
+        "total_votes": 5383,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3035,
+        "margin_pct": 56.381200074308005,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "107": {
+        "dem_votes": 856,
+        "rep_votes": 4848,
+        "other_votes": 0,
+        "total_votes": 5704,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3992,
+        "margin_pct": 69.9859747545582,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "108": {
+        "dem_votes": 1005,
+        "rep_votes": 3506,
+        "other_votes": 0,
+        "total_votes": 4511,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2501,
+        "margin_pct": 55.442252272223456,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "109": {
+        "dem_votes": 487,
+        "rep_votes": 4946,
+        "other_votes": 0,
+        "total_votes": 5433,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 4459,
+        "margin_pct": 82.07251978648998,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "110": {
+        "dem_votes": 3049,
+        "rep_votes": 1496,
+        "other_votes": 0,
+        "total_votes": 4545,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 1553,
+        "margin_pct": 34.169416941694166,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "111": {
+        "dem_votes": 1104,
+        "rep_votes": 3817,
+        "other_votes": 0,
+        "total_votes": 4921,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2713,
+        "margin_pct": 55.1310709205446,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "112": {
+        "dem_votes": 1370,
+        "rep_votes": 3325,
+        "other_votes": 0,
+        "total_votes": 4695,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 1955,
+        "margin_pct": 41.640042598509055,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "113": {
+        "dem_votes": 1404,
+        "rep_votes": 4027,
+        "other_votes": 0,
+        "total_votes": 5431,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2623,
+        "margin_pct": 48.29681458294973,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "114": {
+        "dem_votes": 915,
+        "rep_votes": 3341,
+        "other_votes": 0,
+        "total_votes": 4256,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2426,
+        "margin_pct": 57.00187969924813,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "115": {
+        "dem_votes": 1282,
+        "rep_votes": 1820,
+        "other_votes": 0,
+        "total_votes": 3102,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 538,
+        "margin_pct": 17.343649258542875,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "116": {
+        "dem_votes": 1169,
+        "rep_votes": 4396,
+        "other_votes": 0,
+        "total_votes": 5565,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 3227,
+        "margin_pct": 57.9874213836478,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "117": {
+        "dem_votes": 1464,
+        "rep_votes": 3361,
+        "other_votes": 0,
+        "total_votes": 4825,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 1897,
+        "margin_pct": 39.31606217616581,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "118": {
+        "dem_votes": 1510,
+        "rep_votes": 3894,
+        "other_votes": 0,
+        "total_votes": 5404,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2384,
+        "margin_pct": 44.11547002220577,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "119": {
+        "dem_votes": 3010,
+        "rep_votes": 911,
+        "other_votes": 0,
+        "total_votes": 3921,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2099,
+        "margin_pct": 53.53226217801581,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "120": {
+        "dem_votes": 1844,
+        "rep_votes": 4754,
+        "other_votes": 0,
+        "total_votes": 6598,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2910,
+        "margin_pct": 44.10427402243104,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "121": {
+        "dem_votes": 1718,
+        "rep_votes": 3873,
+        "other_votes": 0,
+        "total_votes": 5591,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2155,
+        "margin_pct": 38.54408871400465,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "122": {
+        "dem_votes": 1443,
+        "rep_votes": 3639,
+        "other_votes": 0,
+        "total_votes": 5082,
+        "dem_candidate": "D. Ryan Grover",
+        "rep_candidate": "Delbert Hosemann",
+        "margin": 2196,
+        "margin_pct": 43.21133412042503,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "RDH election-year precincts, weighted to 2020 Census VTDs",
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1829,
+    "district_lines_year": 2026
+  }
+}

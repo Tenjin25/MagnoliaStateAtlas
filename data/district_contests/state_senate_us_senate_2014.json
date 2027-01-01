@@ -1,0 +1,590 @@
+{
+  "year": 2014,
+  "scope": "state_senate",
+  "contest_type": "us_senate",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "3": {
+        "dem_votes": 479,
+        "rep_votes": 494,
+        "other_votes": 9,
+        "total_votes": 982,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 15,
+        "margin_pct": 1.5274949083503055,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "4": {
+        "dem_votes": 1338,
+        "rep_votes": 3023,
+        "other_votes": 67,
+        "total_votes": 4428,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1685,
+        "margin_pct": 38.05329719963866,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "5": {
+        "dem_votes": 1509,
+        "rep_votes": 1473,
+        "other_votes": 32,
+        "total_votes": 3014,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 36,
+        "margin_pct": 1.1944260119442602,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "6": {
+        "dem_votes": 3714,
+        "rep_votes": 9575,
+        "other_votes": 212,
+        "total_votes": 13501,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 5861,
+        "margin_pct": 43.411599140804384,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "7": {
+        "dem_votes": 2808,
+        "rep_votes": 1938,
+        "other_votes": 63,
+        "total_votes": 4809,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 870,
+        "margin_pct": 18.091079226450404,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "8": {
+        "dem_votes": 409,
+        "rep_votes": 936,
+        "other_votes": 30,
+        "total_votes": 1375,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 527,
+        "margin_pct": 38.32727272727273,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "9": {
+        "dem_votes": 2147,
+        "rep_votes": 4058,
+        "other_votes": 73,
+        "total_votes": 6278,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1911,
+        "margin_pct": 30.439630455559097,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "10": {
+        "dem_votes": 631,
+        "rep_votes": 933,
+        "other_votes": 22,
+        "total_votes": 1586,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 302,
+        "margin_pct": 19.041614123581336,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "11": {
+        "dem_votes": 2046,
+        "rep_votes": 1363,
+        "other_votes": 62,
+        "total_votes": 3471,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 683,
+        "margin_pct": 19.67732641889945,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "12": {
+        "dem_votes": 3826,
+        "rep_votes": 3390,
+        "other_votes": 92,
+        "total_votes": 7308,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 436,
+        "margin_pct": 5.966064586754242,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "13": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "14": {
+        "dem_votes": 884,
+        "rep_votes": 2000,
+        "other_votes": 48,
+        "total_votes": 2932,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1116,
+        "margin_pct": 38.062755798090045,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "15": {
+        "dem_votes": 557,
+        "rep_votes": 1420,
+        "other_votes": 42,
+        "total_votes": 2019,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 863,
+        "margin_pct": 42.74393263992075,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "16": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "18": {
+        "dem_votes": 1993,
+        "rep_votes": 3588,
+        "other_votes": 105,
+        "total_votes": 5686,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1595,
+        "margin_pct": 28.051354203306367,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "20": {
+        "dem_votes": 2139,
+        "rep_votes": 8786,
+        "other_votes": 218,
+        "total_votes": 11143,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 6647,
+        "margin_pct": 59.651799335905956,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "21": {
+        "dem_votes": 3502,
+        "rep_votes": 3477,
+        "other_votes": 142,
+        "total_votes": 7121,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 25,
+        "margin_pct": 0.35107428731919677,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "22": {
+        "dem_votes": 2088,
+        "rep_votes": 2402,
+        "other_votes": 54,
+        "total_votes": 4544,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 314,
+        "margin_pct": 6.910211267605634,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "23": {
+        "dem_votes": 494,
+        "rep_votes": 1405,
+        "other_votes": 37,
+        "total_votes": 1936,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 911,
+        "margin_pct": 47.05578512396694,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "24": {
+        "dem_votes": 1200,
+        "rep_votes": 1603,
+        "other_votes": 16,
+        "total_votes": 2819,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 403,
+        "margin_pct": 14.29584959205392,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "25": {
+        "dem_votes": 1251,
+        "rep_votes": 3745,
+        "other_votes": 110,
+        "total_votes": 5106,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2494,
+        "margin_pct": 48.844496670583624,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "26": {
+        "dem_votes": 508,
+        "rep_votes": 984,
+        "other_votes": 29,
+        "total_votes": 1521,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 476,
+        "margin_pct": 31.295200525969758,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "29": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "30": {
+        "dem_votes": 1883,
+        "rep_votes": 5937,
+        "other_votes": 200,
+        "total_votes": 8020,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 4054,
+        "margin_pct": 50.54862842892768,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "31": {
+        "dem_votes": 1646,
+        "rep_votes": 3614,
+        "other_votes": 94,
+        "total_votes": 5354,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1968,
+        "margin_pct": 36.75756443780352,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "32": {
+        "dem_votes": 4653,
+        "rep_votes": 4162,
+        "other_votes": 112,
+        "total_votes": 8927,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 491,
+        "margin_pct": 5.500168029573205,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "33": {
+        "dem_votes": 1629,
+        "rep_votes": 7317,
+        "other_votes": 152,
+        "total_votes": 9098,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 5688,
+        "margin_pct": 62.51923499670258,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "34": {
+        "dem_votes": 3522,
+        "rep_votes": 2866,
+        "other_votes": 168,
+        "total_votes": 6556,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 656,
+        "margin_pct": 10.006101281269068,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "35": {
+        "dem_votes": 860,
+        "rep_votes": 1321,
+        "other_votes": 40,
+        "total_votes": 2221,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 461,
+        "margin_pct": 20.75641602881585,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "36": {
+        "dem_votes": 2121,
+        "rep_votes": 6701,
+        "other_votes": 217,
+        "total_votes": 9039,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 4580,
+        "margin_pct": 50.669321827635805,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "37": {
+        "dem_votes": 3015,
+        "rep_votes": 3506,
+        "other_votes": 98,
+        "total_votes": 6619,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 491,
+        "margin_pct": 7.418038978697688,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "38": {
+        "dem_votes": 2162,
+        "rep_votes": 1873,
+        "other_votes": 85,
+        "total_votes": 4120,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 289,
+        "margin_pct": 7.014563106796117,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "39": {
+        "dem_votes": 720,
+        "rep_votes": 1805,
+        "other_votes": 53,
+        "total_votes": 2578,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1085,
+        "margin_pct": 42.08688906128782,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "40": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "41": {
+        "dem_votes": 333,
+        "rep_votes": 1473,
+        "other_votes": 74,
+        "total_votes": 1880,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1140,
+        "margin_pct": 60.63829787234043,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "42": {
+        "dem_votes": 2719,
+        "rep_votes": 5285,
+        "other_votes": 401,
+        "total_votes": 8405,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2566,
+        "margin_pct": 30.529446757882212,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "43": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "44": {
+        "dem_votes": 2212,
+        "rep_votes": 7819,
+        "other_votes": 324,
+        "total_votes": 10355,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 5607,
+        "margin_pct": 54.1477547078706,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "45": {
+        "dem_votes": 2047,
+        "rep_votes": 5342,
+        "other_votes": 214,
+        "total_votes": 7603,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 3295,
+        "margin_pct": 43.33815599105616,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "47": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Thad Cochran",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "match_coverage_pct": 80.17208026308847,
+    "matched_precinct_keys": 479,
+    "district_lines_year": 2022
+  }
+}

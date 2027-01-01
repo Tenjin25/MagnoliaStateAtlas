@@ -1,0 +1,72 @@
+{
+  "year": 2011,
+  "scope": "congressional",
+  "contest_type": "auditor",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 0,
+        "rep_votes": 115920,
+        "other_votes": 30672,
+        "total_votes": 146592,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 115920,
+        "margin_pct": 79.07662082514734,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 0,
+        "rep_votes": 103425,
+        "other_votes": 55138,
+        "total_votes": 158563,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 103425,
+        "margin_pct": 65.22643996392601,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "3": {
+        "dem_votes": 0,
+        "rep_votes": 144185,
+        "other_votes": 32538,
+        "total_votes": 176723,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 144185,
+        "margin_pct": 81.58813510408946,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 0,
+        "rep_votes": 108429,
+        "other_votes": 25931,
+        "total_votes": 134360,
+        "dem_candidate": "",
+        "rep_candidate": "Stacey E. Pickering",
+        "margin": 108429,
+        "margin_pct": 80.70035724918131,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "match_coverage_pct": 78.1368792365843,
+    "matched_precinct_keys": 1388,
+    "district_lines_year": 2022
+  }
+}

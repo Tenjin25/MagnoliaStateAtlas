@@ -1,0 +1,1668 @@
+{
+  "year": 2015,
+  "scope": "state_house",
+  "contest_type": "governor",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 896,
+        "rep_votes": 4269,
+        "other_votes": 96,
+        "total_votes": 5261,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3373,
+        "margin_pct": 64.11328644744346,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 1054,
+        "rep_votes": 4984,
+        "other_votes": 75,
+        "total_votes": 6113,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3930,
+        "margin_pct": 64.28921969573041,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "3": {
+        "dem_votes": 877,
+        "rep_votes": 4444,
+        "other_votes": 45,
+        "total_votes": 5366,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3567,
+        "margin_pct": 66.47409616101379,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 1024,
+        "rep_votes": 5231,
+        "other_votes": 70,
+        "total_votes": 6325,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 4207,
+        "margin_pct": 66.51383399209486,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "5": {
+        "dem_votes": 1417,
+        "rep_votes": 1067,
+        "other_votes": 25,
+        "total_votes": 2509,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 350,
+        "margin_pct": 13.949780789159028,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "6": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "8": {
+        "dem_votes": 973,
+        "rep_votes": 3470,
+        "other_votes": 70,
+        "total_votes": 4513,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 2497,
+        "margin_pct": 55.32904941280744,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "9": {
+        "dem_votes": 2650,
+        "rep_votes": 2834,
+        "other_votes": 102,
+        "total_votes": 5586,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 184,
+        "margin_pct": 3.293949158610813,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "10": {
+        "dem_votes": 1676,
+        "rep_votes": 2209,
+        "other_votes": 48,
+        "total_votes": 3933,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 533,
+        "margin_pct": 13.551995931858633,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "11": {
+        "dem_votes": 2007,
+        "rep_votes": 2206,
+        "other_votes": 50,
+        "total_votes": 4263,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 199,
+        "margin_pct": 4.668074126202205,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "12": {
+        "dem_votes": 1261,
+        "rep_votes": 694,
+        "other_votes": 40,
+        "total_votes": 1995,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 567,
+        "margin_pct": 28.421052631578945,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "13": {
+        "dem_votes": 2079,
+        "rep_votes": 3208,
+        "other_votes": 85,
+        "total_votes": 5372,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 1129,
+        "margin_pct": 21.01638123603872,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "14": {
+        "dem_votes": 675,
+        "rep_votes": 4367,
+        "other_votes": 46,
+        "total_votes": 5088,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3692,
+        "margin_pct": 72.562893081761,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "15": {
+        "dem_votes": 1001,
+        "rep_votes": 4560,
+        "other_votes": 58,
+        "total_votes": 5619,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3559,
+        "margin_pct": 63.33867236163019,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "16": {
+        "dem_votes": 1965,
+        "rep_votes": 2055,
+        "other_votes": 35,
+        "total_votes": 4055,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 90,
+        "margin_pct": 2.219482120838471,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "17": {
+        "dem_votes": 1181,
+        "rep_votes": 3826,
+        "other_votes": 71,
+        "total_votes": 5078,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 2645,
+        "margin_pct": 52.08743599842458,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "18": {
+        "dem_votes": 1056,
+        "rep_votes": 5011,
+        "other_votes": 66,
+        "total_votes": 6133,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3955,
+        "margin_pct": 64.48720039132562,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "19": {
+        "dem_votes": 670,
+        "rep_votes": 4129,
+        "other_votes": 60,
+        "total_votes": 4859,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3459,
+        "margin_pct": 71.18748713727105,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "21": {
+        "dem_votes": 441,
+        "rep_votes": 3468,
+        "other_votes": 51,
+        "total_votes": 3960,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3027,
+        "margin_pct": 76.43939393939394,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "22": {
+        "dem_votes": 560,
+        "rep_votes": 1620,
+        "other_votes": 25,
+        "total_votes": 2205,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 1060,
+        "margin_pct": 48.07256235827664,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "23": {
+        "dem_votes": 1807,
+        "rep_votes": 4889,
+        "other_votes": 68,
+        "total_votes": 6764,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3082,
+        "margin_pct": 45.56475458308693,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "25": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "26": {
+        "dem_votes": 1667,
+        "rep_votes": 1414,
+        "other_votes": 39,
+        "total_votes": 3120,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 253,
+        "margin_pct": 8.10897435897436,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "27": {
+        "dem_votes": 2866,
+        "rep_votes": 2660,
+        "other_votes": 63,
+        "total_votes": 5589,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 206,
+        "margin_pct": 3.6858114152800145,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "28": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "29": {
+        "dem_votes": 3931,
+        "rep_votes": 2958,
+        "other_votes": 66,
+        "total_votes": 6955,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 973,
+        "margin_pct": 13.989935298346513,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "30": {
+        "dem_votes": 1705,
+        "rep_votes": 2563,
+        "other_votes": 76,
+        "total_votes": 4344,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 858,
+        "margin_pct": 19.751381215469614,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "31": {
+        "dem_votes": 2817,
+        "rep_votes": 3126,
+        "other_votes": 80,
+        "total_votes": 6023,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 309,
+        "margin_pct": 5.130333720737174,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "32": {
+        "dem_votes": 1227,
+        "rep_votes": 1847,
+        "other_votes": 34,
+        "total_votes": 3108,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 620,
+        "margin_pct": 19.948519948519948,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "33": {
+        "dem_votes": 780,
+        "rep_votes": 1925,
+        "other_votes": 68,
+        "total_votes": 2773,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 1145,
+        "margin_pct": 41.29102055535521,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "34": {
+        "dem_votes": 247,
+        "rep_votes": 664,
+        "other_votes": 11,
+        "total_votes": 922,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 417,
+        "margin_pct": 45.22776572668113,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "35": {
+        "dem_votes": 1563,
+        "rep_votes": 5907,
+        "other_votes": 58,
+        "total_votes": 7528,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 4344,
+        "margin_pct": 57.70456960680127,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "36": {
+        "dem_votes": 3409,
+        "rep_votes": 3413,
+        "other_votes": 70,
+        "total_votes": 6892,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 4,
+        "margin_pct": 0.05803830528148578,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "37": {
+        "dem_votes": 1284,
+        "rep_votes": 4368,
+        "other_votes": 35,
+        "total_votes": 5687,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3084,
+        "margin_pct": 54.22894320379814,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "38": {
+        "dem_votes": 2217,
+        "rep_votes": 2356,
+        "other_votes": 49,
+        "total_votes": 4622,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 139,
+        "margin_pct": 3.0073561228905237,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "39": {
+        "dem_votes": 1201,
+        "rep_votes": 4131,
+        "other_votes": 47,
+        "total_votes": 5379,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 2930,
+        "margin_pct": 54.47109128090724,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "41": {
+        "dem_votes": 2104,
+        "rep_votes": 1490,
+        "other_votes": 32,
+        "total_votes": 3626,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 614,
+        "margin_pct": 16.933259790402648,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "42": {
+        "dem_votes": 3458,
+        "rep_votes": 3212,
+        "other_votes": 64,
+        "total_votes": 6734,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 246,
+        "margin_pct": 3.653103653103653,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "43": {
+        "dem_votes": 969,
+        "rep_votes": 2565,
+        "other_votes": 42,
+        "total_votes": 3576,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 1596,
+        "margin_pct": 44.63087248322148,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "44": {
+        "dem_votes": 686,
+        "rep_votes": 4826,
+        "other_votes": 46,
+        "total_votes": 5558,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 4140,
+        "margin_pct": 74.48722562072689,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "45": {
+        "dem_votes": 2376,
+        "rep_votes": 3553,
+        "other_votes": 62,
+        "total_votes": 5991,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 1177,
+        "margin_pct": 19.646135870472374,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "46": {
+        "dem_votes": 2253,
+        "rep_votes": 5533,
+        "other_votes": 58,
+        "total_votes": 7844,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3280,
+        "margin_pct": 41.81540030596634,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "47": {
+        "dem_votes": 1050,
+        "rep_votes": 1256,
+        "other_votes": 21,
+        "total_votes": 2327,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 206,
+        "margin_pct": 8.852599914052428,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "48": {
+        "dem_votes": 1441,
+        "rep_votes": 4792,
+        "other_votes": 55,
+        "total_votes": 6288,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3351,
+        "margin_pct": 53.291984732824424,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "49": {
+        "dem_votes": 2084,
+        "rep_votes": 1894,
+        "other_votes": 44,
+        "total_votes": 4022,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 190,
+        "margin_pct": 4.724017901541522,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "50": {
+        "dem_votes": 1687,
+        "rep_votes": 1930,
+        "other_votes": 47,
+        "total_votes": 3664,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 243,
+        "margin_pct": 6.632096069868995,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "51": {
+        "dem_votes": 1250,
+        "rep_votes": 697,
+        "other_votes": 19,
+        "total_votes": 1966,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 553,
+        "margin_pct": 28.12817904374364,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "52": {
+        "dem_votes": 479,
+        "rep_votes": 1094,
+        "other_votes": 17,
+        "total_votes": 1590,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 615,
+        "margin_pct": 38.67924528301887,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "53": {
+        "dem_votes": 933,
+        "rep_votes": 4442,
+        "other_votes": 44,
+        "total_votes": 5419,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3509,
+        "margin_pct": 64.75364458387156,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "54": {
+        "dem_votes": 1097,
+        "rep_votes": 5055,
+        "other_votes": 55,
+        "total_votes": 6207,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3958,
+        "margin_pct": 63.76671499919446,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "55": {
+        "dem_votes": 2202,
+        "rep_votes": 2086,
+        "other_votes": 53,
+        "total_votes": 4341,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 116,
+        "margin_pct": 2.67219534669431,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "56": {
+        "dem_votes": 1466,
+        "rep_votes": 3942,
+        "other_votes": 83,
+        "total_votes": 5491,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 2476,
+        "margin_pct": 45.0919686760153,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "57": {
+        "dem_votes": 2014,
+        "rep_votes": 1427,
+        "other_votes": 48,
+        "total_votes": 3489,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 587,
+        "margin_pct": 16.824304958440813,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "58": {
+        "dem_votes": 266,
+        "rep_votes": 1678,
+        "other_votes": 17,
+        "total_votes": 1961,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 1412,
+        "margin_pct": 72.00407955124936,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "59": {
+        "dem_votes": 557,
+        "rep_votes": 3006,
+        "other_votes": 59,
+        "total_votes": 3622,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 2449,
+        "margin_pct": 67.61457758144671,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "60": {
+        "dem_votes": 479,
+        "rep_votes": 1846,
+        "other_votes": 35,
+        "total_votes": 2360,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 1367,
+        "margin_pct": 57.92372881355933,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "61": {
+        "dem_votes": 299,
+        "rep_votes": 1763,
+        "other_votes": 34,
+        "total_votes": 2096,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 1464,
+        "margin_pct": 69.8473282442748,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "62": {
+        "dem_votes": 588,
+        "rep_votes": 2330,
+        "other_votes": 32,
+        "total_votes": 2950,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 1742,
+        "margin_pct": 59.05084745762712,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "63": {
+        "dem_votes": 3627,
+        "rep_votes": 4004,
+        "other_votes": 81,
+        "total_votes": 7712,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 377,
+        "margin_pct": 4.888485477178423,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "64": {
+        "dem_votes": 2181,
+        "rep_votes": 4805,
+        "other_votes": 119,
+        "total_votes": 7105,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 2624,
+        "margin_pct": 36.93173821252639,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "65": {
+        "dem_votes": 3691,
+        "rep_votes": 1468,
+        "other_votes": 109,
+        "total_votes": 5268,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 2223,
+        "margin_pct": 42.19817767653758,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "66": {
+        "dem_votes": 3304,
+        "rep_votes": 3095,
+        "other_votes": 112,
+        "total_votes": 6511,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 209,
+        "margin_pct": 3.2099523882660117,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "67": {
+        "dem_votes": 4491,
+        "rep_votes": 1343,
+        "other_votes": 113,
+        "total_votes": 5947,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3148,
+        "margin_pct": 52.93425256431814,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "68": {
+        "dem_votes": 1600,
+        "rep_votes": 556,
+        "other_votes": 42,
+        "total_votes": 2198,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 1044,
+        "margin_pct": 47.49772520473157,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "69": {
+        "dem_votes": 3471,
+        "rep_votes": 740,
+        "other_votes": 107,
+        "total_votes": 4318,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 2731,
+        "margin_pct": 63.246873552570634,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "70": {
+        "dem_votes": 4263,
+        "rep_votes": 1458,
+        "other_votes": 119,
+        "total_votes": 5840,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 2805,
+        "margin_pct": 48.03082191780822,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "71": {
+        "dem_votes": 2810,
+        "rep_votes": 1840,
+        "other_votes": 89,
+        "total_votes": 4739,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 970,
+        "margin_pct": 20.468453260181473,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "72": {
+        "dem_votes": 3184,
+        "rep_votes": 1613,
+        "other_votes": 75,
+        "total_votes": 4872,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 1571,
+        "margin_pct": 32.245484400656814,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "73": {
+        "dem_votes": 598,
+        "rep_votes": 2150,
+        "other_votes": 49,
+        "total_votes": 2797,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 1552,
+        "margin_pct": 55.488022881658914,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "74": {
+        "dem_votes": 603,
+        "rep_votes": 3787,
+        "other_votes": 67,
+        "total_votes": 4457,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3184,
+        "margin_pct": 71.43818712138209,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "75": {
+        "dem_votes": 1221,
+        "rep_votes": 3830,
+        "other_votes": 60,
+        "total_votes": 5111,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 2609,
+        "margin_pct": 51.04676188612795,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "76": {
+        "dem_votes": 3197,
+        "rep_votes": 2621,
+        "other_votes": 85,
+        "total_votes": 5903,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 576,
+        "margin_pct": 9.757750296459427,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "77": {
+        "dem_votes": 1537,
+        "rep_votes": 4605,
+        "other_votes": 57,
+        "total_votes": 6199,
+        "dem_candidate": "Rober Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3068,
+        "margin_pct": 49.49185352476206,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "78": {
+        "dem_votes": 1714,
+        "rep_votes": 2913,
+        "other_votes": 71,
+        "total_votes": 4698,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 1199,
+        "margin_pct": 25.52149851000426,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "79": {
+        "dem_votes": 1660,
+        "rep_votes": 6766,
+        "other_votes": 108,
+        "total_votes": 8534,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 5106,
+        "margin_pct": 59.831263182563866,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "80": {
+        "dem_votes": 3023,
+        "rep_votes": 1933,
+        "other_votes": 89,
+        "total_votes": 5045,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 1090,
+        "margin_pct": 21.605550049554015,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "81": {
+        "dem_votes": 1167,
+        "rep_votes": 4928,
+        "other_votes": 58,
+        "total_votes": 6153,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3761,
+        "margin_pct": 61.124654640013,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "82": {
+        "dem_votes": 30,
+        "rep_votes": 195,
+        "other_votes": 0,
+        "total_votes": 225,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 165,
+        "margin_pct": 73.33333333333333,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "83": {
+        "dem_votes": 608,
+        "rep_votes": 3807,
+        "other_votes": 37,
+        "total_votes": 4452,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3199,
+        "margin_pct": 71.85534591194968,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "84": {
+        "dem_votes": 2524,
+        "rep_votes": 5895,
+        "other_votes": 128,
+        "total_votes": 8547,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3371,
+        "margin_pct": 39.44073944073944,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "85": {
+        "dem_votes": 1570,
+        "rep_votes": 2550,
+        "other_votes": 53,
+        "total_votes": 4173,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 980,
+        "margin_pct": 23.484303858135632,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "86": {
+        "dem_votes": 1132,
+        "rep_votes": 3093,
+        "other_votes": 59,
+        "total_votes": 4284,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 1961,
+        "margin_pct": 45.774976657329596,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "87": {
+        "dem_votes": 775,
+        "rep_votes": 5200,
+        "other_votes": 70,
+        "total_votes": 6045,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 4425,
+        "margin_pct": 73.20099255583126,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "88": {
+        "dem_votes": 531,
+        "rep_votes": 5038,
+        "other_votes": 70,
+        "total_votes": 5639,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 4507,
+        "margin_pct": 79.92551870899096,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "89": {
+        "dem_votes": 630,
+        "rep_votes": 3730,
+        "other_votes": 57,
+        "total_votes": 4417,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3100,
+        "margin_pct": 70.18338238623501,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "90": {
+        "dem_votes": 4427,
+        "rep_votes": 2257,
+        "other_votes": 80,
+        "total_votes": 6764,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 2170,
+        "margin_pct": 32.0816085156712,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "91": {
+        "dem_votes": 1790,
+        "rep_votes": 2370,
+        "other_votes": 56,
+        "total_votes": 4216,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 580,
+        "margin_pct": 13.757115749525617,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "92": {
+        "dem_votes": 1132,
+        "rep_votes": 5661,
+        "other_votes": 49,
+        "total_votes": 6842,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 4529,
+        "margin_pct": 66.19409529377374,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "93": {
+        "dem_votes": 860,
+        "rep_votes": 2778,
+        "other_votes": 77,
+        "total_votes": 3715,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 1918,
+        "margin_pct": 51.628532974428,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "94": {
+        "dem_votes": 3190,
+        "rep_votes": 1372,
+        "other_votes": 67,
+        "total_votes": 4629,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 1818,
+        "margin_pct": 39.27414128321452,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "95": {
+        "dem_votes": 175,
+        "rep_votes": 1310,
+        "other_votes": 31,
+        "total_votes": 1516,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 1135,
+        "margin_pct": 74.86807387862797,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "96": {
+        "dem_votes": 1979,
+        "rep_votes": 2839,
+        "other_votes": 76,
+        "total_votes": 4894,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 860,
+        "margin_pct": 17.57253780138946,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "97": {
+        "dem_votes": 1165,
+        "rep_votes": 3717,
+        "other_votes": 48,
+        "total_votes": 4930,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 2552,
+        "margin_pct": 51.76470588235295,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "98": {
+        "dem_votes": 1000,
+        "rep_votes": 1066,
+        "other_votes": 37,
+        "total_votes": 2103,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 66,
+        "margin_pct": 3.138373751783167,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "99": {
+        "dem_votes": 1380,
+        "rep_votes": 4883,
+        "other_votes": 78,
+        "total_votes": 6341,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3503,
+        "margin_pct": 55.24365242075382,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "100": {
+        "dem_votes": 1238,
+        "rep_votes": 5121,
+        "other_votes": 65,
+        "total_votes": 6424,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3883,
+        "margin_pct": 60.445205479452056,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "101": {
+        "dem_votes": 582,
+        "rep_votes": 3020,
+        "other_votes": 44,
+        "total_votes": 3646,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 2438,
+        "margin_pct": 66.86780032912782,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "102": {
+        "dem_votes": 614,
+        "rep_votes": 1488,
+        "other_votes": 34,
+        "total_votes": 2136,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 874,
+        "margin_pct": 40.91760299625468,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "103": {
+        "dem_votes": 1495,
+        "rep_votes": 1475,
+        "other_votes": 51,
+        "total_votes": 3021,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 20,
+        "margin_pct": 0.66203243958954,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c7ddf0"
+        }
+      },
+      "104": {
+        "dem_votes": 558,
+        "rep_votes": 3029,
+        "other_votes": 55,
+        "total_votes": 3642,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 2471,
+        "margin_pct": 67.84733662822624,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "105": {
+        "dem_votes": 569,
+        "rep_votes": 3625,
+        "other_votes": 82,
+        "total_votes": 4276,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3056,
+        "margin_pct": 71.46866230121609,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "106": {
+        "dem_votes": 231,
+        "rep_votes": 386,
+        "other_votes": 15,
+        "total_votes": 632,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 155,
+        "margin_pct": 24.525316455696203,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "107": {
+        "dem_votes": 363,
+        "rep_votes": 3130,
+        "other_votes": 76,
+        "total_votes": 3569,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 2767,
+        "margin_pct": 77.52871952927991,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "108": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "109": {
+        "dem_votes": 285,
+        "rep_votes": 4158,
+        "other_votes": 75,
+        "total_votes": 4518,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 3873,
+        "margin_pct": 85.72377158034529,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "110": {
+        "dem_votes": 1356,
+        "rep_votes": 816,
+        "other_votes": 42,
+        "total_votes": 2214,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 540,
+        "margin_pct": 24.390243902439025,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "111": {
+        "dem_votes": 204,
+        "rep_votes": 1369,
+        "other_votes": 20,
+        "total_votes": 1593,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 1165,
+        "margin_pct": 73.13245448838668,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "112": {
+        "dem_votes": 617,
+        "rep_votes": 1404,
+        "other_votes": 39,
+        "total_votes": 2060,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 787,
+        "margin_pct": 38.20388349514563,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "113": {
+        "dem_votes": 172,
+        "rep_votes": 722,
+        "other_votes": 25,
+        "total_votes": 919,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 550,
+        "margin_pct": 59.847660500544066,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "114": {
+        "dem_votes": 143,
+        "rep_votes": 1147,
+        "other_votes": 23,
+        "total_votes": 1313,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 1004,
+        "margin_pct": 76.46610814927647,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "115": {
+        "dem_votes": 685,
+        "rep_votes": 1088,
+        "other_votes": 37,
+        "total_votes": 1810,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 403,
+        "margin_pct": 22.265193370165743,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "116": {
+        "dem_votes": 583,
+        "rep_votes": 3404,
+        "other_votes": 103,
+        "total_votes": 4090,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 2821,
+        "margin_pct": 68.97310513447434,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "117": {
+        "dem_votes": 774,
+        "rep_votes": 2298,
+        "other_votes": 80,
+        "total_votes": 3152,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 1524,
+        "margin_pct": 48.3502538071066,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "118": {
+        "dem_votes": 875,
+        "rep_votes": 1463,
+        "other_votes": 68,
+        "total_votes": 2406,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 588,
+        "margin_pct": 24.438902743142144,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "119": {
+        "dem_votes": 1568,
+        "rep_votes": 752,
+        "other_votes": 46,
+        "total_votes": 2366,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 816,
+        "margin_pct": 34.48858833474218,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "120": {
+        "dem_votes": 450,
+        "rep_votes": 1777,
+        "other_votes": 63,
+        "total_votes": 2290,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 1327,
+        "margin_pct": 57.94759825327511,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "121": {
+        "dem_votes": 794,
+        "rep_votes": 2394,
+        "other_votes": 55,
+        "total_votes": 3243,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 1600,
+        "margin_pct": 49.33703361085415,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "122": {
+        "dem_votes": 1138,
+        "rep_votes": 3292,
+        "other_votes": 104,
+        "total_votes": 4534,
+        "dem_candidate": "Robert Gray",
+        "rep_candidate": "Phil Bryant",
+        "margin": 2154,
+        "margin_pct": 47.507719453021615,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "match_coverage_pct": 68.93627756425455,
+    "matched_precinct_keys": 1261,
+    "district_lines_year": 2022
+  }
+}

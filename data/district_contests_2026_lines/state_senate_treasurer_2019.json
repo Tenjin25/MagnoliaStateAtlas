@@ -1,0 +1,744 @@
+{
+  "year": 2019,
+  "scope": "state_senate",
+  "contest_type": "treasurer",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 3296,
+        "rep_votes": 8679,
+        "other_votes": 0,
+        "total_votes": 11975,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 5383,
+        "margin_pct": 44.95198329853862,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 4021,
+        "rep_votes": 7893,
+        "other_votes": 0,
+        "total_votes": 11914,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 3872,
+        "margin_pct": 32.49958032566728,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "3": {
+        "dem_votes": 4601,
+        "rep_votes": 13504,
+        "other_votes": 0,
+        "total_votes": 18105,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 8903,
+        "margin_pct": 49.17426125379729,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 3260,
+        "rep_votes": 14897,
+        "other_votes": 0,
+        "total_votes": 18157,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 11637,
+        "margin_pct": 64.09098419342402,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "5": {
+        "dem_votes": 3085,
+        "rep_votes": 16366,
+        "other_votes": 0,
+        "total_votes": 19451,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 13281,
+        "margin_pct": 68.27926584751427,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "6": {
+        "dem_votes": 4164,
+        "rep_votes": 14033,
+        "other_votes": 0,
+        "total_votes": 18197,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 9869,
+        "margin_pct": 54.23421443095015,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "7": {
+        "dem_votes": 7476,
+        "rep_votes": 9568,
+        "other_votes": 0,
+        "total_votes": 17044,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 2092,
+        "margin_pct": 12.274114057732927,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "8": {
+        "dem_votes": 7609,
+        "rep_votes": 14037,
+        "other_votes": 0,
+        "total_votes": 21646,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 6428,
+        "margin_pct": 29.696017739998155,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "9": {
+        "dem_votes": 5441,
+        "rep_votes": 9464,
+        "other_votes": 0,
+        "total_votes": 14905,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 4023,
+        "margin_pct": 26.990942636699096,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "10": {
+        "dem_votes": 6555,
+        "rep_votes": 10898,
+        "other_votes": 0,
+        "total_votes": 17453,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 4343,
+        "margin_pct": 24.883974101873605,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "11": {
+        "dem_votes": 6610,
+        "rep_votes": 4596,
+        "other_votes": 0,
+        "total_votes": 11206,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 2014,
+        "margin_pct": 17.97251472425486,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "12": {
+        "dem_votes": 10004,
+        "rep_votes": 5062,
+        "other_votes": 0,
+        "total_votes": 15066,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 4942,
+        "margin_pct": 32.80233638656578,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "13": {
+        "dem_votes": 7914,
+        "rep_votes": 5176,
+        "other_votes": 0,
+        "total_votes": 13090,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 2738,
+        "margin_pct": 20.916730328495035,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "14": {
+        "dem_votes": 6432,
+        "rep_votes": 11599,
+        "other_votes": 0,
+        "total_votes": 18031,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 5167,
+        "margin_pct": 28.656203205590376,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "15": {
+        "dem_votes": 4962,
+        "rep_votes": 10956,
+        "other_votes": 0,
+        "total_votes": 15918,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 5994,
+        "margin_pct": 37.65548435733132,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "16": {
+        "dem_votes": 10132,
+        "rep_votes": 6281,
+        "other_votes": 0,
+        "total_votes": 16413,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 3851,
+        "margin_pct": 23.463108511545727,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "17": {
+        "dem_votes": 6171,
+        "rep_votes": 11305,
+        "other_votes": 0,
+        "total_votes": 17476,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 5134,
+        "margin_pct": 29.377431906614788,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "18": {
+        "dem_votes": 5056,
+        "rep_votes": 11587,
+        "other_votes": 0,
+        "total_votes": 16643,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 6531,
+        "margin_pct": 39.24172324701075,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "19": {
+        "dem_votes": 3373,
+        "rep_votes": 8044,
+        "other_votes": 0,
+        "total_votes": 11417,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 4671,
+        "margin_pct": 40.91267408250854,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "20": {
+        "dem_votes": 3871,
+        "rep_votes": 14391,
+        "other_votes": 0,
+        "total_votes": 18262,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 10520,
+        "margin_pct": 57.60595772642646,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "21": {
+        "dem_votes": 13424,
+        "rep_votes": 6521,
+        "other_votes": 0,
+        "total_votes": 19945,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 6903,
+        "margin_pct": 34.61017798947105,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "22": {
+        "dem_votes": 8812,
+        "rep_votes": 10206,
+        "other_votes": 0,
+        "total_votes": 19018,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 1394,
+        "margin_pct": 7.329897991376591,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "23": {
+        "dem_votes": 7392,
+        "rep_votes": 10992,
+        "other_votes": 0,
+        "total_votes": 18384,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 3600,
+        "margin_pct": 19.5822454308094,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "24": {
+        "dem_votes": 10508,
+        "rep_votes": 7612,
+        "other_votes": 0,
+        "total_votes": 18120,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 2896,
+        "margin_pct": 15.98233995584989,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "25": {
+        "dem_votes": 6585,
+        "rep_votes": 14836,
+        "other_votes": 0,
+        "total_votes": 21421,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 8251,
+        "margin_pct": 38.518276457681715,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "26": {
+        "dem_votes": 13697,
+        "rep_votes": 4375,
+        "other_votes": 0,
+        "total_votes": 18072,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 9322,
+        "margin_pct": 51.58255865427181,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "27": {
+        "dem_votes": 12265,
+        "rep_votes": 6030,
+        "other_votes": 0,
+        "total_votes": 18295,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 6235,
+        "margin_pct": 34.080349822355835,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "28": {
+        "dem_votes": 12528,
+        "rep_votes": 2232,
+        "other_votes": 0,
+        "total_votes": 14760,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 10296,
+        "margin_pct": 69.7560975609756,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "29": {
+        "dem_votes": 9740,
+        "rep_votes": 6655,
+        "other_votes": 0,
+        "total_votes": 16395,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 3085,
+        "margin_pct": 18.81671241232083,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "30": {
+        "dem_votes": 3677,
+        "rep_votes": 9776,
+        "other_votes": 0,
+        "total_votes": 13453,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 6099,
+        "margin_pct": 45.3356128744518,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "31": {
+        "dem_votes": 5377,
+        "rep_votes": 11861,
+        "other_votes": 0,
+        "total_votes": 17238,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 6484,
+        "margin_pct": 37.614572456201415,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "32": {
+        "dem_votes": 10296,
+        "rep_votes": 6391,
+        "other_votes": 0,
+        "total_votes": 16687,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 3905,
+        "margin_pct": 23.401450230718524,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "33": {
+        "dem_votes": 4828,
+        "rep_votes": 13985,
+        "other_votes": 0,
+        "total_votes": 18813,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 9157,
+        "margin_pct": 48.673789400946156,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "34": {
+        "dem_votes": 7282,
+        "rep_votes": 12348,
+        "other_votes": 0,
+        "total_votes": 19630,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 5066,
+        "margin_pct": 25.80743759551706,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "35": {
+        "dem_votes": 8357,
+        "rep_votes": 12181,
+        "other_votes": 0,
+        "total_votes": 20538,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 3824,
+        "margin_pct": 18.6191449995131,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "36": {
+        "dem_votes": 4565,
+        "rep_votes": 16287,
+        "other_votes": 0,
+        "total_votes": 20852,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 11722,
+        "margin_pct": 56.215231152887014,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "37": {
+        "dem_votes": 14696,
+        "rep_votes": 7249,
+        "other_votes": 0,
+        "total_votes": 21945,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 7447,
+        "margin_pct": 33.934837092731826,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "38": {
+        "dem_votes": 9530,
+        "rep_votes": 12469,
+        "other_votes": 0,
+        "total_votes": 21999,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 2939,
+        "margin_pct": 13.35969816809855,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "39": {
+        "dem_votes": 6408,
+        "rep_votes": 12893,
+        "other_votes": 0,
+        "total_votes": 19301,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 6485,
+        "margin_pct": 33.59929537329672,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "40": {
+        "dem_votes": 2717,
+        "rep_votes": 11401,
+        "other_votes": 0,
+        "total_votes": 14118,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 8684,
+        "margin_pct": 61.51012891344383,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "41": {
+        "dem_votes": 5015,
+        "rep_votes": 13899,
+        "other_votes": 0,
+        "total_votes": 18914,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 8884,
+        "margin_pct": 46.9704980437771,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "42": {
+        "dem_votes": 4607,
+        "rep_votes": 13781,
+        "other_votes": 0,
+        "total_votes": 18388,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 9174,
+        "margin_pct": 49.8912334130955,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "43": {
+        "dem_votes": 4118,
+        "rep_votes": 12534,
+        "other_votes": 0,
+        "total_votes": 16652,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 8416,
+        "margin_pct": 50.54047561854432,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "44": {
+        "dem_votes": 5020,
+        "rep_votes": 8630,
+        "other_votes": 0,
+        "total_votes": 13650,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 3610,
+        "margin_pct": 26.44688644688645,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "45": {
+        "dem_votes": 5827,
+        "rep_votes": 11194,
+        "other_votes": 0,
+        "total_votes": 17021,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 5367,
+        "margin_pct": 31.531637389107576,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "46": {
+        "dem_votes": 3477,
+        "rep_votes": 10320,
+        "other_votes": 0,
+        "total_votes": 13797,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 6843,
+        "margin_pct": 49.59773863883453,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "47": {
+        "dem_votes": 2349,
+        "rep_votes": 11699,
+        "other_votes": 0,
+        "total_votes": 14048,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 9350,
+        "margin_pct": 66.55751708428245,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "48": {
+        "dem_votes": 5367,
+        "rep_votes": 8638,
+        "other_votes": 0,
+        "total_votes": 14005,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 3271,
+        "margin_pct": 23.355944305605142,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "49": {
+        "dem_votes": 4957,
+        "rep_votes": 8756,
+        "other_votes": 0,
+        "total_votes": 13713,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 3799,
+        "margin_pct": 27.70363888281193,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "50": {
+        "dem_votes": 3107,
+        "rep_votes": 6289,
+        "other_votes": 0,
+        "total_votes": 9396,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 3182,
+        "margin_pct": 33.86547467007237,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "51": {
+        "dem_votes": 5068,
+        "rep_votes": 9531,
+        "other_votes": 0,
+        "total_votes": 14599,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 4463,
+        "margin_pct": 30.570587026508665,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "52": {
+        "dem_votes": 3809,
+        "rep_votes": 8487,
+        "other_votes": 0,
+        "total_votes": 12296,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "David McRae",
+        "margin": 4678,
+        "margin_pct": 38.04489264801562,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "VEST election-year precinct boundaries, area-weighted to 2020 Census VTDs",
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1831,
+    "district_lines_year": 2026
+  }
+}

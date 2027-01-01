@@ -1,0 +1,72 @@
+{
+  "year": 2012,
+  "scope": "congressional",
+  "contest_type": "us_senate",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 86338,
+        "rep_votes": 168147,
+        "other_votes": 4712,
+        "total_votes": 259197,
+        "dem_candidate": "Albert N. Gore Jr.",
+        "rep_candidate": "Roger F. Wicker",
+        "margin": 81809,
+        "margin_pct": 31.562479504006607,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "2": {
+        "dem_votes": 158040,
+        "rep_votes": 103915,
+        "other_votes": 5671,
+        "total_votes": 267626,
+        "dem_candidate": "Albert N. Gore Jr.",
+        "rep_candidate": "Roger F. Wicker",
+        "margin": 54125,
+        "margin_pct": 20.224118732858543,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "3": {
+        "dem_votes": 92975,
+        "rep_votes": 185745,
+        "other_votes": 5755,
+        "total_votes": 284475,
+        "dem_candidate": "Albert N. Gore Jr.",
+        "rep_candidate": "Roger F. Wicker",
+        "margin": 92770,
+        "margin_pct": 32.61094999560594,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "4": {
+        "dem_votes": 90016,
+        "rep_votes": 140960,
+        "other_votes": 7575,
+        "total_votes": 238551,
+        "dem_candidate": "Albert N. Gore Jr.",
+        "rep_candidate": "Roger F. Wicker",
+        "margin": 50944,
+        "margin_pct": 21.35560110835838,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "match_coverage_pct": 84.55831658032423,
+    "matched_precinct_keys": 1464,
+    "district_lines_year": 2022
+  }
+}

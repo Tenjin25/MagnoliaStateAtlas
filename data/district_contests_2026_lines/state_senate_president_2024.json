@@ -1,0 +1,744 @@
+{
+  "year": 2024,
+  "scope": "state_senate",
+  "contest_type": "president",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 6948,
+        "rep_votes": 17122,
+        "other_votes": 540,
+        "total_votes": 24610,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 10174,
+        "margin_pct": 41.340918325883784,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 10569,
+        "rep_votes": 13951,
+        "other_votes": 662,
+        "total_votes": 25182,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 3382,
+        "margin_pct": 13.430227940592488,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "3": {
+        "dem_votes": 6116,
+        "rep_votes": 19491,
+        "other_votes": 242,
+        "total_votes": 25849,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 13375,
+        "margin_pct": 51.742814035359196,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 3875,
+        "rep_votes": 20641,
+        "other_votes": 187,
+        "total_votes": 24703,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 16766,
+        "margin_pct": 67.8702991539489,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "5": {
+        "dem_votes": 2942,
+        "rep_votes": 23518,
+        "other_votes": 178,
+        "total_votes": 26638,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 20576,
+        "margin_pct": 77.24303626398378,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "6": {
+        "dem_votes": 6433,
+        "rep_votes": 20399,
+        "other_votes": 292,
+        "total_votes": 27124,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 13966,
+        "margin_pct": 51.489455832473084,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "7": {
+        "dem_votes": 9012,
+        "rep_votes": 13107,
+        "other_votes": 201,
+        "total_votes": 22320,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 4095,
+        "margin_pct": 18.346774193548388,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "8": {
+        "dem_votes": 8316,
+        "rep_votes": 18616,
+        "other_votes": 256,
+        "total_votes": 27188,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 10300,
+        "margin_pct": 37.88436074738855,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "9": {
+        "dem_votes": 8130,
+        "rep_votes": 14100,
+        "other_votes": 361,
+        "total_votes": 22591,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 5970,
+        "margin_pct": 26.42645301226152,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "10": {
+        "dem_votes": 9932,
+        "rep_votes": 18241,
+        "other_votes": 239,
+        "total_votes": 28412,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 8309,
+        "margin_pct": 29.24468534422075,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "11": {
+        "dem_votes": 10538,
+        "rep_votes": 6215,
+        "other_votes": 370,
+        "total_votes": 17123,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 4323,
+        "margin_pct": 25.24674414530164,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "12": {
+        "dem_votes": 12425,
+        "rep_votes": 5882,
+        "other_votes": 194,
+        "total_votes": 18501,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 6543,
+        "margin_pct": 35.36565591049132,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "13": {
+        "dem_votes": 10982,
+        "rep_votes": 5945,
+        "other_votes": 117,
+        "total_votes": 17044,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 5037,
+        "margin_pct": 29.552921849331142,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "14": {
+        "dem_votes": 8626,
+        "rep_votes": 14918,
+        "other_votes": 139,
+        "total_votes": 23683,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 6292,
+        "margin_pct": 26.56758012076173,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "15": {
+        "dem_votes": 6896,
+        "rep_votes": 14109,
+        "other_votes": 245,
+        "total_votes": 21250,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 7213,
+        "margin_pct": 33.94352941176471,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "16": {
+        "dem_votes": 13398,
+        "rep_votes": 7836,
+        "other_votes": 253,
+        "total_votes": 21487,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 5562,
+        "margin_pct": 25.885419090612928,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "17": {
+        "dem_votes": 9184,
+        "rep_votes": 15495,
+        "other_votes": 245,
+        "total_votes": 24924,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 6311,
+        "margin_pct": 25.32097576632964,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "18": {
+        "dem_votes": 6004,
+        "rep_votes": 15466,
+        "other_votes": 153,
+        "total_votes": 21623,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 9462,
+        "margin_pct": 43.75896036627665,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "19": {
+        "dem_votes": 8985,
+        "rep_votes": 16487,
+        "other_votes": 593,
+        "total_votes": 26065,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 7502,
+        "margin_pct": 28.781891425282947,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "20": {
+        "dem_votes": 7421,
+        "rep_votes": 20412,
+        "other_votes": 336,
+        "total_votes": 28169,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 12991,
+        "margin_pct": 46.11807305903653,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "21": {
+        "dem_votes": 16789,
+        "rep_votes": 8383,
+        "other_votes": 235,
+        "total_votes": 25407,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 8406,
+        "margin_pct": 33.08537017357421,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "22": {
+        "dem_votes": 11799,
+        "rep_votes": 13928,
+        "other_votes": 286,
+        "total_votes": 26013,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 2129,
+        "margin_pct": 8.184369353784646,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "23": {
+        "dem_votes": 10106,
+        "rep_votes": 13343,
+        "other_votes": 278,
+        "total_votes": 23727,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 3237,
+        "margin_pct": 13.642685548109748,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "24": {
+        "dem_votes": 12437,
+        "rep_votes": 9283,
+        "other_votes": 237,
+        "total_votes": 21957,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 3154,
+        "margin_pct": 14.364439586464453,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "25": {
+        "dem_votes": 10416,
+        "rep_votes": 17403,
+        "other_votes": 417,
+        "total_votes": 28236,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 6987,
+        "margin_pct": 24.745006374840628,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "26": {
+        "dem_votes": 17117,
+        "rep_votes": 4814,
+        "other_votes": 247,
+        "total_votes": 22178,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 12303,
+        "margin_pct": 55.473893047163855,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "27": {
+        "dem_votes": 14876,
+        "rep_votes": 7001,
+        "other_votes": 285,
+        "total_votes": 22162,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 7875,
+        "margin_pct": 35.53379658875553,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "28": {
+        "dem_votes": 15669,
+        "rep_votes": 2367,
+        "other_votes": 250,
+        "total_votes": 18286,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 13302,
+        "margin_pct": 72.74417587225199,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "29": {
+        "dem_votes": 13329,
+        "rep_votes": 6514,
+        "other_votes": 314,
+        "total_votes": 20157,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 6815,
+        "margin_pct": 33.80959468174828,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "30": {
+        "dem_votes": 6262,
+        "rep_votes": 13192,
+        "other_votes": 202,
+        "total_votes": 19656,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 6930,
+        "margin_pct": 35.256410256410255,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "31": {
+        "dem_votes": 6707,
+        "rep_votes": 15483,
+        "other_votes": 152,
+        "total_votes": 22342,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 8776,
+        "margin_pct": 39.280279294602096,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "32": {
+        "dem_votes": 12452,
+        "rep_votes": 7278,
+        "other_votes": 148,
+        "total_votes": 19878,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 5174,
+        "margin_pct": 26.028775530737498,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "33": {
+        "dem_votes": 6994,
+        "rep_votes": 17148,
+        "other_votes": 215,
+        "total_votes": 24357,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 10154,
+        "margin_pct": 41.68822104528472,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "34": {
+        "dem_votes": 9273,
+        "rep_votes": 16852,
+        "other_votes": 207,
+        "total_votes": 26332,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 7579,
+        "margin_pct": 28.782469998480938,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "35": {
+        "dem_votes": 9577,
+        "rep_votes": 15131,
+        "other_votes": 161,
+        "total_votes": 24869,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 5554,
+        "margin_pct": 22.33302505126865,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "36": {
+        "dem_votes": 5813,
+        "rep_votes": 22740,
+        "other_votes": 225,
+        "total_votes": 28778,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 16927,
+        "margin_pct": 58.81923691708945,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "37": {
+        "dem_votes": 15786,
+        "rep_votes": 8167,
+        "other_votes": 213,
+        "total_votes": 24166,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 7619,
+        "margin_pct": 31.527766283207814,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "38": {
+        "dem_votes": 10576,
+        "rep_votes": 15767,
+        "other_votes": 259,
+        "total_votes": 26602,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 5191,
+        "margin_pct": 19.513570408239982,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "39": {
+        "dem_votes": 8232,
+        "rep_votes": 17056,
+        "other_votes": 197,
+        "total_votes": 25485,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 8824,
+        "margin_pct": 34.624288797331765,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "40": {
+        "dem_votes": 4498,
+        "rep_votes": 21425,
+        "other_votes": 260,
+        "total_votes": 26183,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 16927,
+        "margin_pct": 64.64881793530152,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "41": {
+        "dem_votes": 6414,
+        "rep_votes": 20759,
+        "other_votes": 245,
+        "total_votes": 27418,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 14345,
+        "margin_pct": 52.31964402946969,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "42": {
+        "dem_votes": 6186,
+        "rep_votes": 17690,
+        "other_votes": 203,
+        "total_votes": 24079,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 11504,
+        "margin_pct": 47.77607043481872,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "43": {
+        "dem_votes": 5001,
+        "rep_votes": 20647,
+        "other_votes": 189,
+        "total_votes": 25837,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 15646,
+        "margin_pct": 60.55656616480242,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "44": {
+        "dem_votes": 8384,
+        "rep_votes": 11826,
+        "other_votes": 327,
+        "total_votes": 20537,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 3442,
+        "margin_pct": 16.75999415688757,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "45": {
+        "dem_votes": 7853,
+        "rep_votes": 14817,
+        "other_votes": 298,
+        "total_votes": 22968,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 6964,
+        "margin_pct": 30.320445837687217,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "46": {
+        "dem_votes": 5571,
+        "rep_votes": 20398,
+        "other_votes": 257,
+        "total_votes": 26226,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 14827,
+        "margin_pct": 56.5354991230077,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "47": {
+        "dem_votes": 4581,
+        "rep_votes": 20550,
+        "other_votes": 251,
+        "total_votes": 25382,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 15969,
+        "margin_pct": 62.9146639350721,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "48": {
+        "dem_votes": 8245,
+        "rep_votes": 14119,
+        "other_votes": 293,
+        "total_votes": 22657,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 5874,
+        "margin_pct": 25.925762457518648,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "49": {
+        "dem_votes": 8791,
+        "rep_votes": 12709,
+        "other_votes": 259,
+        "total_votes": 21759,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 3918,
+        "margin_pct": 18.00634220322625,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "50": {
+        "dem_votes": 6167,
+        "rep_votes": 11169,
+        "other_votes": 207,
+        "total_votes": 17543,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 5002,
+        "margin_pct": 28.512797127059226,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "51": {
+        "dem_votes": 7332,
+        "rep_votes": 14871,
+        "other_votes": 206,
+        "total_votes": 22409,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 7539,
+        "margin_pct": 33.642732830559154,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "52": {
+        "dem_votes": 6703,
+        "rep_votes": 12968,
+        "other_votes": 269,
+        "total_votes": 19940,
+        "dem_candidate": "Kamala D. Harris",
+        "rep_candidate": "Donald J. Trump",
+        "margin": 6265,
+        "margin_pct": 31.41925777331996,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "RDH election-year precincts, weighted to 2020 Census VTDs",
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1829,
+    "district_lines_year": 2026
+  }
+}

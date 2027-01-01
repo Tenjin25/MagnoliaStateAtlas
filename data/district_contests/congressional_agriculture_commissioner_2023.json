@@ -1,0 +1,72 @@
+{
+  "year": 2023,
+  "scope": "congressional",
+  "contest_type": "agriculture_commissioner",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 67330,
+        "rep_votes": 128818,
+        "other_votes": 0,
+        "total_votes": 196148,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 61488,
+        "margin_pct": 31.34775781552705,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "2": {
+        "dem_votes": 138203,
+        "rep_votes": 83752,
+        "other_votes": 0,
+        "total_votes": 221955,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 54451,
+        "margin_pct": 24.53245027145142,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "3": {
+        "dem_votes": 82756,
+        "rep_votes": 140568,
+        "other_votes": 0,
+        "total_votes": 223324,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 57812,
+        "margin_pct": 25.887051996202825,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 53883,
+        "rep_votes": 114763,
+        "other_votes": 0,
+        "total_votes": 168646,
+        "dem_candidate": "Robert 'Brad' Bradford Sr.",
+        "rep_candidate": "Andy Gipson",
+        "margin": 60880,
+        "margin_pct": 36.0992848926153,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "RDH election-year precincts, weighted to 2020 Census VTDs",
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1829,
+    "district_lines_year": 2022
+  }
+}

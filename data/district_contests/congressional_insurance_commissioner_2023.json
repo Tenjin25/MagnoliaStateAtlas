@@ -1,0 +1,72 @@
+{
+  "year": 2023,
+  "scope": "congressional",
+  "contest_type": "insurance_commissioner",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 63382,
+        "rep_votes": 132879,
+        "other_votes": 0,
+        "total_votes": 196261,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 69497,
+        "margin_pct": 35.41049928411656,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "2": {
+        "dem_votes": 134335,
+        "rep_votes": 87330,
+        "other_votes": 0,
+        "total_votes": 221665,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 47005,
+        "margin_pct": 21.205422597162386,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "3": {
+        "dem_votes": 79685,
+        "rep_votes": 143405,
+        "other_votes": 0,
+        "total_votes": 223090,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 63720,
+        "margin_pct": 28.562463579721186,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 51812,
+        "rep_votes": 116900,
+        "other_votes": 0,
+        "total_votes": 168712,
+        "dem_candidate": "Bruce Burton",
+        "rep_candidate": "Mike Chaney",
+        "margin": 65088,
+        "margin_pct": 38.579354165678794,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "RDH election-year precincts, weighted to 2020 Census VTDs",
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1829,
+    "district_lines_year": 2022
+  }
+}

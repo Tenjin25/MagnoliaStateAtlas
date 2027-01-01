@@ -1,0 +1,1724 @@
+{
+  "year": 2019,
+  "scope": "state_house",
+  "contest_type": "auditor",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 0,
+        "rep_votes": 7201,
+        "other_votes": 0,
+        "total_votes": 7201,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 7201,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 0,
+        "rep_votes": 6355,
+        "other_votes": 0,
+        "total_votes": 6355,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6355,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "3": {
+        "dem_votes": 0,
+        "rep_votes": 6441,
+        "other_votes": 0,
+        "total_votes": 6441,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6441,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 0,
+        "rep_votes": 6770,
+        "other_votes": 0,
+        "total_votes": 6770,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6770,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "5": {
+        "dem_votes": 0,
+        "rep_votes": 3493,
+        "other_votes": 0,
+        "total_votes": 3493,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 3493,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "6": {
+        "dem_votes": 0,
+        "rep_votes": 3801,
+        "other_votes": 0,
+        "total_votes": 3801,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 3801,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "7": {
+        "dem_votes": 0,
+        "rep_votes": 3949,
+        "other_votes": 0,
+        "total_votes": 3949,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 3949,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "8": {
+        "dem_votes": 0,
+        "rep_votes": 5477,
+        "other_votes": 0,
+        "total_votes": 5477,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 5477,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "9": {
+        "dem_votes": 0,
+        "rep_votes": 4607,
+        "other_votes": 0,
+        "total_votes": 4607,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 4607,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "10": {
+        "dem_votes": 0,
+        "rep_votes": 6515,
+        "other_votes": 0,
+        "total_votes": 6515,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6515,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "11": {
+        "dem_votes": 0,
+        "rep_votes": 4274,
+        "other_votes": 0,
+        "total_votes": 4274,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 4274,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "12": {
+        "dem_votes": 0,
+        "rep_votes": 2225,
+        "other_votes": 0,
+        "total_votes": 2225,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 2225,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "13": {
+        "dem_votes": 0,
+        "rep_votes": 8260,
+        "other_votes": 0,
+        "total_votes": 8260,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 8260,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "14": {
+        "dem_votes": 0,
+        "rep_votes": 6608,
+        "other_votes": 0,
+        "total_votes": 6608,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6608,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "15": {
+        "dem_votes": 0,
+        "rep_votes": 6025,
+        "other_votes": 0,
+        "total_votes": 6025,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6025,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "16": {
+        "dem_votes": 0,
+        "rep_votes": 3424,
+        "other_votes": 0,
+        "total_votes": 3424,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 3424,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "17": {
+        "dem_votes": 0,
+        "rep_votes": 5828,
+        "other_votes": 0,
+        "total_votes": 5828,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 5828,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "18": {
+        "dem_votes": 0,
+        "rep_votes": 5963,
+        "other_votes": 0,
+        "total_votes": 5963,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 5963,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "19": {
+        "dem_votes": 0,
+        "rep_votes": 6385,
+        "other_votes": 0,
+        "total_votes": 6385,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6385,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "20": {
+        "dem_votes": 0,
+        "rep_votes": 3016,
+        "other_votes": 0,
+        "total_votes": 3016,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 3016,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "21": {
+        "dem_votes": 0,
+        "rep_votes": 6675,
+        "other_votes": 0,
+        "total_votes": 6675,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6675,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "22": {
+        "dem_votes": 0,
+        "rep_votes": 6370,
+        "other_votes": 0,
+        "total_votes": 6370,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6370,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "23": {
+        "dem_votes": 0,
+        "rep_votes": 7064,
+        "other_votes": 0,
+        "total_votes": 7064,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 7064,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "24": {
+        "dem_votes": 0,
+        "rep_votes": 4485,
+        "other_votes": 0,
+        "total_votes": 4485,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 4485,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "25": {
+        "dem_votes": 0,
+        "rep_votes": 3891,
+        "other_votes": 0,
+        "total_votes": 3891,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 3891,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "26": {
+        "dem_votes": 0,
+        "rep_votes": 3218,
+        "other_votes": 0,
+        "total_votes": 3218,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 3218,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "27": {
+        "dem_votes": 0,
+        "rep_votes": 4300,
+        "other_votes": 0,
+        "total_votes": 4300,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 4300,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "28": {
+        "dem_votes": 0,
+        "rep_votes": 4821,
+        "other_votes": 0,
+        "total_votes": 4821,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 4821,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "29": {
+        "dem_votes": 0,
+        "rep_votes": 4154,
+        "other_votes": 0,
+        "total_votes": 4154,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 4154,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "30": {
+        "dem_votes": 0,
+        "rep_votes": 5368,
+        "other_votes": 0,
+        "total_votes": 5368,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 5368,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "31": {
+        "dem_votes": 0,
+        "rep_votes": 3863,
+        "other_votes": 0,
+        "total_votes": 3863,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 3863,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "32": {
+        "dem_votes": 0,
+        "rep_votes": 3771,
+        "other_votes": 0,
+        "total_votes": 3771,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 3771,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "33": {
+        "dem_votes": 0,
+        "rep_votes": 3414,
+        "other_votes": 0,
+        "total_votes": 3414,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 3414,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "34": {
+        "dem_votes": 0,
+        "rep_votes": 7220,
+        "other_votes": 0,
+        "total_votes": 7220,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 7220,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "35": {
+        "dem_votes": 0,
+        "rep_votes": 6961,
+        "other_votes": 0,
+        "total_votes": 6961,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6961,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "36": {
+        "dem_votes": 0,
+        "rep_votes": 5700,
+        "other_votes": 0,
+        "total_votes": 5700,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 5700,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "37": {
+        "dem_votes": 0,
+        "rep_votes": 7065,
+        "other_votes": 0,
+        "total_votes": 7065,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 7065,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "38": {
+        "dem_votes": 0,
+        "rep_votes": 2824,
+        "other_votes": 0,
+        "total_votes": 2824,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 2824,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "39": {
+        "dem_votes": 0,
+        "rep_votes": 5509,
+        "other_votes": 0,
+        "total_votes": 5509,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 5509,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "40": {
+        "dem_votes": 0,
+        "rep_votes": 1965,
+        "other_votes": 0,
+        "total_votes": 1965,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 1965,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "41": {
+        "dem_votes": 0,
+        "rep_votes": 3061,
+        "other_votes": 0,
+        "total_votes": 3061,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 3061,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "42": {
+        "dem_votes": 0,
+        "rep_votes": 5510,
+        "other_votes": 0,
+        "total_votes": 5510,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 5510,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "43": {
+        "dem_votes": 0,
+        "rep_votes": 4522,
+        "other_votes": 0,
+        "total_votes": 4522,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 4522,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "44": {
+        "dem_votes": 0,
+        "rep_votes": 5810,
+        "other_votes": 0,
+        "total_votes": 5810,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 5810,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "45": {
+        "dem_votes": 0,
+        "rep_votes": 6369,
+        "other_votes": 0,
+        "total_votes": 6369,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6369,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "46": {
+        "dem_votes": 0,
+        "rep_votes": 6580,
+        "other_votes": 0,
+        "total_votes": 6580,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6580,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "47": {
+        "dem_votes": 0,
+        "rep_votes": 4499,
+        "other_votes": 0,
+        "total_votes": 4499,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 4499,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "48": {
+        "dem_votes": 0,
+        "rep_votes": 6570,
+        "other_votes": 0,
+        "total_votes": 6570,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6570,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "49": {
+        "dem_votes": 0,
+        "rep_votes": 2542,
+        "other_votes": 0,
+        "total_votes": 2542,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 2542,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "50": {
+        "dem_votes": 0,
+        "rep_votes": 4692,
+        "other_votes": 0,
+        "total_votes": 4692,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 4692,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "51": {
+        "dem_votes": 0,
+        "rep_votes": 4299,
+        "other_votes": 0,
+        "total_votes": 4299,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 4299,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "52": {
+        "dem_votes": 0,
+        "rep_votes": 3602,
+        "other_votes": 0,
+        "total_votes": 3602,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 3602,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "53": {
+        "dem_votes": 0,
+        "rep_votes": 6623,
+        "other_votes": 0,
+        "total_votes": 6623,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6623,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "54": {
+        "dem_votes": 0,
+        "rep_votes": 7549,
+        "other_votes": 0,
+        "total_votes": 7549,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 7549,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "55": {
+        "dem_votes": 0,
+        "rep_votes": 4291,
+        "other_votes": 0,
+        "total_votes": 4291,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 4291,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "56": {
+        "dem_votes": 0,
+        "rep_votes": 6869,
+        "other_votes": 0,
+        "total_votes": 6869,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6869,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "57": {
+        "dem_votes": 0,
+        "rep_votes": 3813,
+        "other_votes": 0,
+        "total_votes": 3813,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 3813,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "58": {
+        "dem_votes": 0,
+        "rep_votes": 7682,
+        "other_votes": 0,
+        "total_votes": 7682,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 7682,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "59": {
+        "dem_votes": 0,
+        "rep_votes": 6731,
+        "other_votes": 0,
+        "total_votes": 6731,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6731,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "60": {
+        "dem_votes": 0,
+        "rep_votes": 6068,
+        "other_votes": 0,
+        "total_votes": 6068,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6068,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "61": {
+        "dem_votes": 0,
+        "rep_votes": 5072,
+        "other_votes": 0,
+        "total_votes": 5072,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 5072,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "62": {
+        "dem_votes": 0,
+        "rep_votes": 6432,
+        "other_votes": 0,
+        "total_votes": 6432,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6432,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "63": {
+        "dem_votes": 0,
+        "rep_votes": 6278,
+        "other_votes": 0,
+        "total_votes": 6278,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6278,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "64": {
+        "dem_votes": 0,
+        "rep_votes": 6839,
+        "other_votes": 0,
+        "total_votes": 6839,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6839,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "65": {
+        "dem_votes": 0,
+        "rep_votes": 3641,
+        "other_votes": 0,
+        "total_votes": 3641,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 3641,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "66": {
+        "dem_votes": 0,
+        "rep_votes": 5098,
+        "other_votes": 0,
+        "total_votes": 5098,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 5098,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "67": {
+        "dem_votes": 0,
+        "rep_votes": 3480,
+        "other_votes": 0,
+        "total_votes": 3480,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 3480,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "68": {
+        "dem_votes": 0,
+        "rep_votes": 4030,
+        "other_votes": 0,
+        "total_votes": 4030,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 4030,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "69": {
+        "dem_votes": 0,
+        "rep_votes": 2737,
+        "other_votes": 0,
+        "total_votes": 2737,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 2737,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "70": {
+        "dem_votes": 0,
+        "rep_votes": 3670,
+        "other_votes": 0,
+        "total_votes": 3670,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 3670,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "71": {
+        "dem_votes": 0,
+        "rep_votes": 3335,
+        "other_votes": 0,
+        "total_votes": 3335,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 3335,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "72": {
+        "dem_votes": 0,
+        "rep_votes": 3993,
+        "other_votes": 0,
+        "total_votes": 3993,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 3993,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "73": {
+        "dem_votes": 0,
+        "rep_votes": 9340,
+        "other_votes": 0,
+        "total_votes": 9340,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 9340,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "74": {
+        "dem_votes": 0,
+        "rep_votes": 9020,
+        "other_votes": 0,
+        "total_votes": 9020,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 9020,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "75": {
+        "dem_votes": 0,
+        "rep_votes": 6769,
+        "other_votes": 0,
+        "total_votes": 6769,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6769,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "76": {
+        "dem_votes": 0,
+        "rep_votes": 5536,
+        "other_votes": 0,
+        "total_votes": 5536,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 5536,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "77": {
+        "dem_votes": 0,
+        "rep_votes": 7099,
+        "other_votes": 0,
+        "total_votes": 7099,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 7099,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "78": {
+        "dem_votes": 0,
+        "rep_votes": 7186,
+        "other_votes": 0,
+        "total_votes": 7186,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 7186,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "79": {
+        "dem_votes": 0,
+        "rep_votes": 8793,
+        "other_votes": 0,
+        "total_votes": 8793,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 8793,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "80": {
+        "dem_votes": 0,
+        "rep_votes": 4482,
+        "other_votes": 0,
+        "total_votes": 4482,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 4482,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "81": {
+        "dem_votes": 0,
+        "rep_votes": 6362,
+        "other_votes": 0,
+        "total_votes": 6362,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6362,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "82": {
+        "dem_votes": 0,
+        "rep_votes": 2584,
+        "other_votes": 0,
+        "total_votes": 2584,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 2584,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "83": {
+        "dem_votes": 0,
+        "rep_votes": 7154,
+        "other_votes": 0,
+        "total_votes": 7154,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 7154,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "84": {
+        "dem_votes": 0,
+        "rep_votes": 7222,
+        "other_votes": 0,
+        "total_votes": 7222,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 7222,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "85": {
+        "dem_votes": 0,
+        "rep_votes": 5764,
+        "other_votes": 0,
+        "total_votes": 5764,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 5764,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "86": {
+        "dem_votes": 0,
+        "rep_votes": 7488,
+        "other_votes": 0,
+        "total_votes": 7488,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 7488,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "87": {
+        "dem_votes": 0,
+        "rep_votes": 6736,
+        "other_votes": 0,
+        "total_votes": 6736,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6736,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "88": {
+        "dem_votes": 0,
+        "rep_votes": 8492,
+        "other_votes": 0,
+        "total_votes": 8492,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 8492,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "89": {
+        "dem_votes": 0,
+        "rep_votes": 6676,
+        "other_votes": 0,
+        "total_votes": 6676,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6676,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "90": {
+        "dem_votes": 0,
+        "rep_votes": 7884,
+        "other_votes": 0,
+        "total_votes": 7884,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 7884,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "91": {
+        "dem_votes": 0,
+        "rep_votes": 6935,
+        "other_votes": 0,
+        "total_votes": 6935,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6935,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "92": {
+        "dem_votes": 0,
+        "rep_votes": 6953,
+        "other_votes": 0,
+        "total_votes": 6953,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6953,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "93": {
+        "dem_votes": 0,
+        "rep_votes": 5487,
+        "other_votes": 0,
+        "total_votes": 5487,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 5487,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "94": {
+        "dem_votes": 0,
+        "rep_votes": 4297,
+        "other_votes": 0,
+        "total_votes": 4297,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 4297,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "95": {
+        "dem_votes": 0,
+        "rep_votes": 5945,
+        "other_votes": 0,
+        "total_votes": 5945,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 5945,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "96": {
+        "dem_votes": 0,
+        "rep_votes": 6404,
+        "other_votes": 0,
+        "total_votes": 6404,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6404,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "97": {
+        "dem_votes": 0,
+        "rep_votes": 7184,
+        "other_votes": 0,
+        "total_votes": 7184,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 7184,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "98": {
+        "dem_votes": 0,
+        "rep_votes": 4101,
+        "other_votes": 0,
+        "total_votes": 4101,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 4101,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "99": {
+        "dem_votes": 0,
+        "rep_votes": 6703,
+        "other_votes": 0,
+        "total_votes": 6703,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6703,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "100": {
+        "dem_votes": 0,
+        "rep_votes": 7100,
+        "other_votes": 0,
+        "total_votes": 7100,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 7100,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "101": {
+        "dem_votes": 0,
+        "rep_votes": 5513,
+        "other_votes": 0,
+        "total_votes": 5513,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 5513,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "102": {
+        "dem_votes": 0,
+        "rep_votes": 4100,
+        "other_votes": 0,
+        "total_votes": 4100,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 4100,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "103": {
+        "dem_votes": 0,
+        "rep_votes": 3118,
+        "other_votes": 0,
+        "total_votes": 3118,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 3118,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "104": {
+        "dem_votes": 0,
+        "rep_votes": 7046,
+        "other_votes": 0,
+        "total_votes": 7046,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 7046,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "105": {
+        "dem_votes": 0,
+        "rep_votes": 6402,
+        "other_votes": 0,
+        "total_votes": 6402,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6402,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "106": {
+        "dem_votes": 0,
+        "rep_votes": 5594,
+        "other_votes": 0,
+        "total_votes": 5594,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 5594,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "107": {
+        "dem_votes": 0,
+        "rep_votes": 5558,
+        "other_votes": 0,
+        "total_votes": 5558,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 5558,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "108": {
+        "dem_votes": 0,
+        "rep_votes": 4413,
+        "other_votes": 0,
+        "total_votes": 4413,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 4413,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "109": {
+        "dem_votes": 0,
+        "rep_votes": 6480,
+        "other_votes": 0,
+        "total_votes": 6480,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 6480,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "110": {
+        "dem_votes": 0,
+        "rep_votes": 1779,
+        "other_votes": 0,
+        "total_votes": 1779,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 1779,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "111": {
+        "dem_votes": 0,
+        "rep_votes": 5476,
+        "other_votes": 0,
+        "total_votes": 5476,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 5476,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "112": {
+        "dem_votes": 0,
+        "rep_votes": 5536,
+        "other_votes": 0,
+        "total_votes": 5536,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 5536,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "113": {
+        "dem_votes": 0,
+        "rep_votes": 4429,
+        "other_votes": 0,
+        "total_votes": 4429,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 4429,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "114": {
+        "dem_votes": 0,
+        "rep_votes": 3614,
+        "other_votes": 0,
+        "total_votes": 3614,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 3614,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "115": {
+        "dem_votes": 0,
+        "rep_votes": 2332,
+        "other_votes": 0,
+        "total_votes": 2332,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 2332,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "116": {
+        "dem_votes": 0,
+        "rep_votes": 5014,
+        "other_votes": 0,
+        "total_votes": 5014,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 5014,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "117": {
+        "dem_votes": 0,
+        "rep_votes": 4468,
+        "other_votes": 0,
+        "total_votes": 4468,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 4468,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "118": {
+        "dem_votes": 0,
+        "rep_votes": 4945,
+        "other_votes": 0,
+        "total_votes": 4945,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 4945,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "119": {
+        "dem_votes": 0,
+        "rep_votes": 1991,
+        "other_votes": 0,
+        "total_votes": 1991,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 1991,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "120": {
+        "dem_votes": 0,
+        "rep_votes": 5427,
+        "other_votes": 0,
+        "total_votes": 5427,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 5427,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "121": {
+        "dem_votes": 0,
+        "rep_votes": 4498,
+        "other_votes": 0,
+        "total_votes": 4498,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 4498,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "122": {
+        "dem_votes": 0,
+        "rep_votes": 4659,
+        "other_votes": 0,
+        "total_votes": 4659,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 4659,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "VEST election-year precinct boundaries, area-weighted to 2020 Census VTDs",
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1831,
+    "district_lines_year": 2026
+  }
+}

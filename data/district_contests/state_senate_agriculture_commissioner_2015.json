@@ -1,0 +1,730 @@
+{
+  "year": 2015,
+  "scope": "state_senate",
+  "contest_type": "agriculture_commissioner",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "3": {
+        "dem_votes": 2804,
+        "rep_votes": 7276,
+        "other_votes": 244,
+        "total_votes": 10324,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 4472,
+        "margin_pct": 43.31654397520341,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 3869,
+        "rep_votes": 8456,
+        "other_votes": 424,
+        "total_votes": 12749,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 4587,
+        "margin_pct": 35.9792924935289,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "5": {
+        "dem_votes": 3179,
+        "rep_votes": 7958,
+        "other_votes": 405,
+        "total_votes": 11542,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 4779,
+        "margin_pct": 41.40530237393866,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "6": {
+        "dem_votes": 2327,
+        "rep_votes": 9555,
+        "other_votes": 224,
+        "total_votes": 12106,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 7228,
+        "margin_pct": 59.70593094333388,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "7": {
+        "dem_votes": 4353,
+        "rep_votes": 5350,
+        "other_votes": 182,
+        "total_votes": 9885,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 997,
+        "margin_pct": 10.085988872028326,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "8": {
+        "dem_votes": 2582,
+        "rep_votes": 5836,
+        "other_votes": 286,
+        "total_votes": 8704,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 3254,
+        "margin_pct": 37.385110294117645,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "9": {
+        "dem_votes": 2247,
+        "rep_votes": 4195,
+        "other_votes": 146,
+        "total_votes": 6588,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 1948,
+        "margin_pct": 29.568913175470552,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "10": {
+        "dem_votes": 3936,
+        "rep_votes": 6163,
+        "other_votes": 246,
+        "total_votes": 10345,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 2227,
+        "margin_pct": 21.52730787820203,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "11": {
+        "dem_votes": 4238,
+        "rep_votes": 2905,
+        "other_votes": 265,
+        "total_votes": 7408,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 1333,
+        "margin_pct": 17.994060475161987,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "12": {
+        "dem_votes": 6068,
+        "rep_votes": 3852,
+        "other_votes": 202,
+        "total_votes": 10122,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 2216,
+        "margin_pct": 21.892906540209445,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "13": {
+        "dem_votes": 7257,
+        "rep_votes": 4829,
+        "other_votes": 309,
+        "total_votes": 12395,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 2428,
+        "margin_pct": 19.588543767648243,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "14": {
+        "dem_votes": 2539,
+        "rep_votes": 6666,
+        "other_votes": 211,
+        "total_votes": 9416,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 4127,
+        "margin_pct": 43.82965165675446,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "15": {
+        "dem_votes": 3908,
+        "rep_votes": 9526,
+        "other_votes": 244,
+        "total_votes": 13678,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 5618,
+        "margin_pct": 41.07325632402398,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "16": {
+        "dem_votes": 7976,
+        "rep_votes": 4516,
+        "other_votes": 186,
+        "total_votes": 12678,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 3460,
+        "margin_pct": 27.291370878687488,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "17": {
+        "dem_votes": 3420,
+        "rep_votes": 8602,
+        "other_votes": 191,
+        "total_votes": 12213,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 5182,
+        "margin_pct": 42.43019733071318,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "18": {
+        "dem_votes": 3928,
+        "rep_votes": 9974,
+        "other_votes": 230,
+        "total_votes": 14132,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 6046,
+        "margin_pct": 42.782337956410984,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "19": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "20": {
+        "dem_votes": 1232,
+        "rep_votes": 7134,
+        "other_votes": 523,
+        "total_votes": 8889,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 5902,
+        "margin_pct": 66.39667004162449,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "21": {
+        "dem_votes": 3794,
+        "rep_votes": 3733,
+        "other_votes": 101,
+        "total_votes": 7628,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 61,
+        "margin_pct": 0.7996853696906135,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c7ddf0"
+        }
+      },
+      "22": {
+        "dem_votes": 3136,
+        "rep_votes": 3047,
+        "other_votes": 80,
+        "total_votes": 6263,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 89,
+        "margin_pct": 1.421044228005748,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "23": {
+        "dem_votes": 3720,
+        "rep_votes": 7704,
+        "other_votes": 172,
+        "total_votes": 11596,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 3984,
+        "margin_pct": 34.35667471541911,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "24": {
+        "dem_votes": 5088,
+        "rep_votes": 5488,
+        "other_votes": 422,
+        "total_votes": 10998,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 400,
+        "margin_pct": 3.637024913620658,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "25": {
+        "dem_votes": 2578,
+        "rep_votes": 7035,
+        "other_votes": 134,
+        "total_votes": 9747,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 4457,
+        "margin_pct": 45.726890325228275,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "26": {
+        "dem_votes": 8389,
+        "rep_votes": 4026,
+        "other_votes": 231,
+        "total_votes": 12646,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 4363,
+        "margin_pct": 34.501027993041276,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "27": {
+        "dem_votes": 9286,
+        "rep_votes": 6296,
+        "other_votes": 292,
+        "total_votes": 15874,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 2990,
+        "margin_pct": 18.83583217840494,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "28": {
+        "dem_votes": 8803,
+        "rep_votes": 2623,
+        "other_votes": 255,
+        "total_votes": 11681,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 6180,
+        "margin_pct": 52.906429244071575,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "29": {
+        "dem_votes": 5883,
+        "rep_votes": 6689,
+        "other_votes": 231,
+        "total_votes": 12803,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 806,
+        "margin_pct": 6.2953995157385,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "30": {
+        "dem_votes": 649,
+        "rep_votes": 3964,
+        "other_votes": 76,
+        "total_votes": 4689,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 3315,
+        "margin_pct": 70.69737683941139,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "31": {
+        "dem_votes": 4530,
+        "rep_votes": 9730,
+        "other_votes": 259,
+        "total_votes": 14519,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 5200,
+        "margin_pct": 35.81513878366279,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "32": {
+        "dem_votes": 4545,
+        "rep_votes": 3840,
+        "other_votes": 155,
+        "total_votes": 8540,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 705,
+        "margin_pct": 8.255269320843091,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "33": {
+        "dem_votes": 3084,
+        "rep_votes": 9758,
+        "other_votes": 257,
+        "total_votes": 13099,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 6674,
+        "margin_pct": 50.95045423314757,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "34": {
+        "dem_votes": 6455,
+        "rep_votes": 6270,
+        "other_votes": 246,
+        "total_votes": 12971,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 185,
+        "margin_pct": 1.4262585768252254,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "35": {
+        "dem_votes": 4005,
+        "rep_votes": 8879,
+        "other_votes": 166,
+        "total_votes": 13050,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Simth",
+        "margin": 4874,
+        "margin_pct": 37.34865900383142,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "36": {
+        "dem_votes": 2092,
+        "rep_votes": 8459,
+        "other_votes": 164,
+        "total_votes": 10715,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 6367,
+        "margin_pct": 59.421371908539435,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "37": {
+        "dem_votes": 6951,
+        "rep_votes": 5882,
+        "other_votes": 179,
+        "total_votes": 13012,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 1069,
+        "margin_pct": 8.215493390716262,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "38": {
+        "dem_votes": 4729,
+        "rep_votes": 4555,
+        "other_votes": 144,
+        "total_votes": 9428,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 174,
+        "margin_pct": 1.845566397963513,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "39": {
+        "dem_votes": 2218,
+        "rep_votes": 10370,
+        "other_votes": 145,
+        "total_votes": 12733,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 8152,
+        "margin_pct": 64.02261839315166,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "40": {
+        "dem_votes": 419,
+        "rep_votes": 612,
+        "other_votes": 36,
+        "total_votes": 1067,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 193,
+        "margin_pct": 18.088097469540767,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "41": {
+        "dem_votes": 4464,
+        "rep_votes": 11912,
+        "other_votes": 282,
+        "total_votes": 16658,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 7448,
+        "margin_pct": 44.711249849921956,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "42": {
+        "dem_votes": 1374,
+        "rep_votes": 8942,
+        "other_votes": 183,
+        "total_votes": 10499,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 7568,
+        "margin_pct": 72.083055529098,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "43": {
+        "dem_votes": 2292,
+        "rep_votes": 7206,
+        "other_votes": 282,
+        "total_votes": 9780,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 4914,
+        "margin_pct": 50.24539877300613,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "44": {
+        "dem_votes": 1762,
+        "rep_votes": 8272,
+        "other_votes": 179,
+        "total_votes": 10213,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 6510,
+        "margin_pct": 63.74228923920493,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "45": {
+        "dem_votes": 2077,
+        "rep_votes": 5635,
+        "other_votes": 162,
+        "total_votes": 7874,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 3558,
+        "margin_pct": 45.18669037338074,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "46": {
+        "dem_votes": 1401,
+        "rep_votes": 5821,
+        "other_votes": 227,
+        "total_votes": 7449,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 4420,
+        "margin_pct": 59.33682373472949,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "47": {
+        "dem_votes": 1268,
+        "rep_votes": 7349,
+        "other_votes": 221,
+        "total_votes": 8838,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 6081,
+        "margin_pct": 68.8051595383571,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "48": {
+        "dem_votes": 2602,
+        "rep_votes": 3911,
+        "other_votes": 196,
+        "total_votes": 6709,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 1309,
+        "margin_pct": 19.511104486510657,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "49": {
+        "dem_votes": 2435,
+        "rep_votes": 4524,
+        "other_votes": 209,
+        "total_votes": 7168,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 2089,
+        "margin_pct": 29.14341517857143,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "50": {
+        "dem_votes": 1487,
+        "rep_votes": 3796,
+        "other_votes": 170,
+        "total_votes": 5453,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 2309,
+        "margin_pct": 42.34366403814414,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "51": {
+        "dem_votes": 1601,
+        "rep_votes": 2174,
+        "other_votes": 93,
+        "total_votes": 3868,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 573,
+        "margin_pct": 14.813857290589452,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "52": {
+        "dem_votes": 1017,
+        "rep_votes": 3269,
+        "other_votes": 108,
+        "total_votes": 4394,
+        "dem_candidate": "Addie Lee Green",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 2252,
+        "margin_pct": 51.25170687300865,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "match_coverage_pct": 70.47974366602564,
+    "matched_precinct_keys": 1264,
+    "district_lines_year": 2022
+  }
+}

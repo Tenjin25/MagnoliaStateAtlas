@@ -1,0 +1,744 @@
+{
+  "year": 2011,
+  "scope": "state_senate",
+  "contest_type": "attorney_general",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 3030,
+        "rep_votes": 5711,
+        "other_votes": 0,
+        "total_votes": 8741,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 2681,
+        "margin_pct": 30.671547877817183,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "2": {
+        "dem_votes": 3264,
+        "rep_votes": 6283,
+        "other_votes": 0,
+        "total_votes": 9547,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 3019,
+        "margin_pct": 31.6224992144129,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "3": {
+        "dem_votes": 8272,
+        "rep_votes": 4963,
+        "other_votes": 0,
+        "total_votes": 13235,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 3309,
+        "margin_pct": 25.001888930865128,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "4": {
+        "dem_votes": 9016,
+        "rep_votes": 6877,
+        "other_votes": 0,
+        "total_votes": 15893,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 2139,
+        "margin_pct": 13.45875542691751,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "5": {
+        "dem_votes": 8669,
+        "rep_votes": 5917,
+        "other_votes": 0,
+        "total_votes": 14586,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 2752,
+        "margin_pct": 18.86740710270122,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "6": {
+        "dem_votes": 8410,
+        "rep_votes": 8788,
+        "other_votes": 0,
+        "total_votes": 17198,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 378,
+        "margin_pct": 2.1979299918595188,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "7": {
+        "dem_votes": 5599,
+        "rep_votes": 2257,
+        "other_votes": 0,
+        "total_votes": 7856,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 3342,
+        "margin_pct": 42.54073319755601,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "8": {
+        "dem_votes": 6643,
+        "rep_votes": 3875,
+        "other_votes": 0,
+        "total_votes": 10518,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 2768,
+        "margin_pct": 26.316790264308803,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "9": {
+        "dem_votes": 6576,
+        "rep_votes": 5096,
+        "other_votes": 0,
+        "total_votes": 11672,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 1480,
+        "margin_pct": 12.679917751884853,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "10": {
+        "dem_votes": 9571,
+        "rep_votes": 6795,
+        "other_votes": 0,
+        "total_votes": 16366,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 2776,
+        "margin_pct": 16.961994378589758,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "11": {
+        "dem_votes": 6028,
+        "rep_votes": 3440,
+        "other_votes": 0,
+        "total_votes": 9468,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 2588,
+        "margin_pct": 27.334178284748628,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "12": {
+        "dem_votes": 7866,
+        "rep_votes": 3048,
+        "other_votes": 0,
+        "total_votes": 10914,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 4818,
+        "margin_pct": 44.14513468938978,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "13": {
+        "dem_votes": 10355,
+        "rep_votes": 3373,
+        "other_votes": 0,
+        "total_votes": 13728,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 6982,
+        "margin_pct": 50.85955710955711,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "14": {
+        "dem_votes": 7717,
+        "rep_votes": 5214,
+        "other_votes": 0,
+        "total_votes": 12931,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 2503,
+        "margin_pct": 19.3565849508932,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "15": {
+        "dem_votes": 9112,
+        "rep_votes": 6353,
+        "other_votes": 0,
+        "total_votes": 15465,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 2759,
+        "margin_pct": 17.840284513417394,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "16": {
+        "dem_votes": 9394,
+        "rep_votes": 3211,
+        "other_votes": 0,
+        "total_votes": 12605,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 6183,
+        "margin_pct": 49.05196350654502,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "17": {
+        "dem_votes": 4765,
+        "rep_votes": 4744,
+        "other_votes": 0,
+        "total_votes": 9509,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 21,
+        "margin_pct": 0.2208434115048901,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "18": {
+        "dem_votes": 9779,
+        "rep_votes": 6202,
+        "other_votes": 0,
+        "total_votes": 15981,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 3577,
+        "margin_pct": 22.382829610162066,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "19": {
+        "dem_votes": 3369,
+        "rep_votes": 6624,
+        "other_votes": 0,
+        "total_votes": 9993,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 3255,
+        "margin_pct": 32.572800960672474,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "20": {
+        "dem_votes": 7847,
+        "rep_votes": 9234,
+        "other_votes": 0,
+        "total_votes": 17081,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 1387,
+        "margin_pct": 8.120133481646272,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "21": {
+        "dem_votes": 6984,
+        "rep_votes": 2693,
+        "other_votes": 0,
+        "total_votes": 9677,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 4291,
+        "margin_pct": 44.34225483104267,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "22": {
+        "dem_votes": 5534,
+        "rep_votes": 1743,
+        "other_votes": 0,
+        "total_votes": 7277,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 3791,
+        "margin_pct": 52.09564380926206,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "23": {
+        "dem_votes": 10096,
+        "rep_votes": 5630,
+        "other_votes": 0,
+        "total_votes": 15726,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 4466,
+        "margin_pct": 28.398829963118406,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "24": {
+        "dem_votes": 9991,
+        "rep_votes": 4119,
+        "other_votes": 0,
+        "total_votes": 14110,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 5872,
+        "margin_pct": 41.615875265768956,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "25": {
+        "dem_votes": 6141,
+        "rep_votes": 5457,
+        "other_votes": 0,
+        "total_votes": 11598,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 684,
+        "margin_pct": 5.897568546301087,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "26": {
+        "dem_votes": 12809,
+        "rep_votes": 2621,
+        "other_votes": 0,
+        "total_votes": 15430,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 10188,
+        "margin_pct": 66.02721970187946,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "27": {
+        "dem_votes": 15131,
+        "rep_votes": 4327,
+        "other_votes": 0,
+        "total_votes": 19458,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 10804,
+        "margin_pct": 55.52471990954877,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "28": {
+        "dem_votes": 12677,
+        "rep_votes": 1638,
+        "other_votes": 0,
+        "total_votes": 14315,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 11039,
+        "margin_pct": 77.11491442542787,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "29": {
+        "dem_votes": 8336,
+        "rep_votes": 3614,
+        "other_votes": 0,
+        "total_votes": 11950,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 4722,
+        "margin_pct": 39.51464435146443,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "30": {
+        "dem_votes": 6270,
+        "rep_votes": 5733,
+        "other_votes": 0,
+        "total_votes": 12003,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 537,
+        "margin_pct": 4.4738815296175956,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "31": {
+        "dem_votes": 10199,
+        "rep_votes": 6224,
+        "other_votes": 0,
+        "total_votes": 16423,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 3975,
+        "margin_pct": 24.203860439627352,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "32": {
+        "dem_votes": 11762,
+        "rep_votes": 4043,
+        "other_votes": 0,
+        "total_votes": 15805,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 7719,
+        "margin_pct": 48.83897500790889,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "33": {
+        "dem_votes": 10125,
+        "rep_votes": 7701,
+        "other_votes": 0,
+        "total_votes": 17826,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 2424,
+        "margin_pct": 13.598115112756648,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "34": {
+        "dem_votes": 11079,
+        "rep_votes": 4088,
+        "other_votes": 0,
+        "total_votes": 15167,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 6991,
+        "margin_pct": 46.09349245071537,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "35": {
+        "dem_votes": 9521,
+        "rep_votes": 5134,
+        "other_votes": 0,
+        "total_votes": 14655,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 4387,
+        "margin_pct": 29.935175707949508,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "36": {
+        "dem_votes": 10884,
+        "rep_votes": 9283,
+        "other_votes": 0,
+        "total_votes": 20167,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 1601,
+        "margin_pct": 7.938711756830466,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "37": {
+        "dem_votes": 10130,
+        "rep_votes": 4626,
+        "other_votes": 0,
+        "total_votes": 14756,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 5504,
+        "margin_pct": 37.30008132285172,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "38": {
+        "dem_votes": 7396,
+        "rep_votes": 3214,
+        "other_votes": 0,
+        "total_votes": 10610,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 4182,
+        "margin_pct": 39.41564561734213,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "39": {
+        "dem_votes": 10707,
+        "rep_votes": 6864,
+        "other_votes": 0,
+        "total_votes": 17571,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 3843,
+        "margin_pct": 21.871265152808604,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "40": {
+        "dem_votes": 5818,
+        "rep_votes": 8010,
+        "other_votes": 0,
+        "total_votes": 13828,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 2192,
+        "margin_pct": 15.851894706392827,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "41": {
+        "dem_votes": 11141,
+        "rep_votes": 9049,
+        "other_votes": 0,
+        "total_votes": 20190,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 2092,
+        "margin_pct": 10.361565131253096,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "42": {
+        "dem_votes": 7880,
+        "rep_votes": 7306,
+        "other_votes": 0,
+        "total_votes": 15186,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 574,
+        "margin_pct": 3.779797181614645,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "43": {
+        "dem_votes": 6766,
+        "rep_votes": 5020,
+        "other_votes": 0,
+        "total_votes": 11786,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 1746,
+        "margin_pct": 14.814186322755813,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "44": {
+        "dem_votes": 6527,
+        "rep_votes": 7459,
+        "other_votes": 0,
+        "total_votes": 13986,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 932,
+        "margin_pct": 6.663806663806664,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "45": {
+        "dem_votes": 6230,
+        "rep_votes": 5035,
+        "other_votes": 0,
+        "total_votes": 11265,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 1195,
+        "margin_pct": 10.608078118064803,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "46": {
+        "dem_votes": 5788,
+        "rep_votes": 6793,
+        "other_votes": 0,
+        "total_votes": 12581,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 1005,
+        "margin_pct": 7.988236229234561,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "47": {
+        "dem_votes": 6288,
+        "rep_votes": 6867,
+        "other_votes": 0,
+        "total_votes": 13155,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 579,
+        "margin_pct": 4.401368301026226,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "48": {
+        "dem_votes": 5225,
+        "rep_votes": 3461,
+        "other_votes": 0,
+        "total_votes": 8686,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 1764,
+        "margin_pct": 20.308542482155193,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "49": {
+        "dem_votes": 5568,
+        "rep_votes": 4969,
+        "other_votes": 0,
+        "total_votes": 10537,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 599,
+        "margin_pct": 5.684729999050963,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "50": {
+        "dem_votes": 3366,
+        "rep_votes": 3312,
+        "other_votes": 0,
+        "total_votes": 6678,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 54,
+        "margin_pct": 0.8086253369272237,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c7ddf0"
+        }
+      },
+      "51": {
+        "dem_votes": 5935,
+        "rep_votes": 3931,
+        "other_votes": 0,
+        "total_votes": 9866,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 2004,
+        "margin_pct": 20.312183255625378,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "52": {
+        "dem_votes": 3990,
+        "rep_votes": 3850,
+        "other_votes": 0,
+        "total_votes": 7840,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Steve Simpson",
+        "margin": 140,
+        "margin_pct": 1.7857142857142856,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "match_coverage_pct": 77.75456728936766,
+    "matched_precinct_keys": 1388,
+    "district_lines_year": 2022
+  }
+}

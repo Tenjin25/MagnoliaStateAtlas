@@ -1,0 +1,1640 @@
+{
+  "year": 2015,
+  "scope": "state_house",
+  "contest_type": "treasurer",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 0,
+        "rep_votes": 3805,
+        "other_votes": 669,
+        "total_votes": 4474,
+        "dem_candidate": "Viola V. McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3805,
+        "margin_pct": 85.04693786320966,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 291,
+        "rep_votes": 5026,
+        "other_votes": 368,
+        "total_votes": 5685,
+        "dem_candidate": "Viola V. McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4735,
+        "margin_pct": 83.28935795954266,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "3": {
+        "dem_votes": 56,
+        "rep_votes": 4047,
+        "other_votes": 464,
+        "total_votes": 4567,
+        "dem_candidate": "Viola V. McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3991,
+        "margin_pct": 87.38778191372893,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 0,
+        "rep_votes": 5148,
+        "other_votes": 661,
+        "total_votes": 5809,
+        "dem_candidate": "Viola V. McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 5148,
+        "margin_pct": 88.62110518161474,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "5": {
+        "dem_votes": 0,
+        "rep_votes": 1355,
+        "other_votes": 565,
+        "total_votes": 1920,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1355,
+        "margin_pct": 70.57291666666666,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "8": {
+        "dem_votes": 0,
+        "rep_votes": 3816,
+        "other_votes": 613,
+        "total_votes": 4429,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3816,
+        "margin_pct": 86.15940392865207,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "9": {
+        "dem_votes": 0,
+        "rep_votes": 2805,
+        "other_votes": 1425,
+        "total_votes": 4230,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2805,
+        "margin_pct": 66.31205673758865,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "10": {
+        "dem_votes": 0,
+        "rep_votes": 2608,
+        "other_votes": 589,
+        "total_votes": 3197,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2608,
+        "margin_pct": 81.57647794807632,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "11": {
+        "dem_votes": 0,
+        "rep_votes": 1883,
+        "other_votes": 861,
+        "total_votes": 2744,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1883,
+        "margin_pct": 68.62244897959184,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "12": {
+        "dem_votes": 0,
+        "rep_votes": 1324,
+        "other_votes": 315,
+        "total_votes": 1639,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1324,
+        "margin_pct": 80.78096400244051,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "13": {
+        "dem_votes": 0,
+        "rep_votes": 3859,
+        "other_votes": 734,
+        "total_votes": 4593,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3859,
+        "margin_pct": 84.01915959068147,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "14": {
+        "dem_votes": 0,
+        "rep_votes": 4092,
+        "other_votes": 415,
+        "total_votes": 4507,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Finch",
+        "margin": 4092,
+        "margin_pct": 90.79210117594853,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "15": {
+        "dem_votes": 0,
+        "rep_votes": 5015,
+        "other_votes": 624,
+        "total_votes": 5639,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 5015,
+        "margin_pct": 88.93420819294201,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "16": {
+        "dem_votes": 0,
+        "rep_votes": 2511,
+        "other_votes": 881,
+        "total_votes": 3392,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2511,
+        "margin_pct": 74.02712264150944,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "17": {
+        "dem_votes": 0,
+        "rep_votes": 4516,
+        "other_votes": 521,
+        "total_votes": 5037,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4516,
+        "margin_pct": 89.6565415922176,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "18": {
+        "dem_votes": 0,
+        "rep_votes": 4298,
+        "other_votes": 472,
+        "total_votes": 4770,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4298,
+        "margin_pct": 90.104821802935,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "19": {
+        "dem_votes": 0,
+        "rep_votes": 3677,
+        "other_votes": 395,
+        "total_votes": 4072,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3677,
+        "margin_pct": 90.29960707269156,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "21": {
+        "dem_votes": 0,
+        "rep_votes": 3028,
+        "other_votes": 372,
+        "total_votes": 3400,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3028,
+        "margin_pct": 89.05882352941177,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "22": {
+        "dem_votes": 0,
+        "rep_votes": 1591,
+        "other_votes": 158,
+        "total_votes": 1749,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1591,
+        "margin_pct": 90.96626643796455,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "23": {
+        "dem_votes": 0,
+        "rep_votes": 5044,
+        "other_votes": 1162,
+        "total_votes": 6206,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 5044,
+        "margin_pct": 81.27618433773767,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "25": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Finch",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "26": {
+        "dem_votes": 0,
+        "rep_votes": 1904,
+        "other_votes": 1590,
+        "total_votes": 3494,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1904,
+        "margin_pct": 54.49341728677734,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "27": {
+        "dem_votes": 0,
+        "rep_votes": 3365,
+        "other_votes": 1401,
+        "total_votes": 4766,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3365,
+        "margin_pct": 70.60428031892573,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "28": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "29": {
+        "dem_votes": 0,
+        "rep_votes": 3743,
+        "other_votes": 1882,
+        "total_votes": 5625,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3743,
+        "margin_pct": 66.54222222222222,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "30": {
+        "dem_votes": 0,
+        "rep_votes": 2326,
+        "other_votes": 1003,
+        "total_votes": 3329,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2326,
+        "margin_pct": 69.87083208170621,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "31": {
+        "dem_votes": 0,
+        "rep_votes": 2655,
+        "other_votes": 2083,
+        "total_votes": 4738,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2655,
+        "margin_pct": 56.03630223723089,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "32": {
+        "dem_votes": 0,
+        "rep_votes": 1836,
+        "other_votes": 846,
+        "total_votes": 2682,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1836,
+        "margin_pct": 68.45637583892618,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "33": {
+        "dem_votes": 0,
+        "rep_votes": 1987,
+        "other_votes": 535,
+        "total_votes": 2522,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1987,
+        "margin_pct": 78.78667724028548,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "34": {
+        "dem_votes": 0,
+        "rep_votes": 728,
+        "other_votes": 93,
+        "total_votes": 821,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 728,
+        "margin_pct": 88.67235079171742,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "35": {
+        "dem_votes": 0,
+        "rep_votes": 5763,
+        "other_votes": 964,
+        "total_votes": 6727,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 5763,
+        "margin_pct": 85.66968931172886,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "36": {
+        "dem_votes": 0,
+        "rep_votes": 4799,
+        "other_votes": 2783,
+        "total_votes": 7582,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4799,
+        "margin_pct": 63.294645212345024,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "37": {
+        "dem_votes": 0,
+        "rep_votes": 5145,
+        "other_votes": 913,
+        "total_votes": 6058,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 5145,
+        "margin_pct": 84.9290194783757,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "38": {
+        "dem_votes": 0,
+        "rep_votes": 1527,
+        "other_votes": 742,
+        "total_votes": 2269,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1527,
+        "margin_pct": 67.29836932569414,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "39": {
+        "dem_votes": 0,
+        "rep_votes": 4055,
+        "other_votes": 774,
+        "total_votes": 4829,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4055,
+        "margin_pct": 83.97183681921723,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "41": {
+        "dem_votes": 0,
+        "rep_votes": 1388,
+        "other_votes": 1049,
+        "total_votes": 2437,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1388,
+        "margin_pct": 56.955272876487484,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "42": {
+        "dem_votes": 0,
+        "rep_votes": 4592,
+        "other_votes": 1730,
+        "total_votes": 6322,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4592,
+        "margin_pct": 72.63524201202152,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "43": {
+        "dem_votes": 0,
+        "rep_votes": 3405,
+        "other_votes": 720,
+        "total_votes": 4125,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3405,
+        "margin_pct": 82.54545454545455,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "44": {
+        "dem_votes": 0,
+        "rep_votes": 4801,
+        "other_votes": 780,
+        "total_votes": 5581,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4801,
+        "margin_pct": 86.02401003404407,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "45": {
+        "dem_votes": 0,
+        "rep_votes": 4367,
+        "other_votes": 1306,
+        "total_votes": 5673,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4367,
+        "margin_pct": 76.9786708972325,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "46": {
+        "dem_votes": 0,
+        "rep_votes": 5903,
+        "other_votes": 1244,
+        "total_votes": 7147,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 5903,
+        "margin_pct": 82.5940954246537,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "47": {
+        "dem_votes": 0,
+        "rep_votes": 1503,
+        "other_votes": 622,
+        "total_votes": 2125,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1503,
+        "margin_pct": 70.72941176470589,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "48": {
+        "dem_votes": 0,
+        "rep_votes": 5365,
+        "other_votes": 797,
+        "total_votes": 6162,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 5365,
+        "margin_pct": 87.06588769879909,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "49": {
+        "dem_votes": 0,
+        "rep_votes": 1859,
+        "other_votes": 1353,
+        "total_votes": 3212,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1859,
+        "margin_pct": 57.87671232876712,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "50": {
+        "dem_votes": 0,
+        "rep_votes": 1939,
+        "other_votes": 1068,
+        "total_votes": 3007,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1939,
+        "margin_pct": 64.4828732956435,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "51": {
+        "dem_votes": 0,
+        "rep_votes": 739,
+        "other_votes": 573,
+        "total_votes": 1312,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 739,
+        "margin_pct": 56.32621951219512,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "52": {
+        "dem_votes": 0,
+        "rep_votes": 1118,
+        "other_votes": 243,
+        "total_votes": 1361,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1118,
+        "margin_pct": 82.14548126377663,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "53": {
+        "dem_votes": 0,
+        "rep_votes": 3238,
+        "other_votes": 486,
+        "total_votes": 3724,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3238,
+        "margin_pct": 86.94951664876477,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "54": {
+        "dem_votes": 0,
+        "rep_votes": 5703,
+        "other_votes": 825,
+        "total_votes": 6528,
+        "dem_candidate": "Viola V McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 5703,
+        "margin_pct": 87.36213235294117,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "55": {
+        "dem_votes": 0,
+        "rep_votes": 2204,
+        "other_votes": 1293,
+        "total_votes": 3497,
+        "dem_candidate": "Viola V McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2204,
+        "margin_pct": 63.02545038604518,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "56": {
+        "dem_votes": 663,
+        "rep_votes": 3829,
+        "other_votes": 7,
+        "total_votes": 4499,
+        "dem_candidate": "Viola V McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3166,
+        "margin_pct": 70.37119359857746,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "57": {
+        "dem_votes": 0,
+        "rep_votes": 2168,
+        "other_votes": 1256,
+        "total_votes": 3424,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2168,
+        "margin_pct": 63.3177570093458,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "58": {
+        "dem_votes": 0,
+        "rep_votes": 2291,
+        "other_votes": 136,
+        "total_votes": 2427,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2291,
+        "margin_pct": 94.39637412443346,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "59": {
+        "dem_votes": 62,
+        "rep_votes": 3103,
+        "other_votes": 214,
+        "total_votes": 3379,
+        "dem_candidate": "Viola V. McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3041,
+        "margin_pct": 89.99704054453981,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "60": {
+        "dem_votes": 0,
+        "rep_votes": 1630,
+        "other_votes": 210,
+        "total_votes": 1840,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1630,
+        "margin_pct": 88.58695652173914,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "61": {
+        "dem_votes": 0,
+        "rep_votes": 2414,
+        "other_votes": 243,
+        "total_votes": 2657,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2414,
+        "margin_pct": 90.85434700790364,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "62": {
+        "dem_votes": 0,
+        "rep_votes": 2308,
+        "other_votes": 258,
+        "total_votes": 2566,
+        "dem_candidate": "Viola V McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2308,
+        "margin_pct": 89.94544037412315,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "63": {
+        "dem_votes": 1591,
+        "rep_votes": 5347,
+        "other_votes": 0,
+        "total_votes": 6938,
+        "dem_candidate": "Viola V McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3756,
+        "margin_pct": 54.13663880080715,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "64": {
+        "dem_votes": 776,
+        "rep_votes": 5713,
+        "other_votes": 271,
+        "total_votes": 6760,
+        "dem_candidate": "Viola V McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4937,
+        "margin_pct": 73.03254437869823,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "65": {
+        "dem_votes": 1928,
+        "rep_votes": 2431,
+        "other_votes": 0,
+        "total_votes": 4359,
+        "dem_candidate": "Viola V McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 503,
+        "margin_pct": 11.539343886212434,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "66": {
+        "dem_votes": 1850,
+        "rep_votes": 4008,
+        "other_votes": 0,
+        "total_votes": 5858,
+        "dem_candidate": "Viola V McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2158,
+        "margin_pct": 36.83851143735063,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "67": {
+        "dem_votes": 2601,
+        "rep_votes": 2123,
+        "other_votes": 0,
+        "total_votes": 4724,
+        "dem_candidate": "Viola V McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 478,
+        "margin_pct": 10.118543607112617,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "68": {
+        "dem_votes": 206,
+        "rep_votes": 1294,
+        "other_votes": 50,
+        "total_votes": 1550,
+        "dem_candidate": "Viola V McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1088,
+        "margin_pct": 70.19354838709677,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "69": {
+        "dem_votes": 1972,
+        "rep_votes": 1631,
+        "other_votes": 0,
+        "total_votes": 3603,
+        "dem_candidate": "Viola V McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 341,
+        "margin_pct": 9.464335276158756,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "70": {
+        "dem_votes": 2224,
+        "rep_votes": 2518,
+        "other_votes": 0,
+        "total_votes": 4742,
+        "dem_candidate": "Viola V McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 294,
+        "margin_pct": 6.199915647406158,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "71": {
+        "dem_votes": 1697,
+        "rep_votes": 2360,
+        "other_votes": 0,
+        "total_votes": 4057,
+        "dem_candidate": "Viola V McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 663,
+        "margin_pct": 16.342124722701502,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "72": {
+        "dem_votes": 1342,
+        "rep_votes": 2509,
+        "other_votes": 294,
+        "total_votes": 4145,
+        "dem_candidate": "Viola V McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1167,
+        "margin_pct": 28.154402895054282,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "73": {
+        "dem_votes": 0,
+        "rep_votes": 2507,
+        "other_votes": 320,
+        "total_votes": 2827,
+        "dem_candidate": "Viola V McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2507,
+        "margin_pct": 88.68058012026884,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "74": {
+        "dem_votes": 35,
+        "rep_votes": 4153,
+        "other_votes": 340,
+        "total_votes": 4528,
+        "dem_candidate": "Viola V. McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4118,
+        "margin_pct": 90.9452296819788,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "75": {
+        "dem_votes": 0,
+        "rep_votes": 4795,
+        "other_votes": 733,
+        "total_votes": 5528,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4795,
+        "margin_pct": 86.74023154848047,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "76": {
+        "dem_votes": 0,
+        "rep_votes": 3837,
+        "other_votes": 1639,
+        "total_votes": 5476,
+        "dem_candidate": "Viola V McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3837,
+        "margin_pct": 70.06939371804238,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "77": {
+        "dem_votes": 0,
+        "rep_votes": 4612,
+        "other_votes": 938,
+        "total_votes": 5550,
+        "dem_candidate": "Viola V McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4612,
+        "margin_pct": 83.09909909909909,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "78": {
+        "dem_votes": 0,
+        "rep_votes": 6098,
+        "other_votes": 1196,
+        "total_votes": 7294,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 6098,
+        "margin_pct": 83.6029613380861,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "79": {
+        "dem_votes": 0,
+        "rep_votes": 8135,
+        "other_votes": 1399,
+        "total_votes": 9534,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 8135,
+        "margin_pct": 85.32620096496748,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "80": {
+        "dem_votes": 0,
+        "rep_votes": 2827,
+        "other_votes": 1793,
+        "total_votes": 4620,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2827,
+        "margin_pct": 61.1904761904762,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "81": {
+        "dem_votes": 0,
+        "rep_votes": 3173,
+        "other_votes": 369,
+        "total_votes": 3542,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3173,
+        "margin_pct": 89.58215697346132,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "82": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "83": {
+        "dem_votes": 0,
+        "rep_votes": 4401,
+        "other_votes": 410,
+        "total_votes": 4811,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4401,
+        "margin_pct": 91.47786323009768,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "84": {
+        "dem_votes": 0,
+        "rep_votes": 5428,
+        "other_votes": 1258,
+        "total_votes": 6686,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 5428,
+        "margin_pct": 81.18456476218965,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "85": {
+        "dem_votes": 616,
+        "rep_votes": 2414,
+        "other_votes": 405,
+        "total_votes": 3435,
+        "dem_candidate": "Viola V McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1798,
+        "margin_pct": 52.343522561863175,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "86": {
+        "dem_votes": 0,
+        "rep_votes": 3003,
+        "other_votes": 645,
+        "total_votes": 3648,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3003,
+        "margin_pct": 82.31907894736842,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "87": {
+        "dem_votes": 0,
+        "rep_votes": 5312,
+        "other_votes": 510,
+        "total_votes": 5822,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 5312,
+        "margin_pct": 91.24012366884232,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "88": {
+        "dem_votes": 0,
+        "rep_votes": 5184,
+        "other_votes": 507,
+        "total_votes": 5691,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 5184,
+        "margin_pct": 91.09119662625199,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "89": {
+        "dem_votes": 0,
+        "rep_votes": 3847,
+        "other_votes": 477,
+        "total_votes": 4324,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3847,
+        "margin_pct": 88.96854764107309,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "90": {
+        "dem_votes": 0,
+        "rep_votes": 6248,
+        "other_votes": 1280,
+        "total_votes": 7528,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 6248,
+        "margin_pct": 82.99681190223167,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "91": {
+        "dem_votes": 0,
+        "rep_votes": 3242,
+        "other_votes": 729,
+        "total_votes": 3971,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3242,
+        "margin_pct": 81.64190380256862,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "92": {
+        "dem_votes": 0,
+        "rep_votes": 5384,
+        "other_votes": 571,
+        "total_votes": 5955,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 5384,
+        "margin_pct": 90.41141897565072,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "93": {
+        "dem_votes": 0,
+        "rep_votes": 2929,
+        "other_votes": 519,
+        "total_votes": 3448,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2929,
+        "margin_pct": 84.9477958236659,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "94": {
+        "dem_votes": 0,
+        "rep_votes": 2029,
+        "other_votes": 1682,
+        "total_votes": 3711,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2029,
+        "margin_pct": 54.67528967933172,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "95": {
+        "dem_votes": 0,
+        "rep_votes": 1308,
+        "other_votes": 136,
+        "total_votes": 1444,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1308,
+        "margin_pct": 90.58171745152355,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "96": {
+        "dem_votes": 0,
+        "rep_votes": 3004,
+        "other_votes": 1262,
+        "total_votes": 4266,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3004,
+        "margin_pct": 70.41725269573371,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "97": {
+        "dem_votes": 0,
+        "rep_votes": 5266,
+        "other_votes": 1066,
+        "total_votes": 6332,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 5266,
+        "margin_pct": 83.16487681617183,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "98": {
+        "dem_votes": 0,
+        "rep_votes": 774,
+        "other_votes": 310,
+        "total_votes": 1084,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 774,
+        "margin_pct": 71.40221402214021,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "99": {
+        "dem_votes": 0,
+        "rep_votes": 4937,
+        "other_votes": 893,
+        "total_votes": 5830,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4937,
+        "margin_pct": 84.68267581475129,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "100": {
+        "dem_votes": 0,
+        "rep_votes": 5673,
+        "other_votes": 838,
+        "total_votes": 6511,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 5673,
+        "margin_pct": 87.12947319920134,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "101": {
+        "dem_votes": 0,
+        "rep_votes": 3130,
+        "other_votes": 400,
+        "total_votes": 3530,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3130,
+        "margin_pct": 88.6685552407932,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "102": {
+        "dem_votes": 0,
+        "rep_votes": 1626,
+        "other_votes": 380,
+        "total_votes": 2006,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1626,
+        "margin_pct": 81.0568295114656,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "103": {
+        "dem_votes": 0,
+        "rep_votes": 1605,
+        "other_votes": 1043,
+        "total_votes": 2648,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1605,
+        "margin_pct": 60.61178247734139,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "104": {
+        "dem_votes": 0,
+        "rep_votes": 3538,
+        "other_votes": 402,
+        "total_votes": 3940,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3538,
+        "margin_pct": 89.79695431472081,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "105": {
+        "dem_votes": 0,
+        "rep_votes": 3808,
+        "other_votes": 497,
+        "total_votes": 4305,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3808,
+        "margin_pct": 88.45528455284553,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "106": {
+        "dem_votes": 0,
+        "rep_votes": 541,
+        "other_votes": 167,
+        "total_votes": 708,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 541,
+        "margin_pct": 76.41242937853107,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "107": {
+        "dem_votes": 0,
+        "rep_votes": 3128,
+        "other_votes": 290,
+        "total_votes": 3418,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3128,
+        "margin_pct": 91.51550614394382,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "109": {
+        "dem_votes": 0,
+        "rep_votes": 1646,
+        "other_votes": 2897,
+        "total_votes": 4543,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1646,
+        "margin_pct": 36.23156504512437,
+        "winner": "OTHER",
+        "competitiveness": {
+          "color": "#9ca3af"
+        }
+      },
+      "110": {
+        "dem_votes": 0,
+        "rep_votes": 1680,
+        "other_votes": 527,
+        "total_votes": 2207,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1680,
+        "margin_pct": 76.12143180788401,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "111": {
+        "dem_votes": 0,
+        "rep_votes": 484,
+        "other_votes": 1097,
+        "total_votes": 1581,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 484,
+        "margin_pct": 30.6135357368754,
+        "winner": "OTHER",
+        "competitiveness": {
+          "color": "#9ca3af"
+        }
+      },
+      "112": {
+        "dem_votes": 0,
+        "rep_votes": 937,
+        "other_votes": 986,
+        "total_votes": 1923,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 937,
+        "margin_pct": 48.72594903796152,
+        "winner": "OTHER",
+        "competitiveness": {
+          "color": "#9ca3af"
+        }
+      },
+      "113": {
+        "dem_votes": 0,
+        "rep_votes": 329,
+        "other_votes": 576,
+        "total_votes": 905,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 329,
+        "margin_pct": 36.353591160220994,
+        "winner": "OTHER",
+        "competitiveness": {
+          "color": "#9ca3af"
+        }
+      },
+      "114": {
+        "dem_votes": 0,
+        "rep_votes": 365,
+        "other_votes": 931,
+        "total_votes": 1296,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 365,
+        "margin_pct": 28.16358024691358,
+        "winner": "OTHER",
+        "competitiveness": {
+          "color": "#9ca3af"
+        }
+      },
+      "115": {
+        "dem_votes": 0,
+        "rep_votes": 1360,
+        "other_votes": 406,
+        "total_votes": 1766,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1360,
+        "margin_pct": 77.01019252548132,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "116": {
+        "dem_votes": 0,
+        "rep_votes": 3373,
+        "other_votes": 413,
+        "total_votes": 3786,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3373,
+        "margin_pct": 89.09138932910724,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "117": {
+        "dem_votes": 0,
+        "rep_votes": 2472,
+        "other_votes": 494,
+        "total_votes": 2966,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2472,
+        "margin_pct": 83.34457181389077,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "118": {
+        "dem_votes": 0,
+        "rep_votes": 1506,
+        "other_votes": 373,
+        "total_votes": 1879,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1506,
+        "margin_pct": 80.14901543374135,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "119": {
+        "dem_votes": 0,
+        "rep_votes": 1120,
+        "other_votes": 894,
+        "total_votes": 2014,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1120,
+        "margin_pct": 55.610724925521346,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "120": {
+        "dem_votes": 0,
+        "rep_votes": 1412,
+        "other_votes": 189,
+        "total_votes": 1601,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1412,
+        "margin_pct": 88.1948782011243,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "121": {
+        "dem_votes": 0,
+        "rep_votes": 3232,
+        "other_votes": 650,
+        "total_votes": 3882,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3232,
+        "margin_pct": 83.25605358062855,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "122": {
+        "dem_votes": 0,
+        "rep_votes": 3427,
+        "other_votes": 769,
+        "total_votes": 4196,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3427,
+        "margin_pct": 81.67302192564347,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "match_coverage_pct": 69.65225910082239,
+    "matched_precinct_keys": 1264,
+    "district_lines_year": 2026
+  }
+}

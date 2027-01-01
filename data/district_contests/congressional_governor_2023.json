@@ -1,0 +1,72 @@
+{
+  "year": 2023,
+  "scope": "congressional",
+  "contest_type": "governor",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 81040,
+        "rep_votes": 115655,
+        "other_votes": 2571,
+        "total_votes": 199266,
+        "dem_candidate": "Brandon Presley",
+        "rep_candidate": "Tate Reeves",
+        "margin": 34615,
+        "margin_pct": 17.371252496662752,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "2": {
+        "dem_votes": 152190,
+        "rep_votes": 70911,
+        "other_votes": 2971,
+        "total_votes": 226072,
+        "dem_candidate": "Brandon Presley",
+        "rep_candidate": "Tate Reeves",
+        "margin": 81279,
+        "margin_pct": 35.952705332814325,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "3": {
+        "dem_votes": 96854,
+        "rep_votes": 125331,
+        "other_votes": 2738,
+        "total_votes": 224923,
+        "dem_candidate": "Brandon Presley",
+        "rep_candidate": "Tate Reeves",
+        "margin": 28477,
+        "margin_pct": 12.660777243767868,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "4": {
+        "dem_votes": 61530,
+        "rep_votes": 106336,
+        "other_votes": 2873,
+        "total_votes": 170739,
+        "dem_candidate": "Brandon Presley",
+        "rep_candidate": "Tate Reeves",
+        "margin": 44806,
+        "margin_pct": 26.242393360626455,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "RDH election-year precincts, weighted to 2020 Census VTDs",
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1829,
+    "district_lines_year": 2022
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "year": 2015,
+  "scope": "congressional",
+  "contest_type": "treasurer",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 347,
+        "rep_votes": 87692,
+        "other_votes": 16482,
+        "total_votes": 104521,
+        "dem_candidate": "Viola V. McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 87345,
+        "margin_pct": 83.5669387013136,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 16475,
+        "rep_votes": 90459,
+        "other_votes": 25864,
+        "total_votes": 132798,
+        "dem_candidate": "Viola V McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 73984,
+        "margin_pct": 55.71168240485549,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "3": {
+        "dem_votes": 1089,
+        "rep_votes": 110787,
+        "other_votes": 20439,
+        "total_votes": 132315,
+        "dem_candidate": "Viola V McFarland",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 109698,
+        "margin_pct": 82.90669992064392,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 0,
+        "rep_votes": 67381,
+        "other_votes": 18727,
+        "total_votes": 86108,
+        "dem_candidate": "",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 67381,
+        "margin_pct": 78.25173038509779,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "match_coverage_pct": 69.65225910082239,
+    "matched_precinct_keys": 1264,
+    "district_lines_year": 2022
+  }
+}

@@ -1,0 +1,744 @@
+{
+  "year": 2023,
+  "scope": "state_senate",
+  "contest_type": "attorney_general",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 3651,
+        "rep_votes": 8574,
+        "other_votes": 0,
+        "total_votes": 12225,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4923,
+        "margin_pct": 40.26993865030675,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 4865,
+        "rep_votes": 6759,
+        "other_votes": 0,
+        "total_votes": 11624,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1894,
+        "margin_pct": 16.293874741913285,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "3": {
+        "dem_votes": 4086,
+        "rep_votes": 12241,
+        "other_votes": 0,
+        "total_votes": 16327,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 8155,
+        "margin_pct": 49.94793899675384,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 2611,
+        "rep_votes": 11325,
+        "other_votes": 0,
+        "total_votes": 13936,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 8714,
+        "margin_pct": 62.52870264064294,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "5": {
+        "dem_votes": 2601,
+        "rep_votes": 13889,
+        "other_votes": 0,
+        "total_votes": 16490,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 11288,
+        "margin_pct": 68.45360824742268,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "6": {
+        "dem_votes": 4370,
+        "rep_votes": 12676,
+        "other_votes": 0,
+        "total_votes": 17046,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 8306,
+        "margin_pct": 48.72697407016309,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "7": {
+        "dem_votes": 7014,
+        "rep_votes": 8781,
+        "other_votes": 0,
+        "total_votes": 15795,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 1767,
+        "margin_pct": 11.187084520417853,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "8": {
+        "dem_votes": 6665,
+        "rep_votes": 13024,
+        "other_votes": 0,
+        "total_votes": 19689,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 6359,
+        "margin_pct": 32.29722179897404,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "9": {
+        "dem_votes": 5337,
+        "rep_votes": 9177,
+        "other_votes": 0,
+        "total_votes": 14514,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3840,
+        "margin_pct": 26.45721372467962,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "10": {
+        "dem_votes": 6617,
+        "rep_votes": 11117,
+        "other_votes": 0,
+        "total_votes": 17734,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4500,
+        "margin_pct": 25.374985902785607,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "11": {
+        "dem_votes": 6872,
+        "rep_votes": 4195,
+        "other_votes": 0,
+        "total_votes": 11067,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2677,
+        "margin_pct": 24.189030450890034,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "12": {
+        "dem_votes": 9034,
+        "rep_votes": 4035,
+        "other_votes": 0,
+        "total_votes": 13069,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4999,
+        "margin_pct": 38.250822557196415,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "13": {
+        "dem_votes": 8527,
+        "rep_votes": 4464,
+        "other_votes": 0,
+        "total_votes": 12991,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4063,
+        "margin_pct": 31.275498421984448,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "14": {
+        "dem_votes": 7231,
+        "rep_votes": 10792,
+        "other_votes": 0,
+        "total_votes": 18023,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3561,
+        "margin_pct": 19.7580868889752,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "15": {
+        "dem_votes": 5036,
+        "rep_votes": 9742,
+        "other_votes": 0,
+        "total_votes": 14778,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4706,
+        "margin_pct": 31.84463391527947,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "16": {
+        "dem_votes": 10224,
+        "rep_votes": 6078,
+        "other_votes": 0,
+        "total_votes": 16302,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4146,
+        "margin_pct": 25.432462274567534,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "17": {
+        "dem_votes": 6780,
+        "rep_votes": 10511,
+        "other_votes": 0,
+        "total_votes": 17291,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3731,
+        "margin_pct": 21.577699381180963,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "18": {
+        "dem_votes": 4624,
+        "rep_votes": 10416,
+        "other_votes": 0,
+        "total_votes": 15040,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 5792,
+        "margin_pct": 38.51063829787234,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "19": {
+        "dem_votes": 4183,
+        "rep_votes": 7806,
+        "other_votes": 0,
+        "total_votes": 11989,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3623,
+        "margin_pct": 30.219367753774296,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "20": {
+        "dem_votes": 5019,
+        "rep_votes": 12457,
+        "other_votes": 0,
+        "total_votes": 17476,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 7438,
+        "margin_pct": 42.56122682536049,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "21": {
+        "dem_votes": 13491,
+        "rep_votes": 6181,
+        "other_votes": 0,
+        "total_votes": 19672,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 7310,
+        "margin_pct": 37.159414396095976,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "22": {
+        "dem_votes": 9241,
+        "rep_votes": 9868,
+        "other_votes": 0,
+        "total_votes": 19109,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 627,
+        "margin_pct": 3.281176409021927,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "23": {
+        "dem_votes": 7570,
+        "rep_votes": 9677,
+        "other_votes": 0,
+        "total_votes": 17247,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2107,
+        "margin_pct": 12.21661738273323,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "24": {
+        "dem_votes": 9784,
+        "rep_votes": 7152,
+        "other_votes": 0,
+        "total_votes": 16936,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2632,
+        "margin_pct": 15.540859707132734,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "25": {
+        "dem_votes": 7484,
+        "rep_votes": 12281,
+        "other_votes": 0,
+        "total_votes": 19765,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4797,
+        "margin_pct": 24.270174550973945,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "26": {
+        "dem_votes": 13997,
+        "rep_votes": 3558,
+        "other_votes": 0,
+        "total_votes": 17555,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 10439,
+        "margin_pct": 59.46454001708915,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "27": {
+        "dem_votes": 12230,
+        "rep_votes": 5101,
+        "other_votes": 0,
+        "total_votes": 17331,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 7129,
+        "margin_pct": 41.13438347469852,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "28": {
+        "dem_votes": 12182,
+        "rep_votes": 1869,
+        "other_votes": 0,
+        "total_votes": 14051,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 10313,
+        "margin_pct": 73.39691125186819,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "29": {
+        "dem_votes": 10517,
+        "rep_votes": 4864,
+        "other_votes": 0,
+        "total_votes": 15381,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 5653,
+        "margin_pct": 36.75313698719199,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "30": {
+        "dem_votes": 4576,
+        "rep_votes": 8225,
+        "other_votes": 0,
+        "total_votes": 12801,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3649,
+        "margin_pct": 28.505585501132725,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "31": {
+        "dem_votes": 5520,
+        "rep_votes": 10521,
+        "other_votes": 0,
+        "total_votes": 16041,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 5001,
+        "margin_pct": 31.17636057602394,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "32": {
+        "dem_votes": 9519,
+        "rep_votes": 5709,
+        "other_votes": 0,
+        "total_votes": 15228,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3810,
+        "margin_pct": 25.019700551615443,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "33": {
+        "dem_votes": 4918,
+        "rep_votes": 11850,
+        "other_votes": 0,
+        "total_votes": 16768,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 6932,
+        "margin_pct": 41.340648854961835,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "34": {
+        "dem_votes": 7301,
+        "rep_votes": 11834,
+        "other_votes": 0,
+        "total_votes": 19135,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 4533,
+        "margin_pct": 23.689574078912987,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "35": {
+        "dem_votes": 7843,
+        "rep_votes": 10394,
+        "other_votes": 0,
+        "total_votes": 18237,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2551,
+        "margin_pct": 13.98804627954159,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "36": {
+        "dem_votes": 4497,
+        "rep_votes": 13618,
+        "other_votes": 0,
+        "total_votes": 18115,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 9121,
+        "margin_pct": 50.350538227987855,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "37": {
+        "dem_votes": 12995,
+        "rep_votes": 6452,
+        "other_votes": 0,
+        "total_votes": 19447,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 6543,
+        "margin_pct": 33.64529233300766,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "38": {
+        "dem_votes": 9095,
+        "rep_votes": 11812,
+        "other_votes": 0,
+        "total_votes": 20907,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2717,
+        "margin_pct": 12.99564739082604,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "39": {
+        "dem_votes": 6585,
+        "rep_votes": 11840,
+        "other_votes": 0,
+        "total_votes": 18425,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 5255,
+        "margin_pct": 28.521031207598373,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "40": {
+        "dem_votes": 2492,
+        "rep_votes": 9617,
+        "other_votes": 0,
+        "total_votes": 12109,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 7125,
+        "margin_pct": 58.84053183582459,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "41": {
+        "dem_votes": 4848,
+        "rep_votes": 12400,
+        "other_votes": 0,
+        "total_votes": 17248,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 7552,
+        "margin_pct": 43.7847866419295,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "42": {
+        "dem_votes": 4577,
+        "rep_votes": 12321,
+        "other_votes": 0,
+        "total_votes": 16898,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 7744,
+        "margin_pct": 45.827908628240024,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "43": {
+        "dem_votes": 3954,
+        "rep_votes": 11681,
+        "other_votes": 0,
+        "total_votes": 15635,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 7727,
+        "margin_pct": 49.42117045091142,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "44": {
+        "dem_votes": 5145,
+        "rep_votes": 7741,
+        "other_votes": 0,
+        "total_votes": 12886,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2596,
+        "margin_pct": 20.145894769517305,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "45": {
+        "dem_votes": 5789,
+        "rep_votes": 9410,
+        "other_votes": 0,
+        "total_votes": 15199,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3621,
+        "margin_pct": 23.823935785249027,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "46": {
+        "dem_votes": 3407,
+        "rep_votes": 9965,
+        "other_votes": 0,
+        "total_votes": 13372,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 6558,
+        "margin_pct": 49.04277594974574,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "47": {
+        "dem_votes": 2627,
+        "rep_votes": 10913,
+        "other_votes": 0,
+        "total_votes": 13540,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 8286,
+        "margin_pct": 61.19645494830132,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "48": {
+        "dem_votes": 5304,
+        "rep_votes": 7955,
+        "other_votes": 0,
+        "total_votes": 13259,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2651,
+        "margin_pct": 19.993966362470776,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "49": {
+        "dem_votes": 5240,
+        "rep_votes": 7389,
+        "other_votes": 0,
+        "total_votes": 12629,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2149,
+        "margin_pct": 17.016390846464486,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "50": {
+        "dem_votes": 3492,
+        "rep_votes": 5626,
+        "other_votes": 0,
+        "total_votes": 9118,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 2134,
+        "margin_pct": 23.404255319148938,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "51": {
+        "dem_votes": 4497,
+        "rep_votes": 7739,
+        "other_votes": 0,
+        "total_votes": 12236,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3242,
+        "margin_pct": 26.49558679306963,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "52": {
+        "dem_votes": 3880,
+        "rep_votes": 7252,
+        "other_votes": 0,
+        "total_votes": 11132,
+        "dem_candidate": "Greta Kemp Martin",
+        "rep_candidate": "Lynn Fitch",
+        "margin": 3372,
+        "margin_pct": 30.29105282069709,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "RDH election-year precincts, weighted to 2020 Census VTDs",
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1829,
+    "district_lines_year": 2026
+  }
+}

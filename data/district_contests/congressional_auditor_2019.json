@@ -1,0 +1,72 @@
+{
+  "year": 2019,
+  "scope": "congressional",
+  "contest_type": "auditor",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 0,
+        "rep_votes": 166528,
+        "other_votes": 0,
+        "total_votes": 166528,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 166528,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 0,
+        "rep_votes": 149149,
+        "other_votes": 0,
+        "total_votes": 149149,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 149149,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "3": {
+        "dem_votes": 0,
+        "rep_votes": 189050,
+        "other_votes": 0,
+        "total_votes": 189050,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 189050,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 0,
+        "rep_votes": 150901,
+        "other_votes": 0,
+        "total_votes": 150901,
+        "dem_candidate": "",
+        "rep_candidate": "Shad White",
+        "margin": 150901,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "VEST election-year precinct boundaries, area-weighted to 2020 Census VTDs",
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1831,
+    "district_lines_year": 2022
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "year": 2011,
+  "scope": "congressional",
+  "contest_type": "governor",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 49442,
+        "rep_votes": 115405,
+        "other_votes": 0,
+        "total_votes": 164847,
+        "dem_candidate": "Johnny L. DuPree",
+        "rep_candidate": "Phil Bryant",
+        "margin": 65963,
+        "margin_pct": 40.01468027928928,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 104325,
+        "rep_votes": 83717,
+        "other_votes": 0,
+        "total_votes": 188042,
+        "dem_candidate": "Johnny L. DuPree",
+        "rep_candidate": "Phil Bryant",
+        "margin": 20608,
+        "margin_pct": 10.959253783729167,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "3": {
+        "dem_votes": 62888,
+        "rep_votes": 131545,
+        "other_votes": 0,
+        "total_votes": 194433,
+        "dem_candidate": "Johnny L. DuPree",
+        "rep_candidate": "Phil Bryant",
+        "margin": 68657,
+        "margin_pct": 35.311392613393814,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "4": {
+        "dem_votes": 44563,
+        "rep_votes": 102404,
+        "other_votes": 0,
+        "total_votes": 146967,
+        "dem_candidate": "Johnny L. DuPree",
+        "rep_candidate": "Phil Bryant",
+        "margin": 57841,
+        "margin_pct": 39.35645416998374,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "match_coverage_pct": 77.70731576284768,
+    "matched_precinct_keys": 1388,
+    "district_lines_year": 2022
+  }
+}

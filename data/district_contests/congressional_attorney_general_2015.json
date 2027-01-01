@@ -1,0 +1,72 @@
+{
+  "year": 2015,
+  "scope": "congressional",
+  "contest_type": "attorney_general",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 61744,
+        "rep_votes": 53005,
+        "other_votes": 0,
+        "total_votes": 114749,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Mike Hurst",
+        "margin": 8739,
+        "margin_pct": 7.615752642724555,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "2": {
+        "dem_votes": 108773,
+        "rep_votes": 45841,
+        "other_votes": 0,
+        "total_votes": 154614,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Mike Hurst",
+        "margin": 62932,
+        "margin_pct": 40.7026530585846,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "3": {
+        "dem_votes": 69993,
+        "rep_votes": 72730,
+        "other_votes": 15,
+        "total_votes": 142738,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Mike Hurst",
+        "margin": 2737,
+        "margin_pct": 1.9174991943280695,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "4": {
+        "dem_votes": 39436,
+        "rep_votes": 50139,
+        "other_votes": 3,
+        "total_votes": 89578,
+        "dem_candidate": "Jim Hood",
+        "rep_candidate": "Mike Hurst",
+        "margin": 10703,
+        "margin_pct": 11.948246221170375,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "match_coverage_pct": 69.41842283690102,
+    "matched_precinct_keys": 1261,
+    "district_lines_year": 2022
+  }
+}

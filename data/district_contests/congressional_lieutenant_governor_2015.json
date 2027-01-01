@@ -1,0 +1,72 @@
+{
+  "year": 2015,
+  "scope": "congressional",
+  "contest_type": "lieutenant_governor",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 33913,
+        "rep_votes": 76368,
+        "other_votes": 3443,
+        "total_votes": 113724,
+        "dem_candidate": "Tim Johnson",
+        "rep_candidate": "Tate Reeves",
+        "margin": 42455,
+        "margin_pct": 37.33160986247406,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "2": {
+        "dem_votes": 81257,
+        "rep_votes": 66889,
+        "other_votes": 5355,
+        "total_votes": 153501,
+        "dem_candidate": "Tim Johnson",
+        "rep_candidate": "Tate Reeves",
+        "margin": 14368,
+        "margin_pct": 9.360199607820144,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "3": {
+        "dem_votes": 42028,
+        "rep_votes": 96140,
+        "other_votes": 3936,
+        "total_votes": 142104,
+        "dem_candidate": "Tim Johnson",
+        "rep_candidate": "Tate Reeves",
+        "margin": 54112,
+        "margin_pct": 38.079153296177445,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "4": {
+        "dem_votes": 22800,
+        "rep_votes": 62227,
+        "other_votes": 4176,
+        "total_votes": 89203,
+        "dem_candidate": "Tim Johnson",
+        "rep_candidate": "Tate Reeves",
+        "margin": 39427,
+        "margin_pct": 44.19918612602715,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "match_coverage_pct": 69.42118953724128,
+    "matched_precinct_keys": 1261,
+    "district_lines_year": 2022
+  }
+}

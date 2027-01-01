@@ -1,0 +1,72 @@
+{
+  "year": 2026,
+  "scope": "congressional",
+  "contest_type": "us_senate",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 104667,
+        "rep_votes": 135109,
+        "other_votes": 4950,
+        "total_votes": 244726,
+        "dem_candidate": "Scott Colom",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 30442,
+        "margin_pct": 12.439217737387937,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "2": {
+        "dem_votes": 172448,
+        "rep_votes": 73961,
+        "other_votes": 3734,
+        "total_votes": 250143,
+        "dem_candidate": "Scott Colom",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 98487,
+        "margin_pct": 39.37227905637975,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "3": {
+        "dem_votes": 116073,
+        "rep_votes": 136914,
+        "other_votes": 4782,
+        "total_votes": 257769,
+        "dem_candidate": "Scott Colom",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 20841,
+        "margin_pct": 8.085146002816474,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "4": {
+        "dem_votes": 86965,
+        "rep_votes": 126138,
+        "other_votes": 7004,
+        "total_votes": 220107,
+        "dem_candidate": "Scott Colom",
+        "rep_candidate": "Cindy Hyde-Smith",
+        "margin": 39173,
+        "margin_pct": 17.797253154147754,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "RDH election-year precincts, weighted to 2020 Census VTDs",
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1829,
+    "district_lines_year": 2022
+  }
+}

@@ -1,0 +1,42 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+
+# Logs and test output
+*.log
+node_modules/
+.npm-cache/
+.playwright-browsers/
+ms-playwright/
+playwright-report/
+test-results/
+
+# Local builds and downloads
+dist/
+build/
+tmp/
+temp/
+downloads/
+scratch/
+.worktrees/
+
+# Local GIS source archives and intermediates
+*.gpkg
+*.fgb
+*.mbtiles
+*.zip
+*.7z
+*.tar
+*.gz
+
+# OpenElections is an independent checkout used by the builder
+/data/openelections-data-ms/

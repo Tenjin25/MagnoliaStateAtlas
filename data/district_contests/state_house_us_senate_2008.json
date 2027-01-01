@@ -1,0 +1,1710 @@
+{
+  "year": 2008,
+  "scope": "state_house",
+  "contest_type": "us_senate",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 1408,
+        "rep_votes": 3656,
+        "other_votes": 0,
+        "total_votes": 5064,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2248,
+        "margin_pct": 44.39178515007899,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 2279,
+        "rep_votes": 4909,
+        "other_votes": 0,
+        "total_votes": 7188,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2630,
+        "margin_pct": 36.5887590428492,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "3": {
+        "dem_votes": 2516,
+        "rep_votes": 6991,
+        "other_votes": 0,
+        "total_votes": 9507,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 4475,
+        "margin_pct": 47.07057957294625,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 2397,
+        "rep_votes": 6770,
+        "other_votes": 0,
+        "total_votes": 9167,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 4373,
+        "margin_pct": 47.70371986473219,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "5": {
+        "dem_votes": 4820,
+        "rep_votes": 2910,
+        "other_votes": 0,
+        "total_votes": 7730,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1910,
+        "margin_pct": 24.708926261319533,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "6": {
+        "dem_votes": 2780,
+        "rep_votes": 7142,
+        "other_votes": 0,
+        "total_votes": 9922,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 4362,
+        "margin_pct": 43.9629107034872,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "7": {
+        "dem_votes": 1424,
+        "rep_votes": 5093,
+        "other_votes": 0,
+        "total_votes": 6517,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 3669,
+        "margin_pct": 56.29891054166028,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "8": {
+        "dem_votes": 2280,
+        "rep_votes": 5592,
+        "other_votes": 0,
+        "total_votes": 7872,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 3312,
+        "margin_pct": 42.073170731707314,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "9": {
+        "dem_votes": 5558,
+        "rep_votes": 3819,
+        "other_votes": 0,
+        "total_votes": 9377,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1739,
+        "margin_pct": 18.545376986242935,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "10": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "11": {
+        "dem_votes": 460,
+        "rep_votes": 433,
+        "other_votes": 0,
+        "total_votes": 893,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 27,
+        "margin_pct": 3.0235162374020157,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "13": {
+        "dem_votes": 687,
+        "rep_votes": 3161,
+        "other_votes": 0,
+        "total_votes": 3848,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2474,
+        "margin_pct": 64.29313929313929,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "14": {
+        "dem_votes": 1963,
+        "rep_votes": 6224,
+        "other_votes": 0,
+        "total_votes": 8187,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 4261,
+        "margin_pct": 52.04592646879199,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "15": {
+        "dem_votes": 2044,
+        "rep_votes": 6415,
+        "other_votes": 0,
+        "total_votes": 8459,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 4371,
+        "margin_pct": 51.67277455964062,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "16": {
+        "dem_votes": 5517,
+        "rep_votes": 3904,
+        "other_votes": 0,
+        "total_votes": 9421,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1613,
+        "margin_pct": 17.12132470013799,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "17": {
+        "dem_votes": 2523,
+        "rep_votes": 6524,
+        "other_votes": 0,
+        "total_votes": 9047,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 4001,
+        "margin_pct": 44.224604841383886,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "18": {
+        "dem_votes": 2137,
+        "rep_votes": 7288,
+        "other_votes": 0,
+        "total_votes": 9425,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 5151,
+        "margin_pct": 54.65251989389921,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "19": {
+        "dem_votes": 1418,
+        "rep_votes": 5103,
+        "other_votes": 0,
+        "total_votes": 6521,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 3685,
+        "margin_pct": 56.50973777028063,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "20": {
+        "dem_votes": 1122,
+        "rep_votes": 2172,
+        "other_votes": 0,
+        "total_votes": 3294,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1050,
+        "margin_pct": 31.876138433515482,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "21": {
+        "dem_votes": 754,
+        "rep_votes": 2541,
+        "other_votes": 0,
+        "total_votes": 3295,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1787,
+        "margin_pct": 54.23368740515934,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "22": {
+        "dem_votes": 2535,
+        "rep_votes": 3697,
+        "other_votes": 0,
+        "total_votes": 6232,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1162,
+        "margin_pct": 18.645699614890887,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "23": {
+        "dem_votes": 1717,
+        "rep_votes": 5029,
+        "other_votes": 0,
+        "total_votes": 6746,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 3312,
+        "margin_pct": 49.095760450637414,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "24": {
+        "dem_votes": 1504,
+        "rep_votes": 4969,
+        "other_votes": 0,
+        "total_votes": 6473,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 3465,
+        "margin_pct": 53.53004789124054,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "25": {
+        "dem_votes": 1134,
+        "rep_votes": 2381,
+        "other_votes": 0,
+        "total_votes": 3515,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1247,
+        "margin_pct": 35.47652916073969,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "26": {
+        "dem_votes": 4974,
+        "rep_votes": 2838,
+        "other_votes": 0,
+        "total_votes": 7812,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2136,
+        "margin_pct": 27.342549923195087,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "27": {
+        "dem_votes": 4682,
+        "rep_votes": 3360,
+        "other_votes": 0,
+        "total_votes": 8042,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1322,
+        "margin_pct": 16.438696841581695,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "28": {
+        "dem_votes": 1487,
+        "rep_votes": 6515,
+        "other_votes": 0,
+        "total_votes": 8002,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 5028,
+        "margin_pct": 62.83429142714322,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "29": {
+        "dem_votes": 6256,
+        "rep_votes": 3830,
+        "other_votes": 0,
+        "total_votes": 10086,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2426,
+        "margin_pct": 24.053142970454093,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "30": {
+        "dem_votes": 4040,
+        "rep_votes": 3381,
+        "other_votes": 0,
+        "total_votes": 7421,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 659,
+        "margin_pct": 8.88020482414769,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "31": {
+        "dem_votes": 6050,
+        "rep_votes": 4328,
+        "other_votes": 0,
+        "total_votes": 10378,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1722,
+        "margin_pct": 16.59279244555791,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "32": {
+        "dem_votes": 2507,
+        "rep_votes": 2780,
+        "other_votes": 0,
+        "total_votes": 5287,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 273,
+        "margin_pct": 5.1636088519008885,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "33": {
+        "dem_votes": 1312,
+        "rep_votes": 3490,
+        "other_votes": 0,
+        "total_votes": 4802,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2178,
+        "margin_pct": 45.356101624323195,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "34": {
+        "dem_votes": 216,
+        "rep_votes": 680,
+        "other_votes": 0,
+        "total_votes": 896,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 464,
+        "margin_pct": 51.78571428571429,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "35": {
+        "dem_votes": 2687,
+        "rep_votes": 6542,
+        "other_votes": 0,
+        "total_votes": 9229,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 3855,
+        "margin_pct": 41.770506013652614,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "36": {
+        "dem_votes": 5133,
+        "rep_votes": 3778,
+        "other_votes": 0,
+        "total_votes": 8911,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1355,
+        "margin_pct": 15.205925260913478,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "37": {
+        "dem_votes": 1838,
+        "rep_votes": 6867,
+        "other_votes": 0,
+        "total_votes": 8705,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 5029,
+        "margin_pct": 57.77139574956921,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "38": {
+        "dem_votes": 818,
+        "rep_votes": 439,
+        "other_votes": 0,
+        "total_votes": 1257,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 379,
+        "margin_pct": 30.15115354017502,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "39": {
+        "dem_votes": 1168,
+        "rep_votes": 2302,
+        "other_votes": 0,
+        "total_votes": 3470,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1134,
+        "margin_pct": 32.680115273775215,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "40": {
+        "dem_votes": 2199,
+        "rep_votes": 2043,
+        "other_votes": 0,
+        "total_votes": 4242,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 156,
+        "margin_pct": 3.6775106082036775,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "41": {
+        "dem_votes": 2174,
+        "rep_votes": 704,
+        "other_votes": 0,
+        "total_votes": 2878,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1470,
+        "margin_pct": 51.07713690062543,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "42": {
+        "dem_votes": 6430,
+        "rep_votes": 3789,
+        "other_votes": 0,
+        "total_votes": 10219,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2641,
+        "margin_pct": 25.84401604853704,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "43": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "44": {
+        "dem_votes": 1414,
+        "rep_votes": 6796,
+        "other_votes": 0,
+        "total_votes": 8210,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 5382,
+        "margin_pct": 65.55420219244823,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "45": {
+        "dem_votes": 4362,
+        "rep_votes": 4707,
+        "other_votes": 0,
+        "total_votes": 9069,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 345,
+        "margin_pct": 3.804168044988422,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "46": {
+        "dem_votes": 679,
+        "rep_votes": 1822,
+        "other_votes": 0,
+        "total_votes": 2501,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1143,
+        "margin_pct": 45.70171931227509,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "47": {
+        "dem_votes": 1928,
+        "rep_votes": 1859,
+        "other_votes": 0,
+        "total_votes": 3787,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 69,
+        "margin_pct": 1.8220227092685504,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "48": {
+        "dem_votes": 3258,
+        "rep_votes": 7583,
+        "other_votes": 0,
+        "total_votes": 10841,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 4325,
+        "margin_pct": 39.89484364910986,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "49": {
+        "dem_votes": 3325,
+        "rep_votes": 2684,
+        "other_votes": 0,
+        "total_votes": 6009,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 641,
+        "margin_pct": 10.667332334831087,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "50": {
+        "dem_votes": 2745,
+        "rep_votes": 2636,
+        "other_votes": 0,
+        "total_votes": 5381,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 109,
+        "margin_pct": 2.0256457907452146,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "51": {
+        "dem_votes": 2760,
+        "rep_votes": 997,
+        "other_votes": 0,
+        "total_votes": 3757,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1763,
+        "margin_pct": 46.925738621240356,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "52": {
+        "dem_votes": 2987,
+        "rep_votes": 5560,
+        "other_votes": 0,
+        "total_votes": 8547,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2573,
+        "margin_pct": 30.104130104130107,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "53": {
+        "dem_votes": 2212,
+        "rep_votes": 4963,
+        "other_votes": 0,
+        "total_votes": 7175,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2751,
+        "margin_pct": 38.34146341463415,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "54": {
+        "dem_votes": 2327,
+        "rep_votes": 7860,
+        "other_votes": 0,
+        "total_votes": 10187,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 5533,
+        "margin_pct": 54.314322175321486,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "55": {
+        "dem_votes": 4598,
+        "rep_votes": 3428,
+        "other_votes": 0,
+        "total_votes": 8026,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1170,
+        "margin_pct": 14.577622726140044,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "56": {
+        "dem_votes": 2145,
+        "rep_votes": 6066,
+        "other_votes": 0,
+        "total_votes": 8211,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 3921,
+        "margin_pct": 47.75301424917793,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "57": {
+        "dem_votes": 988,
+        "rep_votes": 433,
+        "other_votes": 0,
+        "total_votes": 1421,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 555,
+        "margin_pct": 39.057002111189306,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "58": {
+        "dem_votes": 363,
+        "rep_votes": 2297,
+        "other_votes": 0,
+        "total_votes": 2660,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1934,
+        "margin_pct": 72.70676691729324,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "59": {
+        "dem_votes": 1456,
+        "rep_votes": 10211,
+        "other_votes": 0,
+        "total_votes": 11667,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 8755,
+        "margin_pct": 75.04071312248222,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "60": {
+        "dem_votes": 551,
+        "rep_votes": 2821,
+        "other_votes": 0,
+        "total_votes": 3372,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2270,
+        "margin_pct": 67.31909845788849,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "61": {
+        "dem_votes": 1440,
+        "rep_votes": 4954,
+        "other_votes": 0,
+        "total_votes": 6394,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 3514,
+        "margin_pct": 54.9577729121051,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "62": {
+        "dem_votes": 1890,
+        "rep_votes": 8042,
+        "other_votes": 0,
+        "total_votes": 9932,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 6152,
+        "margin_pct": 61.941200161095445,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "63": {
+        "dem_votes": 6559,
+        "rep_votes": 6343,
+        "other_votes": 0,
+        "total_votes": 12902,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 216,
+        "margin_pct": 1.6741590451092854,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "64": {
+        "dem_votes": 2914,
+        "rep_votes": 8531,
+        "other_votes": 0,
+        "total_votes": 11445,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 5617,
+        "margin_pct": 49.0782000873744,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "65": {
+        "dem_votes": 7338,
+        "rep_votes": 3343,
+        "other_votes": 0,
+        "total_votes": 10681,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 3995,
+        "margin_pct": 37.40286490029023,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "66": {
+        "dem_votes": 5389,
+        "rep_votes": 3240,
+        "other_votes": 0,
+        "total_votes": 8629,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2149,
+        "margin_pct": 24.90439216595202,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "67": {
+        "dem_votes": 7576,
+        "rep_votes": 821,
+        "other_votes": 0,
+        "total_votes": 8397,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 6755,
+        "margin_pct": 80.4453971656544,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "68": {
+        "dem_votes": 5494,
+        "rep_votes": 2827,
+        "other_votes": 0,
+        "total_votes": 8321,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2667,
+        "margin_pct": 32.051436125465685,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "69": {
+        "dem_votes": 8126,
+        "rep_votes": 1470,
+        "other_votes": 0,
+        "total_votes": 9596,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 6656,
+        "margin_pct": 69.36223426427678,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "70": {
+        "dem_votes": 8803,
+        "rep_votes": 2659,
+        "other_votes": 0,
+        "total_votes": 11462,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 6144,
+        "margin_pct": 53.603210608968766,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "71": {
+        "dem_votes": 4742,
+        "rep_votes": 3530,
+        "other_votes": 0,
+        "total_votes": 8272,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1212,
+        "margin_pct": 14.65183752417795,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "72": {
+        "dem_votes": 5850,
+        "rep_votes": 2559,
+        "other_votes": 0,
+        "total_votes": 8409,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 3291,
+        "margin_pct": 39.13663931501962,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "73": {
+        "dem_votes": 521,
+        "rep_votes": 2319,
+        "other_votes": 0,
+        "total_votes": 2840,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1798,
+        "margin_pct": 63.30985915492958,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "74": {
+        "dem_votes": 1229,
+        "rep_votes": 7437,
+        "other_votes": 0,
+        "total_votes": 8666,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 6208,
+        "margin_pct": 71.63627971382414,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "75": {
+        "dem_votes": 2216,
+        "rep_votes": 5512,
+        "other_votes": 0,
+        "total_votes": 7728,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 3296,
+        "margin_pct": 42.65010351966873,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "76": {
+        "dem_votes": 5876,
+        "rep_votes": 4017,
+        "other_votes": 0,
+        "total_votes": 9893,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1859,
+        "margin_pct": 18.791064388961892,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "77": {
+        "dem_votes": 3051,
+        "rep_votes": 6243,
+        "other_votes": 0,
+        "total_votes": 9294,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 3192,
+        "margin_pct": 34.34473854099419,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "78": {
+        "dem_votes": 3030,
+        "rep_votes": 5899,
+        "other_votes": 0,
+        "total_votes": 8929,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2869,
+        "margin_pct": 32.13125769963042,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "79": {
+        "dem_votes": 2906,
+        "rep_votes": 7805,
+        "other_votes": 0,
+        "total_votes": 10711,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 4899,
+        "margin_pct": 45.73802632807394,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "80": {
+        "dem_votes": 3167,
+        "rep_votes": 1759,
+        "other_votes": 0,
+        "total_votes": 4926,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1408,
+        "margin_pct": 28.583028826634187,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "81": {
+        "dem_votes": 2325,
+        "rep_votes": 7779,
+        "other_votes": 0,
+        "total_votes": 10104,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 5454,
+        "margin_pct": 53.97862232779097,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "82": {
+        "dem_votes": 2,
+        "rep_votes": 5,
+        "other_votes": 0,
+        "total_votes": 7,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 3,
+        "margin_pct": 42.857142857142854,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "83": {
+        "dem_votes": 1266,
+        "rep_votes": 6298,
+        "other_votes": 0,
+        "total_votes": 7564,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 5032,
+        "margin_pct": 66.52564780539397,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "84": {
+        "dem_votes": 3671,
+        "rep_votes": 6507,
+        "other_votes": 0,
+        "total_votes": 10178,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2836,
+        "margin_pct": 27.864020436235016,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "85": {
+        "dem_votes": 1356,
+        "rep_votes": 3487,
+        "other_votes": 0,
+        "total_votes": 4843,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2131,
+        "margin_pct": 44.00165186867644,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "86": {
+        "dem_votes": 1654,
+        "rep_votes": 4016,
+        "other_votes": 0,
+        "total_votes": 5670,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2362,
+        "margin_pct": 41.65784832451499,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "87": {
+        "dem_votes": 1513,
+        "rep_votes": 8263,
+        "other_votes": 0,
+        "total_votes": 9776,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 6750,
+        "margin_pct": 69.04664484451717,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "88": {
+        "dem_votes": 1139,
+        "rep_votes": 7526,
+        "other_votes": 0,
+        "total_votes": 8665,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 6387,
+        "margin_pct": 73.71032890940566,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "89": {
+        "dem_votes": 836,
+        "rep_votes": 5264,
+        "other_votes": 0,
+        "total_votes": 6100,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 4428,
+        "margin_pct": 72.59016393442623,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "90": {
+        "dem_votes": 1137,
+        "rep_votes": 1380,
+        "other_votes": 0,
+        "total_votes": 2517,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 243,
+        "margin_pct": 9.65435041716329,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "91": {
+        "dem_votes": 2031,
+        "rep_votes": 1831,
+        "other_votes": 0,
+        "total_votes": 3862,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 200,
+        "margin_pct": 5.178663904712584,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "92": {
+        "dem_votes": 2386,
+        "rep_votes": 8113,
+        "other_votes": 0,
+        "total_votes": 10499,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 5727,
+        "margin_pct": 54.548052195447184,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "93": {
+        "dem_votes": 958,
+        "rep_votes": 3908,
+        "other_votes": 0,
+        "total_votes": 4866,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2950,
+        "margin_pct": 60.62474311549527,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "94": {
+        "dem_votes": 5879,
+        "rep_votes": 3160,
+        "other_votes": 0,
+        "total_votes": 9039,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2719,
+        "margin_pct": 30.080761146144486,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "95": {
+        "dem_votes": 900,
+        "rep_votes": 5682,
+        "other_votes": 0,
+        "total_votes": 6582,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 4782,
+        "margin_pct": 72.65268915223336,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "96": {
+        "dem_votes": 2664,
+        "rep_votes": 3076,
+        "other_votes": 0,
+        "total_votes": 5740,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 412,
+        "margin_pct": 7.177700348432056,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "97": {
+        "dem_votes": 1572,
+        "rep_votes": 4259,
+        "other_votes": 0,
+        "total_votes": 5831,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2687,
+        "margin_pct": 46.08128965872063,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "98": {
+        "dem_votes": 788,
+        "rep_votes": 445,
+        "other_votes": 0,
+        "total_votes": 1233,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 343,
+        "margin_pct": 27.818329278183292,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "99": {
+        "dem_votes": 2865,
+        "rep_votes": 7141,
+        "other_votes": 0,
+        "total_votes": 10006,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 4276,
+        "margin_pct": 42.734359384369384,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "100": {
+        "dem_votes": 2791,
+        "rep_votes": 7876,
+        "other_votes": 0,
+        "total_votes": 10667,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 5085,
+        "margin_pct": 47.67038530045936,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "101": {
+        "dem_votes": 1134,
+        "rep_votes": 6470,
+        "other_votes": 0,
+        "total_votes": 7604,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 5336,
+        "margin_pct": 70.17359284587059,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "102": {
+        "dem_votes": 1275,
+        "rep_votes": 1750,
+        "other_votes": 0,
+        "total_votes": 3025,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 475,
+        "margin_pct": 15.702479338842975,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "103": {
+        "dem_votes": 1679,
+        "rep_votes": 1763,
+        "other_votes": 0,
+        "total_votes": 3442,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 84,
+        "margin_pct": 2.440441603718768,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "104": {
+        "dem_votes": 1134,
+        "rep_votes": 5737,
+        "other_votes": 0,
+        "total_votes": 6871,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 4603,
+        "margin_pct": 66.99170426429923,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "105": {
+        "dem_votes": 127,
+        "rep_votes": 1280,
+        "other_votes": 0,
+        "total_votes": 1407,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1153,
+        "margin_pct": 81.94740582800284,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "106": {
+        "dem_votes": 583,
+        "rep_votes": 711,
+        "other_votes": 0,
+        "total_votes": 1294,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 128,
+        "margin_pct": 9.891808346213292,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "107": {
+        "dem_votes": 607,
+        "rep_votes": 4290,
+        "other_votes": 0,
+        "total_votes": 4897,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 3683,
+        "margin_pct": 75.20931182356546,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "108": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "109": {
+        "dem_votes": 649,
+        "rep_votes": 6827,
+        "other_votes": 0,
+        "total_votes": 7476,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 6178,
+        "margin_pct": 82.63777421080792,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "110": {
+        "dem_votes": 4112,
+        "rep_votes": 1151,
+        "other_votes": 0,
+        "total_votes": 5263,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2961,
+        "margin_pct": 56.260687820634615,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "111": {
+        "dem_votes": 1329,
+        "rep_votes": 7645,
+        "other_votes": 0,
+        "total_votes": 8974,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 6316,
+        "margin_pct": 70.38110095832405,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "112": {
+        "dem_votes": 1738,
+        "rep_votes": 4965,
+        "other_votes": 0,
+        "total_votes": 6703,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 3227,
+        "margin_pct": 48.14262270625093,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "113": {
+        "dem_votes": 300,
+        "rep_votes": 1676,
+        "other_votes": 0,
+        "total_votes": 1976,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1376,
+        "margin_pct": 69.63562753036437,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "114": {
+        "dem_votes": 531,
+        "rep_votes": 3222,
+        "other_votes": 0,
+        "total_votes": 3753,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2691,
+        "margin_pct": 71.70263788968825,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "115": {
+        "dem_votes": 611,
+        "rep_votes": 1841,
+        "other_votes": 0,
+        "total_votes": 2452,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1230,
+        "margin_pct": 50.163132137031,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "116": {
+        "dem_votes": 832,
+        "rep_votes": 4952,
+        "other_votes": 0,
+        "total_votes": 5784,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 4120,
+        "margin_pct": 71.23098201936376,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "117": {
+        "dem_votes": 1890,
+        "rep_votes": 5951,
+        "other_votes": 0,
+        "total_votes": 7841,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 4061,
+        "margin_pct": 51.79186328274454,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "118": {
+        "dem_votes": 1843,
+        "rep_votes": 4447,
+        "other_votes": 0,
+        "total_votes": 6290,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2604,
+        "margin_pct": 41.39904610492845,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "119": {
+        "dem_votes": 3491,
+        "rep_votes": 1672,
+        "other_votes": 0,
+        "total_votes": 5163,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1819,
+        "margin_pct": 35.23145458067015,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "120": {
+        "dem_votes": 939,
+        "rep_votes": 3678,
+        "other_votes": 0,
+        "total_votes": 4617,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 2739,
+        "margin_pct": 59.32423651721898,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "121": {
+        "dem_votes": 1197,
+        "rep_votes": 4299,
+        "other_votes": 0,
+        "total_votes": 5496,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 3102,
+        "margin_pct": 56.4410480349345,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "122": {
+        "dem_votes": 2042,
+        "rep_votes": 5955,
+        "other_votes": 0,
+        "total_votes": 7997,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 3913,
+        "margin_pct": 48.93084906840065,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "match_coverage_pct": 72.54964757457456,
+    "matched_precinct_keys": 1159,
+    "district_lines_year": 2022
+  }
+}
