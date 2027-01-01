@@ -1240,7 +1240,7 @@ document.addEventListener('DOMContentLoaded', function() {
       <div class="map-topbar-badge"><span class="badge-state-name">Mississippi</span> <span class="badge-atlas-name">Election Atlas</span></div>
       <div class="map-topbar-copy">
         <strong>Fly to a county, district, or precinct</strong>
-        <span>Try Alamance, CD 1, HD 119, SD 42, or Scotland 01-16.</span>
+        <span>Try Hinds, CD 3, HD 60, SD 25, or Madison - 000101.</span>
       </div>
     </div>
     <form class="fly-search-bar" id="fly-search-form" role="search">
@@ -1252,7 +1252,7 @@ document.addEventListener('DOMContentLoaded', function() {
             <path d="M16 16L21 21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
           </svg>
         </span>
-        <input type="search" id="county-search" placeholder="Fly to Alamance, CD 1, HD 119..." autocomplete="off" spellcheck="false" />
+        <input type="search" id="county-search" placeholder="Fly to Hinds, CD 3, HD 60…" autocomplete="off" spellcheck="false" />
         <button type="button" class="fly-search-clear" id="fly-search-clear" aria-label="Clear search">x</button>
       </div>
       <button type="submit" class="fly-search-submit" data-testid="fly-submit">Fly to</button>
@@ -1263,11 +1263,11 @@ document.addEventListener('DOMContentLoaded', function() {
     <button type="button" class="mobile-topbar-toggle" id="mobile-topbar-toggle" aria-controls="map-topbar-details" aria-expanded="false">Show details</button>
     <div class="map-topbar-details" id="map-topbar-details">
       <div class="map-topbar-hints" aria-label="Search examples">
-        <button type="button" class="fly-search-chip" data-search-example="Alamance">Alamance</button>
-        <button type="button" class="fly-search-chip" data-search-example="CD 1">CD 1</button>
-        <button type="button" class="fly-search-chip" data-search-example="HD 119">HD 119</button>
-        <button type="button" class="fly-search-chip" data-search-example="SD 42">SD 42</button>
-        <button type="button" class="fly-search-chip" data-search-example="Scotland 01-16">Scotland 01-16</button>
+        <button type="button" class="fly-search-chip" data-search-example="Hinds">Hinds</button>
+        <button type="button" class="fly-search-chip" data-search-example="CD 3">CD 3</button>
+        <button type="button" class="fly-search-chip" data-search-example="HD 60">HD 60</button>
+        <button type="button" class="fly-search-chip" data-search-example="SD 25">SD 25</button>
+        <button type="button" class="fly-search-chip" data-search-example="Madison - 000101">Madison - 000101</button>
       </div>
       <div class="context-banner" id="context-banner" aria-label="Current map state">
         <div class="context-banner-item">
@@ -1335,18 +1335,18 @@ document.addEventListener('DOMContentLoaded', function() {
                 <label class="control-section-label" for="desktop-fly-search">Fly to</label>
                 <div class="desktop-fly-search-wrap">
                   <div class="desktop-fly-search-field fly-search-field">
-                    <input id="desktop-fly-search" type="search" placeholder="Alamance County, CD 1, HD 119, SD 42, Scotland 01-16" autocomplete="off" spellcheck="false" inputmode="search" />
+                    <input id="desktop-fly-search" type="search" placeholder="Hinds, CD 3, HD 60, SD 25, Madison - 000101" autocomplete="off" spellcheck="false" inputmode="search" />
                   </div>
                   <button id="desktop-fly-submit" class="desktop-fly-submit" type="button">Go</button>
                 </div>
                 <div class="desktop-fly-helper">Jump to counties, districts, or precincts without changing the selected contest.</div>
                 <div class="desktop-quick-stats" data-viewport-precinct-count>Viewing precincts...</div>
                 <div class="desktop-fly-chip-row" aria-label="Fly-to examples">
-                  <button class="desktop-fly-chip" type="button" data-search-example="Alamance">Alamance</button>
-                  <button class="desktop-fly-chip" type="button" data-search-example="CD 1">CD 1</button>
-                  <button class="desktop-fly-chip" type="button" data-search-example="HD 119">HD 119</button>
-                  <button class="desktop-fly-chip" type="button" data-search-example="SD 42">SD 42</button>
-                  <button class="desktop-fly-chip" type="button" data-search-example="Scotland 01-16">Scotland 01-16</button>
+                  <button class="desktop-fly-chip" type="button" data-search-example="Hinds">Hinds</button>
+                  <button class="desktop-fly-chip" type="button" data-search-example="CD 3">CD 3</button>
+                  <button class="desktop-fly-chip" type="button" data-search-example="HD 60">HD 60</button>
+                  <button class="desktop-fly-chip" type="button" data-search-example="SD 25">SD 25</button>
+                  <button class="desktop-fly-chip" type="button" data-search-example="Madison - 000101">Madison - 000101</button>
                 </div>
             </div>
             <div class="control-group control-group-contest control-group-primary">
@@ -4132,13 +4132,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
     function getDistrictGeometryPath(scope, linesYear = currentDistrictLinesYear) {
       return CONFIG.paths.district_geometry[`${scope}_${getMississippiPlanYear(scope, linesYear)}`] || '';
-    }
-
-    function getDistrictGeometryPathForSource(sourceId, linesYear = currentDistrictLinesYear) {
-      if (sourceId === 'districts') return getDistrictGeometryPath('congressional', linesYear);
-      if (sourceId === 'state-house') return getDistrictGeometryPath('state_house', linesYear);
-      if (sourceId === 'state-senate') return getDistrictGeometryPath('state_senate', linesYear);
-      return '';
     }
 
     function updateDistrictLinesToggleUI() {
@@ -22607,19 +22600,9 @@ document.addEventListener('DOMContentLoaded', function() {
         return { county, code, nonGeographic: true };
       }
 
-      const waitForCentroids = async (attempts = 40) => {
-        for (let i = 0; i < attempts; i += 1) {
-          try { await ensurePrecinctCentroidsLoaded(); } catch (_) {}
-          const src = map.getSource('precinct-centroids');
-          const next = src ? (src._data || src.data || precinctCentroidsData) : precinctCentroidsData;
-          if (next && Array.isArray(next.features) && next.features.length) return next;
-          await new Promise(resolve => setTimeout(resolve, i < 8 ? 60 : 100));
-        }
-        return null;
-      };
-
-      const gj = await waitForCentroids();
-      if (!gj || !gj.features) return null;
+      await ensurePrecinctCentroidsLoaded();
+      const features = precinctCentroidsData?.features;
+      if (!features?.length) return null;
 
       const target = `${county} - ${code}`.replace(/\s+/g, ' ').trim();
       const targetVariants = new Set([target]);
@@ -22673,7 +22656,7 @@ document.addEventListener('DOMContentLoaded', function() {
       let hit = null;
       let matchedTarget = target;
       for (const cand of targetVariants) {
-        hit = gj.features.find(f => ((f.properties || {}).precinct_norm || '').toString().trim().toUpperCase() === cand);
+        hit = features.find(f => ((f.properties || {}).precinct_norm || '').toString().trim().toUpperCase() === cand);
         if (hit) {
           matchedTarget = cand;
           break;
@@ -22874,7 +22857,7 @@ document.addEventListener('DOMContentLoaded', function() {
       const sd = q.match(/^(SD|SENATE)\s*[-#:]?\s*(\d{1,3})$/i);
       if (sd) return { kind: 'sd', num: Number(sd[2]), raw };
 
-      // Precinct: "WAKE 01-14" or "WAKE - 01-14".
+      // Accept county-prefixed precinct codes, including "MADISON - 000101".
       const p1 = q.match(/^([A-Z .'-]+)\s*-\s*([0-9A-Z .'-]+)$/);
       if (p1) return { kind: 'precinct', county: p1[1].trim(), code: p1[2].trim(), raw };
       const p2 = q.match(/^([A-Z .'-]+)\s+(\d{1,3}-\d{1,3}[A-Z]?)$/);
@@ -22925,23 +22908,6 @@ document.addEventListener('DOMContentLoaded', function() {
       handleCountySelection(query);
     }
 
-    async function ensureSearchGeoJSON(sourceId, fallbackPath) {
-      const src = map.getSource(sourceId);
-      if (src && src.type === 'geojson' && (src._data || src.data)) {
-        return src._data || src.data;
-      }
-      const key = `${sourceId}__search_geojson`;
-      if (window[key]) return window[key];
-      try {
-        const gj = await loadJSON(fallbackPath);
-        window[key] = gj;
-        return gj;
-      } catch (err) {
-        console.warn('Search GeoJSON load failed for', sourceId, err?.message || err);
-        return null;
-      }
-    }
-
     function getDistrictNumberFromPropsNumeric(props) {
       const p = props || {};
       const raw = p.DISTRICT || p.SLDLST || p.SLDUST || p.district_id || p.district || p.DIST || p.CD118FP || p.CD119FP || p.CD || p.cd || null;
@@ -22950,11 +22916,19 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     async function handleDistrictSelection(districtNum, sourceId, chamber, label) {
-      const path = getDistrictGeometryPathForSource(sourceId, currentDistrictLinesYear);
-      const gj = await ensureSearchGeoJSON(sourceId, path);
-      if (!gj || !gj.features) return;
+      const scope = sourceId === 'districts'
+        ? 'congressional'
+        : (sourceId === 'state-house' ? 'state_house' : 'state_senate');
+      let geometry;
+      try {
+        geometry = await loadDistrictGeometry(scope);
+      } catch (_) {
+        setFlySearchFeedback('#ef4444');
+        setStatus(`Map boundaries could not be loaded for ${label} ${districtNum}.`);
+        return;
+      }
 
-      const match = gj.features.find(f => getDistrictNumberFromPropsNumeric(f.properties) === Number(districtNum));
+      const match = geometry?.features?.find(f => getDistrictNumberFromPropsNumeric(f.properties) === Number(districtNum));
       if (!match) {
         console.warn('District not found for search:', label, districtNum);
         setFlySearchFeedback('#ef4444');
@@ -22970,9 +22944,6 @@ document.addEventListener('DOMContentLoaded', function() {
       setFlySearchFeedback('#10b981');
       map.fitBounds([[bbox[0], bbox[1]], [bbox[2], bbox[3]]], { padding: computeMapViewportPadding(28), duration: 900 });
 
-      const scope = sourceId === 'districts'
-        ? 'congressional'
-        : (sourceId === 'state-house' ? 'state_house' : 'state_senate');
       await showAndPinDistrictSelection(scope, districtNum, getActiveContestValue());
     }
 
