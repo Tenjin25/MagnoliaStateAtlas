@@ -95,8 +95,8 @@
         "total_votes": 10194,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": 582,
-        "margin_pct": 5.709240729841083,
+        "margin": -582,
+        "margin_pct": -5.709240729841083,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -151,8 +151,8 @@
         "total_votes": 14775,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": 2513,
-        "margin_pct": 17.008460236886634,
+        "margin": -2513,
+        "margin_pct": -17.008460236886634,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -165,8 +165,8 @@
         "total_votes": 16269,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": 2523,
-        "margin_pct": 15.508021390374333,
+        "margin": -2523,
+        "margin_pct": -15.508021390374333,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -179,8 +179,8 @@
         "total_votes": 21391,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": 4133,
-        "margin_pct": 19.321209854611755,
+        "margin": -4133,
+        "margin_pct": -19.321209854611755,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -221,8 +221,8 @@
         "total_votes": 15551,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": 3805,
-        "margin_pct": 24.467879879107453,
+        "margin": -3805,
+        "margin_pct": -24.467879879107453,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -291,8 +291,8 @@
         "total_votes": 6811,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": 703,
-        "margin_pct": 10.321538687417412,
+        "margin": -703,
+        "margin_pct": -10.321538687417412,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -305,8 +305,8 @@
         "total_votes": 8106,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": 1670,
-        "margin_pct": 20.602023192696766,
+        "margin": -1670,
+        "margin_pct": -20.602023192696766,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -361,8 +361,8 @@
         "total_votes": 21473,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": 9821,
-        "margin_pct": 45.73650631025008,
+        "margin": -9821,
+        "margin_pct": -45.73650631025008,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -375,8 +375,8 @@
         "total_votes": 28874,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": 7142,
-        "margin_pct": 24.73505575950682,
+        "margin": -7142,
+        "margin_pct": -24.73505575950682,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -389,8 +389,8 @@
         "total_votes": 24884,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": 13994,
-        "margin_pct": 56.236939398810485,
+        "margin": -13994,
+        "margin_pct": -56.236939398810485,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -445,8 +445,8 @@
         "total_votes": 12861,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": 857,
-        "margin_pct": 6.663556488608973,
+        "margin": -857,
+        "margin_pct": -6.663556488608973,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -529,8 +529,8 @@
         "total_votes": 10461,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": 2195,
-        "margin_pct": 20.982697638849057,
+        "margin": -2195,
+        "margin_pct": -20.982697638849057,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"

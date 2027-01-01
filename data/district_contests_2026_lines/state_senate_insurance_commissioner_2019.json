@@ -151,8 +151,8 @@
         "total_votes": 11284,
         "dem_candidate": "Robert E. Amos",
         "rep_candidate": "Mike Chaney",
-        "margin": 2080,
-        "margin_pct": 18.433179723502306,
+        "margin": -2080,
+        "margin_pct": -18.433179723502306,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -165,8 +165,8 @@
         "total_votes": 15159,
         "dem_candidate": "Robert E. Amos",
         "rep_candidate": "Mike Chaney",
-        "margin": 4993,
-        "margin_pct": 32.937528860742795,
+        "margin": -4993,
+        "margin_pct": -32.937528860742795,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -179,8 +179,8 @@
         "total_votes": 14885,
         "dem_candidate": "Robert E. Amos",
         "rep_candidate": "Mike Chaney",
-        "margin": 3989,
-        "margin_pct": 26.798790728921734,
+        "margin": -3989,
+        "margin_pct": -26.798790728921734,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -221,8 +221,8 @@
         "total_votes": 16415,
         "dem_candidate": "Robert E. Amos",
         "rep_candidate": "Mike Chaney",
-        "margin": 3823,
-        "margin_pct": 23.289674078586657,
+        "margin": -3823,
+        "margin_pct": -23.289674078586657,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -291,8 +291,8 @@
         "total_votes": 19969,
         "dem_candidate": "Robert E. Amos",
         "rep_candidate": "Mike Chaney",
-        "margin": 6719,
-        "margin_pct": 33.64715308728529,
+        "margin": -6719,
+        "margin_pct": -33.64715308728529,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -333,8 +333,8 @@
         "total_votes": 18177,
         "dem_candidate": "Robert E. Amos",
         "rep_candidate": "Mike Chaney",
-        "margin": 2673,
-        "margin_pct": 14.705396930186499,
+        "margin": -2673,
+        "margin_pct": -14.705396930186499,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -361,8 +361,8 @@
         "total_votes": 18058,
         "dem_candidate": "Robert E. Amos",
         "rep_candidate": "Mike Chaney",
-        "margin": 9430,
-        "margin_pct": 52.220622438808284,
+        "margin": -9430,
+        "margin_pct": -52.220622438808284,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -375,8 +375,8 @@
         "total_votes": 18275,
         "dem_candidate": "Robert E. Amos",
         "rep_candidate": "Mike Chaney",
-        "margin": 6119,
-        "margin_pct": 33.482900136798904,
+        "margin": -6119,
+        "margin_pct": -33.482900136798904,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -389,8 +389,8 @@
         "total_votes": 14771,
         "dem_candidate": "Robert E. Amos",
         "rep_candidate": "Mike Chaney",
-        "margin": 10235,
-        "margin_pct": 69.29117866088959,
+        "margin": -10235,
+        "margin_pct": -69.29117866088959,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -403,8 +403,8 @@
         "total_votes": 16552,
         "dem_candidate": "Robert E. Amos",
         "rep_candidate": "Mike Chaney",
-        "margin": 2938,
-        "margin_pct": 17.750120831319478,
+        "margin": -2938,
+        "margin_pct": -17.750120831319478,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -445,8 +445,8 @@
         "total_votes": 16731,
         "dem_candidate": "Robert E. Amos",
         "rep_candidate": "Mike Chaney",
-        "margin": 3781,
-        "margin_pct": 22.598768752614905,
+        "margin": -3781,
+        "margin_pct": -22.598768752614905,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -515,8 +515,8 @@
         "total_votes": 21900,
         "dem_candidate": "Robert E. Amos",
         "rep_candidate": "Mike Chaney",
-        "margin": 7078,
-        "margin_pct": 32.31963470319635,
+        "margin": -7078,
+        "margin_pct": -32.31963470319635,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"

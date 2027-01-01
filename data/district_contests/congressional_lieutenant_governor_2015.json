@@ -25,8 +25,8 @@
         "total_votes": 153501,
         "dem_candidate": "Tim Johnson",
         "rep_candidate": "Tate Reeves",
-        "margin": 14368,
-        "margin_pct": 9.360199607820144,
+        "margin": -14368,
+        "margin_pct": -9.360199607820144,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"

@@ -151,8 +151,8 @@
         "total_votes": 11216,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 2456,
-        "margin_pct": 21.897289586305277,
+        "margin": -2456,
+        "margin_pct": -21.897289586305277,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -165,8 +165,8 @@
         "total_votes": 15071,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 5201,
-        "margin_pct": 34.509986065954486,
+        "margin": -5201,
+        "margin_pct": -34.509986065954486,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -179,8 +179,8 @@
         "total_votes": 13072,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 3020,
-        "margin_pct": 23.10281517747858,
+        "margin": -3020,
+        "margin_pct": -23.10281517747858,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -221,8 +221,8 @@
         "total_votes": 16324,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 4594,
-        "margin_pct": 28.142612104876257,
+        "margin": -4594,
+        "margin_pct": -28.142612104876257,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -291,8 +291,8 @@
         "total_votes": 19869,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 7391,
-        "margin_pct": 37.198651165131615,
+        "margin": -7391,
+        "margin_pct": -37.198651165131615,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -333,8 +333,8 @@
         "total_votes": 18118,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 3474,
-        "margin_pct": 19.1743017993156,
+        "margin": -3474,
+        "margin_pct": -19.1743017993156,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -361,8 +361,8 @@
         "total_votes": 18047,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 9909,
-        "margin_pct": 54.90663268133208,
+        "margin": -9909,
+        "margin_pct": -54.90663268133208,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -375,8 +375,8 @@
         "total_votes": 17248,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 6928,
-        "margin_pct": 40.1669758812616,
+        "margin": -6928,
+        "margin_pct": -40.1669758812616,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -389,8 +389,8 @@
         "total_votes": 14741,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 10583,
-        "margin_pct": 71.79295841530426,
+        "margin": -10583,
+        "margin_pct": -71.79295841530426,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -403,8 +403,8 @@
         "total_votes": 16552,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 4300,
-        "margin_pct": 25.97873368777187,
+        "margin": -4300,
+        "margin_pct": -25.97873368777187,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -445,8 +445,8 @@
         "total_votes": 16671,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 4587,
-        "margin_pct": 27.514846140003602,
+        "margin": -4587,
+        "margin_pct": -27.514846140003602,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -515,8 +515,8 @@
         "total_votes": 21791,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 8067,
-        "margin_pct": 37.019870588775184,
+        "margin": -8067,
+        "margin_pct": -37.019870588775184,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"

@@ -25,8 +25,8 @@
         "total_votes": 221399,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 53769,
-        "margin_pct": 24.286017552021463,
+        "margin": -53769,
+        "margin_pct": -24.286017552021463,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"

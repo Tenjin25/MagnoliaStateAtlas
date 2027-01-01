@@ -25,8 +25,8 @@
         "total_votes": 182016,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 4318,
-        "margin_pct": 2.3723189170182843,
+        "margin": -4318,
+        "margin_pct": -2.3723189170182843,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"

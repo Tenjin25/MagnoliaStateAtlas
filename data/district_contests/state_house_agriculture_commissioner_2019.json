@@ -67,8 +67,8 @@
         "total_votes": 6368,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 1370,
-        "margin_pct": 21.513819095477388,
+        "margin": -1370,
+        "margin_pct": -21.513819095477388,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -123,8 +123,8 @@
         "total_votes": 6937,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 1635,
-        "margin_pct": 23.56926625342367,
+        "margin": -1635,
+        "margin_pct": -23.56926625342367,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -151,8 +151,8 @@
         "total_votes": 8275,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 1235,
-        "margin_pct": 14.924471299093655,
+        "margin": -1235,
+        "margin_pct": -14.924471299093655,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -221,8 +221,8 @@
         "total_votes": 6674,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 1768,
-        "margin_pct": 26.49086005394067,
+        "margin": -1768,
+        "margin_pct": -26.49086005394067,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -361,8 +361,8 @@
         "total_votes": 4390,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 1320,
-        "margin_pct": 30.068337129840543,
+        "margin": -1320,
+        "margin_pct": -30.068337129840543,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -375,8 +375,8 @@
         "total_votes": 6885,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 1967,
-        "margin_pct": 28.569353667392882,
+        "margin": -1967,
+        "margin_pct": -28.569353667392882,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -403,8 +403,8 @@
         "total_votes": 6109,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 1225,
-        "margin_pct": 20.052381731871012,
+        "margin": -1225,
+        "margin_pct": -20.052381731871012,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -417,8 +417,8 @@
         "total_votes": 7991,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 1107,
-        "margin_pct": 13.853084720310349,
+        "margin": -1107,
+        "margin_pct": -13.853084720310349,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -431,8 +431,8 @@
         "total_votes": 6780,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 1686,
-        "margin_pct": 24.867256637168143,
+        "margin": -1686,
+        "margin_pct": -24.867256637168143,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -445,8 +445,8 @@
         "total_votes": 6638,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 2790,
-        "margin_pct": 42.03073214823742,
+        "margin": -2790,
+        "margin_pct": -42.03073214823742,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -501,8 +501,8 @@
         "total_votes": 9219,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 2107,
-        "margin_pct": 22.854973424449508,
+        "margin": -2107,
+        "margin_pct": -22.854973424449508,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -529,8 +529,8 @@
         "total_votes": 7553,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 1699,
-        "margin_pct": 22.494373096782734,
+        "margin": -1699,
+        "margin_pct": -22.494373096782734,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -557,8 +557,8 @@
         "total_votes": 2924,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 220,
-        "margin_pct": 7.523939808481532,
+        "margin": -220,
+        "margin_pct": -7.523939808481532,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -571,8 +571,8 @@
         "total_votes": 5046,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 1666,
-        "margin_pct": 33.01625049544194,
+        "margin": -1666,
+        "margin_pct": -33.01625049544194,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -585,8 +585,8 @@
         "total_votes": 8490,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 2240,
-        "margin_pct": 26.383981154299175,
+        "margin": -2240,
+        "margin_pct": -26.383981154299175,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -627,8 +627,8 @@
         "total_votes": 8005,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 547,
-        "margin_pct": 6.833229231730169,
+        "margin": -547,
+        "margin_pct": -6.833229231730169,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -655,8 +655,8 @@
         "total_votes": 7589,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 3163,
-        "margin_pct": 41.67874555277375,
+        "margin": -3163,
+        "margin_pct": -41.67874555277375,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -683,8 +683,8 @@
         "total_votes": 4811,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 2081,
-        "margin_pct": 43.2550405321139,
+        "margin": -2081,
+        "margin_pct": -43.2550405321139,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -697,8 +697,8 @@
         "total_votes": 7421,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 1911,
-        "margin_pct": 25.751246462740873,
+        "margin": -1911,
+        "margin_pct": -25.751246462740873,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -711,8 +711,8 @@
         "total_votes": 7863,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 3733,
-        "margin_pct": 47.4755182500318,
+        "margin": -3733,
+        "margin_pct": -47.4755182500318,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -767,8 +767,8 @@
         "total_votes": 6600,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 2242,
-        "margin_pct": 33.96969696969697,
+        "margin": -2242,
+        "margin_pct": -33.96969696969697,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -795,8 +795,8 @@
         "total_votes": 7281,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 3055,
-        "margin_pct": 41.95852218101909,
+        "margin": -3055,
+        "margin_pct": -41.95852218101909,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -879,8 +879,8 @@
         "total_votes": 8607,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 1719,
-        "margin_pct": 19.972115719762982,
+        "margin": -1719,
+        "margin_pct": -19.972115719762982,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -907,8 +907,8 @@
         "total_votes": 7129,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 4691,
-        "margin_pct": 65.80165521110956,
+        "margin": -4691,
+        "margin_pct": -65.80165521110956,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -921,8 +921,8 @@
         "total_votes": 8223,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 2449,
-        "margin_pct": 29.782317888848354,
+        "margin": -2449,
+        "margin_pct": -29.782317888848354,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -935,8 +935,8 @@
         "total_votes": 7275,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 5277,
-        "margin_pct": 72.5360824742268,
+        "margin": -5277,
+        "margin_pct": -72.5360824742268,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -949,8 +949,8 @@
         "total_votes": 5635,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 1507,
-        "margin_pct": 26.743566992014195,
+        "margin": -1507,
+        "margin_pct": -26.743566992014195,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -963,8 +963,8 @@
         "total_votes": 5455,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 4649,
-        "margin_pct": 85.22456461961502,
+        "margin": -4649,
+        "margin_pct": -85.22456461961502,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -977,8 +977,8 @@
         "total_votes": 7162,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 4950,
-        "margin_pct": 69.11477240994137,
+        "margin": -4950,
+        "margin_pct": -69.11477240994137,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -991,8 +991,8 @@
         "total_votes": 6025,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 3279,
-        "margin_pct": 54.42323651452282,
+        "margin": -3279,
+        "margin_pct": -54.42323651452282,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1005,8 +1005,8 @@
         "total_votes": 6993,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 3423,
-        "margin_pct": 48.94894894894895,
+        "margin": -3423,
+        "margin_pct": -48.94894894894895,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1061,8 +1061,8 @@
         "total_votes": 7617,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 2209,
-        "margin_pct": 29.00091899698044,
+        "margin": -2209,
+        "margin_pct": -29.00091899698044,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -1117,8 +1117,8 @@
         "total_votes": 6425,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 2507,
-        "margin_pct": 39.01945525291829,
+        "margin": -2507,
+        "margin_pct": -39.01945525291829,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -1145,8 +1145,8 @@
         "total_votes": 4420,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 2400,
-        "margin_pct": 54.29864253393665,
+        "margin": -2400,
+        "margin_pct": -54.29864253393665,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1187,8 +1187,8 @@
         "total_votes": 9080,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 2636,
-        "margin_pct": 29.030837004405285,
+        "margin": -2636,
+        "margin_pct": -29.030837004405285,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -1271,8 +1271,8 @@
         "total_votes": 9397,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 1193,
-        "margin_pct": 12.69554113014792,
+        "margin": -1193,
+        "margin_pct": -12.69554113014792,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -1313,8 +1313,8 @@
         "total_votes": 8057,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 3573,
-        "margin_pct": 44.34653096686112,
+        "margin": -3573,
+        "margin_pct": -44.34653096686112,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1341,8 +1341,8 @@
         "total_votes": 9834,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 1066,
-        "margin_pct": 10.839943054708154,
+        "margin": -1066,
+        "margin_pct": -10.839943054708154,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -1369,8 +1369,8 @@
         "total_votes": 7103,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 1765,
-        "margin_pct": 24.84865549767704,
+        "margin": -1765,
+        "margin_pct": -24.84865549767704,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -1439,8 +1439,8 @@
         "total_votes": 5683,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 2763,
-        "margin_pct": 48.61868731303889,
+        "margin": -2763,
+        "margin_pct": -48.61868731303889,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1537,8 +1537,8 @@
         "total_votes": 3731,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 2057,
-        "margin_pct": 55.13267220584294,
+        "margin": -2057,
+        "margin_pct": -55.13267220584294,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1663,8 +1663,8 @@
         "total_votes": 4086,
         "dem_candidate": "Rickey L Cole",
         "rep_candidate": "Andy Gipson",
-        "margin": 2360,
-        "margin_pct": 57.75819872736172,
+        "margin": -2360,
+        "margin_pct": -57.75819872736172,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"

@@ -25,8 +25,8 @@
         "total_votes": 250143,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 98487,
-        "margin_pct": 39.37227905637975,
+        "margin": -98487,
+        "margin_pct": -39.37227905637975,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"

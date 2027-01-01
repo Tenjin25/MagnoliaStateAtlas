@@ -95,8 +95,8 @@
         "total_votes": 7632,
         "dem_candidate": "Joel Gill",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 249,
-        "margin_pct": 3.2625786163522013,
+        "margin": -249,
+        "margin_pct": -3.2625786163522013,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -151,8 +151,8 @@
         "total_votes": 9365,
         "dem_candidate": "Joel Gill",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 1295,
-        "margin_pct": 13.82808328884143,
+        "margin": -1295,
+        "margin_pct": -13.82808328884143,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -165,8 +165,8 @@
         "total_votes": 10550,
         "dem_candidate": "Joel Gill",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 1858,
-        "margin_pct": 17.61137440758294,
+        "margin": -1858,
+        "margin_pct": -17.61137440758294,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -179,8 +179,8 @@
         "total_votes": 13384,
         "dem_candidate": "Joel Gill",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 3139,
-        "margin_pct": 23.453377166766288,
+        "margin": -3139,
+        "margin_pct": -23.453377166766288,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -221,8 +221,8 @@
         "total_votes": 12491,
         "dem_candidate": "Joel Gill",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 2728,
-        "margin_pct": 21.839724601713232,
+        "margin": -2728,
+        "margin_pct": -21.839724601713232,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -291,8 +291,8 @@
         "total_votes": 9562,
         "dem_candidate": "Joel Gill",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 1717,
-        "margin_pct": 17.956494457226523,
+        "margin": -1717,
+        "margin_pct": -17.956494457226523,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -305,8 +305,8 @@
         "total_votes": 2111,
         "dem_candidate": "Joel Gill",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 842,
-        "margin_pct": 39.88630980577925,
+        "margin": -842,
+        "margin_pct": -39.88630980577925,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -333,8 +333,8 @@
         "total_votes": 13869,
         "dem_candidate": "Joel Gill",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 2957,
-        "margin_pct": 21.320931574013986,
+        "margin": -2957,
+        "margin_pct": -21.320931574013986,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -361,8 +361,8 @@
         "total_votes": 15151,
         "dem_candidate": "Joel Gill",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 6615,
-        "margin_pct": 43.66048445647152,
+        "margin": -6615,
+        "margin_pct": -43.66048445647152,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -375,8 +375,8 @@
         "total_votes": 19160,
         "dem_candidate": "Joel Gill",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 5216,
-        "margin_pct": 27.223382045929018,
+        "margin": -5216,
+        "margin_pct": -27.223382045929018,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -389,8 +389,8 @@
         "total_votes": 14129,
         "dem_candidate": "Joel Gill",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 8130,
-        "margin_pct": 57.541227263075946,
+        "margin": -8130,
+        "margin_pct": -57.541227263075946,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -445,8 +445,8 @@
         "total_votes": 15688,
         "dem_candidate": "Joel Gill",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 3073,
-        "margin_pct": 19.588220295767467,
+        "margin": -3073,
+        "margin_pct": -19.588220295767467,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -473,8 +473,8 @@
         "total_votes": 15013,
         "dem_candidate": "Joel Gill",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 1910,
-        "margin_pct": 12.722307333644176,
+        "margin": -1910,
+        "margin_pct": -12.722307333644176,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -529,8 +529,8 @@
         "total_votes": 10502,
         "dem_candidate": "Joel Gill",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 1704,
-        "margin_pct": 16.225480860788423,
+        "margin": -1704,
+        "margin_pct": -16.225480860788423,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"

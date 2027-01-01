@@ -25,8 +25,8 @@
         "total_votes": 248993,
         "dem_candidate": "Bennie G. Thompson",
         "rep_candidate": "Ron Eller",
-        "margin": 95107,
-        "margin_pct": 38.19665613089525,
+        "margin": -95107,
+        "margin_pct": -38.19665613089525,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"

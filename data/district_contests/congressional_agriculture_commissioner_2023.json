@@ -25,8 +25,8 @@
         "total_votes": 221955,
         "dem_candidate": "Robert 'Brad' Bradford Sr.",
         "rep_candidate": "Andy Gipson",
-        "margin": 54451,
-        "margin_pct": 24.53245027145142,
+        "margin": -54451,
+        "margin_pct": -24.53245027145142,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"

@@ -25,8 +25,8 @@
         "total_votes": 221849,
         "dem_candidate": "D. Ryan Grover",
         "rep_candidate": "Delbert Hosemann",
-        "margin": 33741,
-        "margin_pct": 15.208993504590962,
+        "margin": -33741,
+        "margin_pct": -15.208993504590962,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"

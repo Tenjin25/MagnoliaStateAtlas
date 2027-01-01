@@ -151,8 +151,8 @@
         "total_votes": 10981,
         "dem_candidate": "Bruce Burton",
         "rep_candidate": "Mike Chaney",
-        "margin": 2895,
-        "margin_pct": 26.363719151261268,
+        "margin": -2895,
+        "margin_pct": -26.363719151261268,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -165,8 +165,8 @@
         "total_votes": 13083,
         "dem_candidate": "Bruce Burton",
         "rep_candidate": "Mike Chaney",
-        "margin": 5091,
-        "margin_pct": 38.913093327218526,
+        "margin": -5091,
+        "margin_pct": -38.913093327218526,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -179,8 +179,8 @@
         "total_votes": 13039,
         "dem_candidate": "Bruce Burton",
         "rep_candidate": "Mike Chaney",
-        "margin": 4477,
-        "margin_pct": 34.33545517294271,
+        "margin": -4477,
+        "margin_pct": -34.33545517294271,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -221,8 +221,8 @@
         "total_votes": 16291,
         "dem_candidate": "Bruce Burton",
         "rep_candidate": "Mike Chaney",
-        "margin": 4209,
-        "margin_pct": 25.836351359646432,
+        "margin": -4209,
+        "margin_pct": -25.836351359646432,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -291,8 +291,8 @@
         "total_votes": 19629,
         "dem_candidate": "Bruce Burton",
         "rep_candidate": "Mike Chaney",
-        "margin": 6909,
-        "margin_pct": 35.19792144276326,
+        "margin": -6909,
+        "margin_pct": -35.19792144276326,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -333,8 +333,8 @@
         "total_votes": 16931,
         "dem_candidate": "Bruce Burton",
         "rep_candidate": "Mike Chaney",
-        "margin": 2955,
-        "margin_pct": 17.453192369027228,
+        "margin": -2955,
+        "margin_pct": -17.453192369027228,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -361,8 +361,8 @@
         "total_votes": 17504,
         "dem_candidate": "Bruce Burton",
         "rep_candidate": "Mike Chaney",
-        "margin": 9348,
-        "margin_pct": 53.40493601462523,
+        "margin": -9348,
+        "margin_pct": -53.40493601462523,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -375,8 +375,8 @@
         "total_votes": 17268,
         "dem_candidate": "Bruce Burton",
         "rep_candidate": "Mike Chaney",
-        "margin": 6130,
-        "margin_pct": 35.49918925179523,
+        "margin": -6130,
+        "margin_pct": -35.49918925179523,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -389,8 +389,8 @@
         "total_votes": 13994,
         "dem_candidate": "Bruce Burton",
         "rep_candidate": "Mike Chaney",
-        "margin": 9692,
-        "margin_pct": 69.25825353723025,
+        "margin": -9692,
+        "margin_pct": -69.25825353723025,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -403,8 +403,8 @@
         "total_votes": 15309,
         "dem_candidate": "Bruce Burton",
         "rep_candidate": "Mike Chaney",
-        "margin": 3685,
-        "margin_pct": 24.070808021425304,
+        "margin": -3685,
+        "margin_pct": -24.070808021425304,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -445,8 +445,8 @@
         "total_votes": 15219,
         "dem_candidate": "Bruce Burton",
         "rep_candidate": "Mike Chaney",
-        "margin": 3857,
-        "margin_pct": 25.343320848938827,
+        "margin": -3857,
+        "margin_pct": -25.343320848938827,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -515,8 +515,8 @@
         "total_votes": 19399,
         "dem_candidate": "Bruce Burton",
         "rep_candidate": "Mike Chaney",
-        "margin": 6529,
-        "margin_pct": 33.656374039898964,
+        "margin": -6529,
+        "margin_pct": -33.656374039898964,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"

@@ -25,8 +25,8 @@
         "total_votes": 237914,
         "dem_candidate": "Jennifer Riley Collins",
         "rep_candidate": "Lynn Fitch",
-        "margin": 59556,
-        "margin_pct": 25.032574795934664,
+        "margin": -59556,
+        "margin_pct": -25.032574795934664,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"

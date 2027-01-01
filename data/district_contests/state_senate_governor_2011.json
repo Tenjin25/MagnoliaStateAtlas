@@ -151,8 +151,8 @@
         "total_votes": 9985,
         "dem_candidate": "Johnny L. DuPree",
         "rep_candidate": "Phil Bryant",
-        "margin": 627,
-        "margin_pct": 6.279419128693039,
+        "margin": -627,
+        "margin_pct": -6.279419128693039,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -165,8 +165,8 @@
         "total_votes": 11285,
         "dem_candidate": "Johnny L. DuPree",
         "rep_candidate": "Phil Bryant",
-        "margin": 1659,
-        "margin_pct": 14.700930438635357,
+        "margin": -1659,
+        "margin_pct": -14.700930438635357,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -179,8 +179,8 @@
         "total_votes": 14235,
         "dem_candidate": "Johnny L. DuPree",
         "rep_candidate": "Phil Bryant",
-        "margin": 2763,
-        "margin_pct": 19.40990516332982,
+        "margin": -2763,
+        "margin_pct": -19.40990516332982,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -221,8 +221,8 @@
         "total_votes": 12979,
         "dem_candidate": "Johnny L. DuPree",
         "rep_candidate": "Phil Bryant",
-        "margin": 2961,
-        "margin_pct": 22.813776099853612,
+        "margin": -2961,
+        "margin_pct": -22.813776099853612,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -291,8 +291,8 @@
         "total_votes": 9801,
         "dem_candidate": "Johnny L. DuPree",
         "rep_candidate": "Phil Bryant",
-        "margin": 1255,
-        "margin_pct": 12.804815835118866,
+        "margin": -1255,
+        "margin_pct": -12.804815835118866,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -305,8 +305,8 @@
         "total_votes": 7427,
         "dem_candidate": "Johnny L. DuPree",
         "rep_candidate": "Phil Bryant",
-        "margin": 1721,
-        "margin_pct": 23.17220950585701,
+        "margin": -1721,
+        "margin_pct": -23.17220950585701,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -333,8 +333,8 @@
         "total_votes": 14737,
         "dem_candidate": "Johnny L. DuPree",
         "rep_candidate": "Phil Bryant",
-        "margin": 1427,
-        "margin_pct": 9.683110538101378,
+        "margin": -1427,
+        "margin_pct": -9.683110538101378,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -361,8 +361,8 @@
         "total_votes": 15529,
         "dem_candidate": "Johnny L. DuPree",
         "rep_candidate": "Phil Bryant",
-        "margin": 7489,
-        "margin_pct": 48.22589992916479,
+        "margin": -7489,
+        "margin_pct": -48.22589992916479,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -375,8 +375,8 @@
         "total_votes": 19591,
         "dem_candidate": "Johnny L. DuPree",
         "rep_candidate": "Phil Bryant",
-        "margin": 5989,
-        "margin_pct": 30.570159767240057,
+        "margin": -5989,
+        "margin_pct": -30.570159767240057,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -389,8 +389,8 @@
         "total_votes": 14414,
         "dem_candidate": "Johnny L. DuPree",
         "rep_candidate": "Phil Bryant",
-        "margin": 8884,
-        "margin_pct": 61.63452199250729,
+        "margin": -8884,
+        "margin_pct": -61.63452199250729,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -403,8 +403,8 @@
         "total_votes": 12011,
         "dem_candidate": "Johnny L. DuPree",
         "rep_candidate": "Phil Bryant",
-        "margin": 489,
-        "margin_pct": 4.071268004329365,
+        "margin": -489,
+        "margin_pct": -4.071268004329365,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -445,8 +445,8 @@
         "total_votes": 16159,
         "dem_candidate": "Johnny L. DuPree",
         "rep_candidate": "Phil Bryant",
-        "margin": 2647,
-        "margin_pct": 16.38096416857479,
+        "margin": -2647,
+        "margin_pct": -16.38096416857479,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -473,8 +473,8 @@
         "total_votes": 15440,
         "dem_candidate": "Johnny L. DuPree",
         "rep_candidate": "Phil Bryant",
-        "margin": 2320,
-        "margin_pct": 15.025906735751295,
+        "margin": -2320,
+        "margin_pct": -15.025906735751295,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -529,8 +529,8 @@
         "total_votes": 10877,
         "dem_candidate": "Johnny L. DuPree",
         "rep_candidate": "Phil Bryant",
-        "margin": 1505,
-        "margin_pct": 13.836535809506298,
+        "margin": -1505,
+        "margin_pct": -13.836535809506298,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"

@@ -26,6 +26,7 @@ OFFICES = {
     "commissionerofinsurance": "insurance_commissioner",
     "commissionerofagriculturecommerce": "agriculture_commissioner",
 }
+PRESIDENTIAL_OFFICE_SUFFIX = re.compile(r"\s+for\s+president\b.*$", re.IGNORECASE)
 PLANS = {
     ("congressional", 2022): "MS_USCongDists_2022",
     ("state_house", 2022): "MS_HouseDists_Mar292022",
@@ -827,8 +828,9 @@ def margin_color(margin_pct, winner):
     if winner == "OTHER":
         return "#9ca3af"
     if winner in ("DEM", "REP"):
+        magnitude = round(abs(margin_pct), 2)
         for threshold, republican, democratic in MARGIN_COLORS:
-            if round(margin_pct, 2) >= threshold:
+            if magnitude >= threshold:
                 return republican if winner == "REP" else democratic
     return "#f7f7f7"
 
@@ -846,10 +848,11 @@ def vote_record(votes):
         winner = "TIE" if tied else party if party in names else "OTHER"
     else:
         winner = "TIE"
-    margin_pct = abs(rep - dem) / total * 100 if total else 0
+    margin = rep - dem
+    margin_pct = margin / total * 100 if total else 0
     return {"dem_votes": dem, "rep_votes": rep, "other_votes": total - dem - rep,
             "total_votes": total, "dem_candidate": names["DEM"], "rep_candidate": names["REP"],
-            "margin": abs(rep - dem), "margin_pct": margin_pct,
+            "margin": margin, "margin_pct": margin_pct,
             "winner": winner, "color": margin_color(margin_pct, winner)}
 
 
@@ -871,9 +874,12 @@ def election_rows(path, counties, names, audit=None, legacy=None, rdh=None, lega
                 continue
             count = int(raw_votes)
             party = (row.get("party") or "").strip().upper()
+            candidate_name = (row.get("candidate") or "").strip()
+            if office == "president":
+                candidate_name = PRESIDENTIAL_OFFICE_SUFFIX.sub("", candidate_name)
             candidate = ("DEM" if party in ("D", "DEM", "DEMOCRATIC", "DEMOCRAT") else
                          "REP" if party in ("R", "REP", "REPUBLICAN") else party,
-                         (row.get("candidate") or "").strip())
+                         candidate_name)
             label = (row.get("precinct") or "").strip()
             source_label = precinct_name(label)
             # The local OpenElections reconciliation identifies these consolidated

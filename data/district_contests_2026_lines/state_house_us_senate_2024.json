@@ -67,8 +67,8 @@
         "total_votes": 9332,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 1030,
-        "margin_pct": 11.037291041577369,
+        "margin": -1030,
+        "margin_pct": -11.037291041577369,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -123,8 +123,8 @@
         "total_votes": 9155,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 1069,
-        "margin_pct": 11.676679410158384,
+        "margin": -1069,
+        "margin_pct": -11.676679410158384,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -221,8 +221,8 @@
         "total_votes": 7197,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 753,
-        "margin_pct": 10.462692788661943,
+        "margin": -753,
+        "margin_pct": -10.462692788661943,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -361,8 +361,8 @@
         "total_votes": 7974,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 3178,
-        "margin_pct": 39.85452721344369,
+        "margin": -3178,
+        "margin_pct": -39.85452721344369,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -375,8 +375,8 @@
         "total_votes": 8531,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 525,
-        "margin_pct": 6.154026491618802,
+        "margin": -525,
+        "margin_pct": -6.154026491618802,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -403,8 +403,8 @@
         "total_votes": 8317,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 851,
-        "margin_pct": 10.232054827461825,
+        "margin": -851,
+        "margin_pct": -10.232054827461825,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -417,8 +417,8 @@
         "total_votes": 9765,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 1139,
-        "margin_pct": 11.66410650281618,
+        "margin": -1139,
+        "margin_pct": -11.66410650281618,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -431,8 +431,8 @@
         "total_votes": 7831,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 1895,
-        "margin_pct": 24.198697484357044,
+        "margin": -1895,
+        "margin_pct": -24.198697484357044,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -445,8 +445,8 @@
         "total_votes": 8432,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 3556,
-        "margin_pct": 42.17267552182163,
+        "margin": -3556,
+        "margin_pct": -42.17267552182163,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -501,8 +501,8 @@
         "total_votes": 11370,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 1264,
-        "margin_pct": 11.1169744942832,
+        "margin": -1264,
+        "margin_pct": -11.1169744942832,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -529,8 +529,8 @@
         "total_votes": 6371,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 805,
-        "margin_pct": 12.63537906137184,
+        "margin": -805,
+        "margin_pct": -12.63537906137184,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -557,8 +557,8 @@
         "total_votes": 6374,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 1308,
-        "margin_pct": 20.520866018198934,
+        "margin": -1308,
+        "margin_pct": -20.520866018198934,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -571,8 +571,8 @@
         "total_votes": 7846,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 3674,
-        "margin_pct": 46.82640836094825,
+        "margin": -3674,
+        "margin_pct": -46.82640836094825,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -655,8 +655,8 @@
         "total_votes": 8619,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 3087,
-        "margin_pct": 35.81621997911591,
+        "margin": -3087,
+        "margin_pct": -35.81621997911591,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -683,8 +683,8 @@
         "total_votes": 6932,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 3230,
-        "margin_pct": 46.59549913444893,
+        "margin": -3230,
+        "margin_pct": -46.59549913444893,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -697,8 +697,8 @@
         "total_votes": 7995,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 1237,
-        "margin_pct": 15.47217010631645,
+        "margin": -1237,
+        "margin_pct": -15.47217010631645,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -711,8 +711,8 @@
         "total_votes": 9220,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 4324,
-        "margin_pct": 46.89804772234273,
+        "margin": -4324,
+        "margin_pct": -46.89804772234273,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -767,8 +767,8 @@
         "total_votes": 8641,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 1607,
-        "margin_pct": 18.597384561971992,
+        "margin": -1607,
+        "margin_pct": -18.597384561971992,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -795,8 +795,8 @@
         "total_votes": 10568,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 3676,
-        "margin_pct": 34.784254352763064,
+        "margin": -3676,
+        "margin_pct": -34.784254352763064,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -879,8 +879,8 @@
         "total_votes": 11559,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 347,
-        "margin_pct": 3.0019897915044553,
+        "margin": -347,
+        "margin_pct": -3.0019897915044553,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -907,8 +907,8 @@
         "total_votes": 8576,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 5822,
-        "margin_pct": 67.88712686567165,
+        "margin": -5822,
+        "margin_pct": -67.88712686567165,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -921,8 +921,8 @@
         "total_votes": 10904,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 4026,
-        "margin_pct": 36.92223037417462,
+        "margin": -4026,
+        "margin_pct": -36.92223037417462,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -935,8 +935,8 @@
         "total_votes": 7635,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 6011,
-        "margin_pct": 78.72953503601833,
+        "margin": -6011,
+        "margin_pct": -78.72953503601833,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -963,8 +963,8 @@
         "total_votes": 6819,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 5651,
-        "margin_pct": 82.87138876668133,
+        "margin": -5651,
+        "margin_pct": -82.87138876668133,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -977,8 +977,8 @@
         "total_votes": 8508,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 5424,
-        "margin_pct": 63.75176304654443,
+        "margin": -5424,
+        "margin_pct": -63.75176304654443,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -991,8 +991,8 @@
         "total_votes": 7144,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 4318,
-        "margin_pct": 60.44232922732363,
+        "margin": -4318,
+        "margin_pct": -60.44232922732363,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1005,8 +1005,8 @@
         "total_votes": 8681,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 4519,
-        "margin_pct": 52.05621472180625,
+        "margin": -4519,
+        "margin_pct": -52.05621472180625,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1061,8 +1061,8 @@
         "total_votes": 9647,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 85,
-        "margin_pct": 0.8811029335544729,
+        "margin": -85,
+        "margin_pct": -0.8811029335544729,
         "winner": "DEM",
         "competitiveness": {
           "color": "#c7ddf0"
@@ -1117,8 +1117,8 @@
         "total_votes": 8872,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 1652,
-        "margin_pct": 18.620378719567178,
+        "margin": -1652,
+        "margin_pct": -18.620378719567178,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -1145,8 +1145,8 @@
         "total_votes": 6357,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 3369,
-        "margin_pct": 52.99669655497876,
+        "margin": -3369,
+        "margin_pct": -52.99669655497876,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1187,8 +1187,8 @@
         "total_votes": 9954,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 2556,
-        "margin_pct": 25.678119349005424,
+        "margin": -2556,
+        "margin_pct": -25.678119349005424,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -1313,8 +1313,8 @@
         "total_votes": 9513,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 4261,
-        "margin_pct": 44.79133816882162,
+        "margin": -4261,
+        "margin_pct": -44.79133816882162,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1369,8 +1369,8 @@
         "total_votes": 7473,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 1247,
-        "margin_pct": 16.68673892680316,
+        "margin": -1247,
+        "margin_pct": -16.68673892680316,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -1439,8 +1439,8 @@
         "total_votes": 6767,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 3595,
-        "margin_pct": 53.125461799911335,
+        "margin": -3595,
+        "margin_pct": -53.125461799911335,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1537,8 +1537,8 @@
         "total_votes": 6940,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 2378,
-        "margin_pct": 34.26512968299712,
+        "margin": -2378,
+        "margin_pct": -34.26512968299712,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -1663,8 +1663,8 @@
         "total_votes": 5823,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 2775,
-        "margin_pct": 47.655847501287994,
+        "margin": -2775,
+        "margin_pct": -47.655847501287994,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"

@@ -25,8 +25,8 @@
         "total_votes": 247273,
         "dem_candidate": "Barack Obama",
         "rep_candidate": "John McCain",
-        "margin": 61086,
-        "margin_pct": 24.703869811908298,
+        "margin": -61086,
+        "margin_pct": -24.703869811908298,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"

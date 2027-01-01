@@ -25,8 +25,8 @@
         "total_votes": 237796,
         "dem_candidate": "Robert E. Amos",
         "rep_candidate": "Mike Chaney",
-        "margin": 44420,
-        "margin_pct": 18.679876869249274,
+        "margin": -44420,
+        "margin_pct": -18.679876869249274,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"

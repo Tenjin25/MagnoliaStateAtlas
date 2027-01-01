@@ -25,8 +25,8 @@
         "total_votes": 182332,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 9800,
-        "margin_pct": 5.374810784722374,
+        "margin": -9800,
+        "margin_pct": -5.374810784722374,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"

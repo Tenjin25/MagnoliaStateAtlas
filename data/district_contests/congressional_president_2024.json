@@ -25,8 +25,8 @@
         "total_votes": 287117,
         "dem_candidate": "Kamala D. Harris",
         "rep_candidate": "Donald J. Trump",
-        "margin": 58575,
-        "margin_pct": 20.40109084449893,
+        "margin": -58575,
+        "margin_pct": -20.40109084449893,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"

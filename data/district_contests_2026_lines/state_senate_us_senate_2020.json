@@ -151,8 +151,8 @@
         "total_votes": 19531,
         "dem_candidate": "Mike Espy",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 7283,
-        "margin_pct": 37.2894373047975,
+        "margin": -7283,
+        "margin_pct": -37.2894373047975,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -165,8 +165,8 @@
         "total_votes": 23816,
         "dem_candidate": "Mike Espy",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 10895,
-        "margin_pct": 45.746556936513265,
+        "margin": -10895,
+        "margin_pct": -45.746556936513265,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -179,8 +179,8 @@
         "total_votes": 21673,
         "dem_candidate": "Mike Espy",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 8963,
-        "margin_pct": 41.35560374659715,
+        "margin": -8963,
+        "margin_pct": -41.35560374659715,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -221,8 +221,8 @@
         "total_votes": 24891,
         "dem_candidate": "Mike Espy",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 8937,
-        "margin_pct": 35.90454381101603,
+        "margin": -8937,
+        "margin_pct": -35.90454381101603,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -291,8 +291,8 @@
         "total_votes": 28166,
         "dem_candidate": "Mike Espy",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 12497,
-        "margin_pct": 44.369097493431795,
+        "margin": -12497,
+        "margin_pct": -44.369097493431795,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -305,8 +305,8 @@
         "total_votes": 26912,
         "dem_candidate": "Mike Espy",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 1326,
-        "margin_pct": 4.9271700356718195,
+        "margin": -1326,
+        "margin_pct": -4.9271700356718195,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -333,8 +333,8 @@
         "total_votes": 24775,
         "dem_candidate": "Mike Espy",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 6926,
-        "margin_pct": 27.955600403632697,
+        "margin": -6926,
+        "margin_pct": -27.955600403632697,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -361,8 +361,8 @@
         "total_votes": 25755,
         "dem_candidate": "Mike Espy",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 16051,
-        "margin_pct": 62.3218792467482,
+        "margin": -16051,
+        "margin_pct": -62.3218792467482,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -375,8 +375,8 @@
         "total_votes": 25170,
         "dem_candidate": "Mike Espy",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 10983,
-        "margin_pct": 43.63528009535161,
+        "margin": -10983,
+        "margin_pct": -43.63528009535161,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -389,8 +389,8 @@
         "total_votes": 21428,
         "dem_candidate": "Mike Espy",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 16720,
-        "margin_pct": 78.02874743326488,
+        "margin": -16720,
+        "margin_pct": -78.02874743326488,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -403,8 +403,8 @@
         "total_votes": 23397,
         "dem_candidate": "Mike Espy",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 8553,
-        "margin_pct": 36.55596871393769,
+        "margin": -8553,
+        "margin_pct": -36.55596871393769,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -445,8 +445,8 @@
         "total_votes": 23959,
         "dem_candidate": "Mike Espy",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 8904,
-        "margin_pct": 37.16348762469218,
+        "margin": -8904,
+        "margin_pct": -37.16348762469218,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -515,8 +515,8 @@
         "total_votes": 28459,
         "dem_candidate": "Mike Espy",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 11544,
-        "margin_pct": 40.56361783618539,
+        "margin": -11544,
+        "margin_pct": -40.56361783618539,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"

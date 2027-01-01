@@ -67,8 +67,8 @@
         "total_votes": 4786,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 821,
-        "margin_pct": 17.1541997492687,
+        "margin": -821,
+        "margin_pct": -17.1541997492687,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -123,8 +123,8 @@
         "total_votes": 5605,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 387,
-        "margin_pct": 6.904549509366636,
+        "margin": -387,
+        "margin_pct": -6.904549509366636,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -151,8 +151,8 @@
         "total_votes": 8465,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 977,
-        "margin_pct": 11.541642055522741,
+        "margin": -977,
+        "margin_pct": -11.541642055522741,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -221,8 +221,8 @@
         "total_votes": 4625,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 412,
-        "margin_pct": 8.908108108108108,
+        "margin": -412,
+        "margin_pct": -8.908108108108108,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -361,8 +361,8 @@
         "total_votes": 3668,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 329,
-        "margin_pct": 8.969465648854962,
+        "margin": -329,
+        "margin_pct": -8.969465648854962,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -375,8 +375,8 @@
         "total_votes": 6226,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 618,
-        "margin_pct": 9.926116286540315,
+        "margin": -618,
+        "margin_pct": -9.926116286540315,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -403,8 +403,8 @@
         "total_votes": 7025,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 1170,
-        "margin_pct": 16.654804270462634,
+        "margin": -1170,
+        "margin_pct": -16.654804270462634,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -417,8 +417,8 @@
         "total_votes": 6147,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 21,
-        "margin_pct": 0.3416300634455832,
+        "margin": -21,
+        "margin_pct": -0.3416300634455832,
         "winner": "DEM",
         "competitiveness": {
           "color": "#f7f7f7"
@@ -445,8 +445,8 @@
         "total_votes": 1758,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 618,
-        "margin_pct": 35.153583617747444,
+        "margin": -618,
+        "margin_pct": -35.153583617747444,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -501,8 +501,8 @@
         "total_votes": 6387,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 103,
-        "margin_pct": 1.612650696727728,
+        "margin": -103,
+        "margin_pct": -1.612650696727728,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -529,8 +529,8 @@
         "total_votes": 4632,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 17,
-        "margin_pct": 0.36701208981001726,
+        "margin": -17,
+        "margin_pct": -0.36701208981001726,
         "winner": "DEM",
         "competitiveness": {
           "color": "#f7f7f7"
@@ -571,8 +571,8 @@
         "total_votes": 1781,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 876,
-        "margin_pct": 49.18585064570466,
+        "margin": -876,
+        "margin_pct": -49.18585064570466,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -585,8 +585,8 @@
         "total_votes": 7715,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 967,
-        "margin_pct": 12.53402462734932,
+        "margin": -967,
+        "margin_pct": -12.53402462734932,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -697,8 +697,8 @@
         "total_votes": 4856,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 238,
-        "margin_pct": 4.901153212520593,
+        "margin": -238,
+        "margin_pct": -4.901153212520593,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -711,8 +711,8 @@
         "total_votes": 2607,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 844,
-        "margin_pct": 32.374376678174144,
+        "margin": -844,
+        "margin_pct": -32.374376678174144,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -795,8 +795,8 @@
         "total_votes": 5120,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 1435,
-        "margin_pct": 28.02734375,
+        "margin": -1435,
+        "margin_pct": -28.02734375,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -907,8 +907,8 @@
         "total_votes": 7091,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 2442,
-        "margin_pct": 34.43802002538429,
+        "margin": -2442,
+        "margin_pct": -34.43802002538429,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -921,8 +921,8 @@
         "total_votes": 6764,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 1695,
-        "margin_pct": 25.05913660555884,
+        "margin": -1695,
+        "margin_pct": -25.05913660555884,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -935,8 +935,8 @@
         "total_votes": 4915,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 3873,
-        "margin_pct": 78.7995930824008,
+        "margin": -3873,
+        "margin_pct": -78.7995930824008,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -949,8 +949,8 @@
         "total_votes": 5340,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 737,
-        "margin_pct": 13.801498127340825,
+        "margin": -737,
+        "margin_pct": -13.801498127340825,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -963,8 +963,8 @@
         "total_votes": 5023,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 3573,
-        "margin_pct": 71.13278916981884,
+        "margin": -3573,
+        "margin_pct": -71.13278916981884,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -977,8 +977,8 @@
         "total_votes": 7350,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 3786,
-        "margin_pct": 51.51020408163265,
+        "margin": -3786,
+        "margin_pct": -51.51020408163265,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -991,8 +991,8 @@
         "total_votes": 5124,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 870,
-        "margin_pct": 16.978922716627633,
+        "margin": -870,
+        "margin_pct": -16.978922716627633,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -1005,8 +1005,8 @@
         "total_votes": 6534,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 2081,
-        "margin_pct": 31.848790939700027,
+        "margin": -2081,
+        "margin_pct": -31.848790939700027,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -1061,8 +1061,8 @@
         "total_votes": 6841,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 386,
-        "margin_pct": 5.642449934220143,
+        "margin": -386,
+        "margin_pct": -5.642449934220143,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -1117,8 +1117,8 @@
         "total_votes": 6000,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 901,
-        "margin_pct": 15.016666666666667,
+        "margin": -901,
+        "margin_pct": -15.016666666666667,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -1145,8 +1145,8 @@
         "total_votes": 4584,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 1234,
-        "margin_pct": 26.919720767888304,
+        "margin": -1234,
+        "margin_pct": -26.919720767888304,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -1271,8 +1271,8 @@
         "total_votes": 4565,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 29,
-        "margin_pct": 0.6352683461117196,
+        "margin": -29,
+        "margin_pct": -0.6352683461117196,
         "winner": "DEM",
         "competitiveness": {
           "color": "#c7ddf0"
@@ -1313,8 +1313,8 @@
         "total_votes": 5511,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 1149,
-        "margin_pct": 20.84921066956995,
+        "margin": -1149,
+        "margin_pct": -20.84921066956995,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -1369,8 +1369,8 @@
         "total_votes": 2843,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 532,
-        "margin_pct": 18.712627506155467,
+        "margin": -532,
+        "margin_pct": -18.712627506155467,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -1439,8 +1439,8 @@
         "total_votes": 5124,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 1190,
-        "margin_pct": 23.224043715846996,
+        "margin": -1190,
+        "margin_pct": -23.224043715846996,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -1537,8 +1537,8 @@
         "total_votes": 5654,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 2631,
-        "margin_pct": 46.533427661832334,
+        "margin": -2631,
+        "margin_pct": -46.533427661832334,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1663,8 +1663,8 @@
         "total_votes": 2813,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 1273,
-        "margin_pct": 45.25417703519374,
+        "margin": -1273,
+        "margin_pct": -45.25417703519374,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"

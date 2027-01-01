@@ -25,8 +25,8 @@
         "total_votes": 173217,
         "dem_candidate": "Joel Gill",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 28222,
-        "margin_pct": 16.29285809129589,
+        "margin": -28222,
+        "margin_pct": -16.29285809129589,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"

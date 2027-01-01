@@ -151,8 +151,8 @@
         "total_votes": 20260,
         "dem_candidate": "Joseph R. Biden",
         "rep_candidate": "Donald J. Trump",
-        "margin": 4087,
-        "margin_pct": 20.172754195459035,
+        "margin": -4087,
+        "margin_pct": -20.172754195459035,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -165,8 +165,8 @@
         "total_votes": 23448,
         "dem_candidate": "Joseph R. Biden",
         "rep_candidate": "Donald J. Trump",
-        "margin": 9270,
-        "margin_pct": 39.534288638689866,
+        "margin": -9270,
+        "margin_pct": -39.534288638689866,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -179,8 +179,8 @@
         "total_votes": 21670,
         "dem_candidate": "Joseph R. Biden",
         "rep_candidate": "Donald J. Trump",
-        "margin": 7871,
-        "margin_pct": 36.32210429164744,
+        "margin": -7871,
+        "margin_pct": -36.32210429164744,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -221,8 +221,8 @@
         "total_votes": 24678,
         "dem_candidate": "Joseph R. Biden",
         "rep_candidate": "Donald J. Trump",
-        "margin": 9100,
-        "margin_pct": 36.87494934759705,
+        "margin": -9100,
+        "margin_pct": -36.87494934759705,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -291,8 +291,8 @@
         "total_votes": 27357,
         "dem_candidate": "Joseph R. Biden",
         "rep_candidate": "Donald J. Trump",
-        "margin": 8519,
-        "margin_pct": 31.14011039222137,
+        "margin": -8519,
+        "margin_pct": -31.14011039222137,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -305,8 +305,8 @@
         "total_votes": 23366,
         "dem_candidate": "Joseph R. Biden",
         "rep_candidate": "Donald J. Trump",
-        "margin": 4524,
-        "margin_pct": 19.36146537704357,
+        "margin": -4524,
+        "margin_pct": -19.36146537704357,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -333,8 +333,8 @@
         "total_votes": 24856,
         "dem_candidate": "Joseph R. Biden",
         "rep_candidate": "Donald J. Trump",
-        "margin": 4938,
-        "margin_pct": 19.86643064048922,
+        "margin": -4938,
+        "margin_pct": -19.86643064048922,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -361,8 +361,8 @@
         "total_votes": 27862,
         "dem_candidate": "Joseph R. Biden",
         "rep_candidate": "Donald J. Trump",
-        "margin": 12141,
-        "margin_pct": 43.57547914722561,
+        "margin": -12141,
+        "margin_pct": -43.57547914722561,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -375,8 +375,8 @@
         "total_votes": 26409,
         "dem_candidate": "Joseph R. Biden",
         "rep_candidate": "Donald J. Trump",
-        "margin": 11297,
-        "margin_pct": 42.77708356999508,
+        "margin": -11297,
+        "margin_pct": -42.77708356999508,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -389,8 +389,8 @@
         "total_votes": 20001,
         "dem_candidate": "Joseph R. Biden",
         "rep_candidate": "Donald J. Trump",
-        "margin": 14565,
-        "margin_pct": 72.82135893205339,
+        "margin": -14565,
+        "margin_pct": -72.82135893205339,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -403,8 +403,8 @@
         "total_votes": 23392,
         "dem_candidate": "Joseph R. Biden",
         "rep_candidate": "Donald J. Trump",
-        "margin": 7616,
-        "margin_pct": 32.55813953488372,
+        "margin": -7616,
+        "margin_pct": -32.55813953488372,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -445,8 +445,8 @@
         "total_votes": 23406,
         "dem_candidate": "Joseph R. Biden",
         "rep_candidate": "Donald J. Trump",
-        "margin": 7493,
-        "margin_pct": 32.013159019054946,
+        "margin": -7493,
+        "margin_pct": -32.013159019054946,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -473,8 +473,8 @@
         "total_votes": 25238,
         "dem_candidate": "Joseph R. Biden",
         "rep_candidate": "Donald J. Trump",
-        "margin": 3998,
-        "margin_pct": 15.841191853554164,
+        "margin": -3998,
+        "margin_pct": -15.841191853554164,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -515,8 +515,8 @@
         "total_votes": 28886,
         "dem_candidate": "Joseph R. Biden",
         "rep_candidate": "Donald J. Trump",
-        "margin": 7352,
-        "margin_pct": 25.45177594682545,
+        "margin": -7352,
+        "margin_pct": -25.45177594682545,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -529,8 +529,8 @@
         "total_votes": 27839,
         "dem_candidate": "Joseph R. Biden",
         "rep_candidate": "Donald J. Trump",
-        "margin": 6095,
-        "margin_pct": 21.89374618341176,
+        "margin": -6095,
+        "margin_pct": -21.89374618341176,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"

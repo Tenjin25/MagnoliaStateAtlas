@@ -25,8 +25,8 @@
         "total_votes": 221665,
         "dem_candidate": "Bruce Burton",
         "rep_candidate": "Mike Chaney",
-        "margin": 47005,
-        "margin_pct": 21.205422597162386,
+        "margin": -47005,
+        "margin_pct": -21.205422597162386,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"

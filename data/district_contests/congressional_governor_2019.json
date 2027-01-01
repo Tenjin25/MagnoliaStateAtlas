@@ -25,8 +25,8 @@
         "total_votes": 239777,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Tate Reeves",
-        "margin": 76891,
-        "margin_pct": 32.067712916584995,
+        "margin": -76891,
+        "margin_pct": -32.067712916584995,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"

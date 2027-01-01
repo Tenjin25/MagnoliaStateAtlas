@@ -25,8 +25,8 @@
         "total_votes": 180247,
         "dem_candidate": "Bennie G. Thompson",
         "rep_candidate": "Brian Flowers",
-        "margin": 36401,
-        "margin_pct": 20.195065659900028,
+        "margin": -36401,
+        "margin_pct": -20.195065659900028,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"

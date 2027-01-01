@@ -151,8 +151,8 @@
         "total_votes": 11958,
         "dem_candidate": "Jay Hughes",
         "rep_candidate": "Delbert Hosemann",
-        "margin": 1378,
-        "margin_pct": 11.523666164910521,
+        "margin": -1378,
+        "margin_pct": -11.523666164910521,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -165,8 +165,8 @@
         "total_votes": 15125,
         "dem_candidate": "Jay Hughes",
         "rep_candidate": "Delbert Hosemann",
-        "margin": 4623,
-        "margin_pct": 30.565289256198348,
+        "margin": -4623,
+        "margin_pct": -30.565289256198348,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -179,8 +179,8 @@
         "total_votes": 13090,
         "dem_candidate": "Jay Hughes",
         "rep_candidate": "Delbert Hosemann",
-        "margin": 2854,
-        "margin_pct": 21.802902979373567,
+        "margin": -2854,
+        "margin_pct": -21.802902979373567,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -221,8 +221,8 @@
         "total_votes": 16389,
         "dem_candidate": "Jay Hughes",
         "rep_candidate": "Delbert Hosemann",
-        "margin": 4305,
-        "margin_pct": 26.267618524620172,
+        "margin": -4305,
+        "margin_pct": -26.267618524620172,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -291,8 +291,8 @@
         "total_votes": 19390,
         "dem_candidate": "Jay Hughes",
         "rep_candidate": "Delbert Hosemann",
-        "margin": 3966,
-        "margin_pct": 20.45384218669417,
+        "margin": -3966,
+        "margin_pct": -20.45384218669417,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -305,8 +305,8 @@
         "total_votes": 16295,
         "dem_candidate": "Jay Hughes",
         "rep_candidate": "Delbert Hosemann",
-        "margin": 1523,
-        "margin_pct": 9.346425283829396,
+        "margin": -1523,
+        "margin_pct": -9.346425283829396,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -333,8 +333,8 @@
         "total_votes": 18349,
         "dem_candidate": "Jay Hughes",
         "rep_candidate": "Delbert Hosemann",
-        "margin": 2837,
-        "margin_pct": 15.461333042672626,
+        "margin": -2837,
+        "margin_pct": -15.461333042672626,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -361,8 +361,8 @@
         "total_votes": 19310,
         "dem_candidate": "Jay Hughes",
         "rep_candidate": "Delbert Hosemann",
-        "margin": 4862,
-        "margin_pct": 25.178663904712582,
+        "margin": -4862,
+        "margin_pct": -25.178663904712582,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -375,8 +375,8 @@
         "total_votes": 19270,
         "dem_candidate": "Jay Hughes",
         "rep_candidate": "Delbert Hosemann",
-        "margin": 5534,
-        "margin_pct": 28.718214841722883,
+        "margin": -5534,
+        "margin_pct": -28.718214841722883,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -389,8 +389,8 @@
         "total_votes": 14819,
         "dem_candidate": "Jay Hughes",
         "rep_candidate": "Delbert Hosemann",
-        "margin": 8913,
-        "margin_pct": 60.14575882313247,
+        "margin": -8913,
+        "margin_pct": -60.14575882313247,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -403,8 +403,8 @@
         "total_votes": 16608,
         "dem_candidate": "Jay Hughes",
         "rep_candidate": "Delbert Hosemann",
-        "margin": 2884,
-        "margin_pct": 17.365125240847785,
+        "margin": -2884,
+        "margin_pct": -17.365125240847785,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -445,8 +445,8 @@
         "total_votes": 16433,
         "dem_candidate": "Jay Hughes",
         "rep_candidate": "Delbert Hosemann",
-        "margin": 3759,
-        "margin_pct": 22.874703340838558,
+        "margin": -3759,
+        "margin_pct": -22.874703340838558,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -473,8 +473,8 @@
         "total_votes": 17150,
         "dem_candidate": "Jay Hughes",
         "rep_candidate": "Delbert Hosemann",
-        "margin": 1522,
-        "margin_pct": 8.87463556851312,
+        "margin": -1522,
+        "margin_pct": -8.87463556851312,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -515,8 +515,8 @@
         "total_votes": 22494,
         "dem_candidate": "Jay Hughes",
         "rep_candidate": "Delbert Hosemann",
-        "margin": 4000,
-        "margin_pct": 17.782519783053257,
+        "margin": -4000,
+        "margin_pct": -17.782519783053257,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -529,8 +529,8 @@
         "total_votes": 20329,
         "dem_candidate": "Jay Hughes",
         "rep_candidate": "Delbert Hosemann",
-        "margin": 3621,
-        "margin_pct": 17.811992719759946,
+        "margin": -3621,
+        "margin_pct": -17.811992719759946,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"

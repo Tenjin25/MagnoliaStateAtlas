@@ -25,8 +25,8 @@
         "total_votes": 188042,
         "dem_candidate": "Johnny L. DuPree",
         "rep_candidate": "Phil Bryant",
-        "margin": 20608,
-        "margin_pct": 10.959253783729167,
+        "margin": -20608,
+        "margin_pct": -10.959253783729167,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"

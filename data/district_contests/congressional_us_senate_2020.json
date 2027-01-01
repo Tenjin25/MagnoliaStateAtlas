@@ -25,8 +25,8 @@
         "total_votes": 333459,
         "dem_candidate": "Mike Espy",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 102895,
-        "margin_pct": 30.856866961155642,
+        "margin": -102895,
+        "margin_pct": -30.856866961155642,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"

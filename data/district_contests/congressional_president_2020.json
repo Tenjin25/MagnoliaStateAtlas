@@ -25,8 +25,8 @@
         "total_votes": 331880,
         "dem_candidate": "Joseph R. Biden",
         "rep_candidate": "Donald J. Trump",
-        "margin": 85460,
-        "margin_pct": 25.750271182355068,
+        "margin": -85460,
+        "margin_pct": -25.750271182355068,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"

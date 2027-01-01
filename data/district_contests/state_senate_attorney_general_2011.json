@@ -39,8 +39,8 @@
         "total_votes": 13235,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 3309,
-        "margin_pct": 25.001888930865128,
+        "margin": -3309,
+        "margin_pct": -25.001888930865128,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -53,8 +53,8 @@
         "total_votes": 15893,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 2139,
-        "margin_pct": 13.45875542691751,
+        "margin": -2139,
+        "margin_pct": -13.45875542691751,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -67,8 +67,8 @@
         "total_votes": 14586,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 2752,
-        "margin_pct": 18.86740710270122,
+        "margin": -2752,
+        "margin_pct": -18.86740710270122,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -95,8 +95,8 @@
         "total_votes": 7856,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 3342,
-        "margin_pct": 42.54073319755601,
+        "margin": -3342,
+        "margin_pct": -42.54073319755601,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -109,8 +109,8 @@
         "total_votes": 10518,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 2768,
-        "margin_pct": 26.316790264308803,
+        "margin": -2768,
+        "margin_pct": -26.316790264308803,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -123,8 +123,8 @@
         "total_votes": 11672,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 1480,
-        "margin_pct": 12.679917751884853,
+        "margin": -1480,
+        "margin_pct": -12.679917751884853,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -137,8 +137,8 @@
         "total_votes": 16366,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 2776,
-        "margin_pct": 16.961994378589758,
+        "margin": -2776,
+        "margin_pct": -16.961994378589758,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -151,8 +151,8 @@
         "total_votes": 9468,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 2588,
-        "margin_pct": 27.334178284748628,
+        "margin": -2588,
+        "margin_pct": -27.334178284748628,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -165,8 +165,8 @@
         "total_votes": 10914,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 4818,
-        "margin_pct": 44.14513468938978,
+        "margin": -4818,
+        "margin_pct": -44.14513468938978,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -179,8 +179,8 @@
         "total_votes": 13728,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 6982,
-        "margin_pct": 50.85955710955711,
+        "margin": -6982,
+        "margin_pct": -50.85955710955711,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -193,8 +193,8 @@
         "total_votes": 12931,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 2503,
-        "margin_pct": 19.3565849508932,
+        "margin": -2503,
+        "margin_pct": -19.3565849508932,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -207,8 +207,8 @@
         "total_votes": 15465,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 2759,
-        "margin_pct": 17.840284513417394,
+        "margin": -2759,
+        "margin_pct": -17.840284513417394,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -221,8 +221,8 @@
         "total_votes": 12605,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 6183,
-        "margin_pct": 49.05196350654502,
+        "margin": -6183,
+        "margin_pct": -49.05196350654502,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -235,8 +235,8 @@
         "total_votes": 9509,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 21,
-        "margin_pct": 0.2208434115048901,
+        "margin": -21,
+        "margin_pct": -0.2208434115048901,
         "winner": "DEM",
         "competitiveness": {
           "color": "#f7f7f7"
@@ -249,8 +249,8 @@
         "total_votes": 15981,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 3577,
-        "margin_pct": 22.382829610162066,
+        "margin": -3577,
+        "margin_pct": -22.382829610162066,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -291,8 +291,8 @@
         "total_votes": 9677,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 4291,
-        "margin_pct": 44.34225483104267,
+        "margin": -4291,
+        "margin_pct": -44.34225483104267,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -305,8 +305,8 @@
         "total_votes": 7277,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 3791,
-        "margin_pct": 52.09564380926206,
+        "margin": -3791,
+        "margin_pct": -52.09564380926206,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -319,8 +319,8 @@
         "total_votes": 15726,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 4466,
-        "margin_pct": 28.398829963118406,
+        "margin": -4466,
+        "margin_pct": -28.398829963118406,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -333,8 +333,8 @@
         "total_votes": 14110,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 5872,
-        "margin_pct": 41.615875265768956,
+        "margin": -5872,
+        "margin_pct": -41.615875265768956,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -347,8 +347,8 @@
         "total_votes": 11598,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 684,
-        "margin_pct": 5.897568546301087,
+        "margin": -684,
+        "margin_pct": -5.897568546301087,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -361,8 +361,8 @@
         "total_votes": 15430,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 10188,
-        "margin_pct": 66.02721970187946,
+        "margin": -10188,
+        "margin_pct": -66.02721970187946,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -375,8 +375,8 @@
         "total_votes": 19458,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 10804,
-        "margin_pct": 55.52471990954877,
+        "margin": -10804,
+        "margin_pct": -55.52471990954877,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -389,8 +389,8 @@
         "total_votes": 14315,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 11039,
-        "margin_pct": 77.11491442542787,
+        "margin": -11039,
+        "margin_pct": -77.11491442542787,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -403,8 +403,8 @@
         "total_votes": 11950,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 4722,
-        "margin_pct": 39.51464435146443,
+        "margin": -4722,
+        "margin_pct": -39.51464435146443,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -417,8 +417,8 @@
         "total_votes": 12003,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 537,
-        "margin_pct": 4.4738815296175956,
+        "margin": -537,
+        "margin_pct": -4.4738815296175956,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -431,8 +431,8 @@
         "total_votes": 16423,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 3975,
-        "margin_pct": 24.203860439627352,
+        "margin": -3975,
+        "margin_pct": -24.203860439627352,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -445,8 +445,8 @@
         "total_votes": 15805,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 7719,
-        "margin_pct": 48.83897500790889,
+        "margin": -7719,
+        "margin_pct": -48.83897500790889,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -459,8 +459,8 @@
         "total_votes": 17826,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 2424,
-        "margin_pct": 13.598115112756648,
+        "margin": -2424,
+        "margin_pct": -13.598115112756648,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -473,8 +473,8 @@
         "total_votes": 15167,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 6991,
-        "margin_pct": 46.09349245071537,
+        "margin": -6991,
+        "margin_pct": -46.09349245071537,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -487,8 +487,8 @@
         "total_votes": 14655,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 4387,
-        "margin_pct": 29.935175707949508,
+        "margin": -4387,
+        "margin_pct": -29.935175707949508,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -501,8 +501,8 @@
         "total_votes": 20167,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 1601,
-        "margin_pct": 7.938711756830466,
+        "margin": -1601,
+        "margin_pct": -7.938711756830466,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -515,8 +515,8 @@
         "total_votes": 14756,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 5504,
-        "margin_pct": 37.30008132285172,
+        "margin": -5504,
+        "margin_pct": -37.30008132285172,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -529,8 +529,8 @@
         "total_votes": 10610,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 4182,
-        "margin_pct": 39.41564561734213,
+        "margin": -4182,
+        "margin_pct": -39.41564561734213,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -543,8 +543,8 @@
         "total_votes": 17571,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 3843,
-        "margin_pct": 21.871265152808604,
+        "margin": -3843,
+        "margin_pct": -21.871265152808604,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -571,8 +571,8 @@
         "total_votes": 20190,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 2092,
-        "margin_pct": 10.361565131253096,
+        "margin": -2092,
+        "margin_pct": -10.361565131253096,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -585,8 +585,8 @@
         "total_votes": 15186,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 574,
-        "margin_pct": 3.779797181614645,
+        "margin": -574,
+        "margin_pct": -3.779797181614645,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -599,8 +599,8 @@
         "total_votes": 11786,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 1746,
-        "margin_pct": 14.814186322755813,
+        "margin": -1746,
+        "margin_pct": -14.814186322755813,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -627,8 +627,8 @@
         "total_votes": 11265,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 1195,
-        "margin_pct": 10.608078118064803,
+        "margin": -1195,
+        "margin_pct": -10.608078118064803,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -669,8 +669,8 @@
         "total_votes": 8686,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 1764,
-        "margin_pct": 20.308542482155193,
+        "margin": -1764,
+        "margin_pct": -20.308542482155193,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -683,8 +683,8 @@
         "total_votes": 10537,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 599,
-        "margin_pct": 5.684729999050963,
+        "margin": -599,
+        "margin_pct": -5.684729999050963,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -697,8 +697,8 @@
         "total_votes": 6678,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 54,
-        "margin_pct": 0.8086253369272237,
+        "margin": -54,
+        "margin_pct": -0.8086253369272237,
         "winner": "DEM",
         "competitiveness": {
           "color": "#c7ddf0"
@@ -711,8 +711,8 @@
         "total_votes": 9866,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 2004,
-        "margin_pct": 20.312183255625378,
+        "margin": -2004,
+        "margin_pct": -20.312183255625378,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -725,8 +725,8 @@
         "total_votes": 7840,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 140,
-        "margin_pct": 1.7857142857142856,
+        "margin": -140,
+        "margin_pct": -1.7857142857142856,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"

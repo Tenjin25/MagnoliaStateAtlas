@@ -67,8 +67,8 @@
         "total_votes": 10780,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 3529,
-        "margin_pct": 32.73654916512059,
+        "margin": -3529,
+        "margin_pct": -32.73654916512059,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -123,8 +123,8 @@
         "total_votes": 10789,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 3287,
-        "margin_pct": 30.46621558995273,
+        "margin": -3287,
+        "margin_pct": -30.46621558995273,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -151,8 +151,8 @@
         "total_votes": 11144,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 2226,
-        "margin_pct": 19.974874371859297,
+        "margin": -2226,
+        "margin_pct": -19.974874371859297,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -221,8 +221,8 @@
         "total_votes": 9098,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 2147,
-        "margin_pct": 23.59859309738404,
+        "margin": -2147,
+        "margin_pct": -23.59859309738404,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -361,8 +361,8 @@
         "total_votes": 8271,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 3467,
-        "margin_pct": 41.91754322331036,
+        "margin": -3467,
+        "margin_pct": -41.91754322331036,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -375,8 +375,8 @@
         "total_votes": 9204,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 3090,
-        "margin_pct": 33.57235984354629,
+        "margin": -3090,
+        "margin_pct": -33.57235984354629,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -403,8 +403,8 @@
         "total_votes": 10286,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 3925,
-        "margin_pct": 38.15866225938168,
+        "margin": -3925,
+        "margin_pct": -38.15866225938168,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -417,8 +417,8 @@
         "total_votes": 11044,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 1657,
-        "margin_pct": 15.003621876131836,
+        "margin": -1657,
+        "margin_pct": -15.003621876131836,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -431,8 +431,8 @@
         "total_votes": 11383,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 4106,
-        "margin_pct": 36.07133444610383,
+        "margin": -4106,
+        "margin_pct": -36.07133444610383,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -445,8 +445,8 @@
         "total_votes": 9972,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 4686,
-        "margin_pct": 46.99157641395909,
+        "margin": -4686,
+        "margin_pct": -46.99157641395909,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -501,8 +501,8 @@
         "total_votes": 12698,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 2903,
-        "margin_pct": 22.86186801071035,
+        "margin": -2903,
+        "margin_pct": -22.86186801071035,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -529,8 +529,8 @@
         "total_votes": 11182,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 2598,
-        "margin_pct": 23.233768556608837,
+        "margin": -2598,
+        "margin_pct": -23.233768556608837,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -557,8 +557,8 @@
         "total_votes": 6236,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 443,
-        "margin_pct": 7.103912764592687,
+        "margin": -443,
+        "margin_pct": -7.103912764592687,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -571,8 +571,8 @@
         "total_votes": 7996,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 3003,
-        "margin_pct": 37.55627813906953,
+        "margin": -3003,
+        "margin_pct": -37.55627813906953,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -585,8 +585,8 @@
         "total_votes": 12400,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 3962,
-        "margin_pct": 31.951612903225808,
+        "margin": -3962,
+        "margin_pct": -31.951612903225808,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -627,8 +627,8 @@
         "total_votes": 10316,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 551,
-        "margin_pct": 5.341217526172935,
+        "margin": -551,
+        "margin_pct": -5.341217526172935,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -655,8 +655,8 @@
         "total_votes": 9729,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 4621,
-        "margin_pct": 47.49717339911604,
+        "margin": -4621,
+        "margin_pct": -47.49717339911604,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -683,8 +683,8 @@
         "total_votes": 7169,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 3291,
-        "margin_pct": 45.905984098200584,
+        "margin": -3291,
+        "margin_pct": -45.905984098200584,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -697,8 +697,8 @@
         "total_votes": 10357,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 2716,
-        "margin_pct": 26.223809983585983,
+        "margin": -2716,
+        "margin_pct": -26.223809983585983,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -711,8 +711,8 @@
         "total_votes": 11431,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 5948,
-        "margin_pct": 52.03394278715773,
+        "margin": -5948,
+        "margin_pct": -52.03394278715773,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -767,8 +767,8 @@
         "total_votes": 9869,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 3721,
-        "margin_pct": 37.7039213699463,
+        "margin": -3721,
+        "margin_pct": -37.7039213699463,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -795,8 +795,8 @@
         "total_votes": 10044,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 4585,
-        "margin_pct": 45.64914376742334,
+        "margin": -4585,
+        "margin_pct": -45.64914376742334,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -879,8 +879,8 @@
         "total_votes": 12352,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 1807,
-        "margin_pct": 14.629209844559584,
+        "margin": -1807,
+        "margin_pct": -14.629209844559584,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -907,8 +907,8 @@
         "total_votes": 9523,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 6494,
-        "margin_pct": 68.19279638769295,
+        "margin": -6494,
+        "margin_pct": -68.19279638769295,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -921,8 +921,8 @@
         "total_votes": 10609,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 2582,
-        "margin_pct": 24.337826373833536,
+        "margin": -2582,
+        "margin_pct": -24.337826373833536,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -935,8 +935,8 @@
         "total_votes": 9930,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 7763,
-        "margin_pct": 78.17724068479356,
+        "margin": -7763,
+        "margin_pct": -78.17724068479356,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -949,8 +949,8 @@
         "total_votes": 8282,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 2428,
-        "margin_pct": 29.316590195604924,
+        "margin": -2428,
+        "margin_pct": -29.316590195604924,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -963,8 +963,8 @@
         "total_votes": 8076,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 7123,
-        "margin_pct": 88.19960376423973,
+        "margin": -7123,
+        "margin_pct": -88.19960376423973,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -977,8 +977,8 @@
         "total_votes": 9710,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 6675,
-        "margin_pct": 68.74356333676623,
+        "margin": -6675,
+        "margin_pct": -68.74356333676623,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -991,8 +991,8 @@
         "total_votes": 8150,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 3955,
-        "margin_pct": 48.527607361963184,
+        "margin": -3955,
+        "margin_pct": -48.527607361963184,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1005,8 +1005,8 @@
         "total_votes": 9231,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 4525,
-        "margin_pct": 49.01960784313725,
+        "margin": -4525,
+        "margin_pct": -49.01960784313725,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1061,8 +1061,8 @@
         "total_votes": 10274,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 3054,
-        "margin_pct": 29.725520731944716,
+        "margin": -3054,
+        "margin_pct": -29.725520731944716,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -1117,8 +1117,8 @@
         "total_votes": 8828,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 3511,
-        "margin_pct": 39.771182600815585,
+        "margin": -3511,
+        "margin_pct": -39.771182600815585,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -1145,8 +1145,8 @@
         "total_votes": 6889,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 3704,
-        "margin_pct": 53.76687472782697,
+        "margin": -3704,
+        "margin_pct": -53.76687472782697,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1187,8 +1187,8 @@
         "total_votes": 11169,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 3274,
-        "margin_pct": 29.313277822544542,
+        "margin": -3274,
+        "margin_pct": -29.313277822544542,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -1271,8 +1271,8 @@
         "total_votes": 12221,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 1512,
-        "margin_pct": 12.372146305539646,
+        "margin": -1512,
+        "margin_pct": -12.372146305539646,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -1313,8 +1313,8 @@
         "total_votes": 10700,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 4752,
-        "margin_pct": 44.41121495327103,
+        "margin": -4752,
+        "margin_pct": -44.41121495327103,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1341,8 +1341,8 @@
         "total_votes": 13053,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 1196,
-        "margin_pct": 9.162644602773309,
+        "margin": -1196,
+        "margin_pct": -9.162644602773309,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -1369,8 +1369,8 @@
         "total_votes": 9689,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 2607,
-        "margin_pct": 26.90680152750542,
+        "margin": -2607,
+        "margin_pct": -26.90680152750542,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -1439,8 +1439,8 @@
         "total_votes": 8310,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 4364,
-        "margin_pct": 52.5150421179302,
+        "margin": -4364,
+        "margin_pct": -52.5150421179302,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1537,8 +1537,8 @@
         "total_votes": 6141,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 3489,
-        "margin_pct": 56.81485100146556,
+        "margin": -3489,
+        "margin_pct": -56.81485100146556,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1663,8 +1663,8 @@
         "total_votes": 6653,
         "dem_candidate": "Hillary Clinton",
         "rep_candidate": "Donald J. Trump",
-        "margin": 3615,
-        "margin_pct": 54.33638959867729,
+        "margin": -3615,
+        "margin_pct": -54.33638959867729,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"

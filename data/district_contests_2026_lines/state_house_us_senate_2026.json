@@ -67,8 +67,8 @@
         "total_votes": 7765,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 2826,
-        "margin_pct": 36.39407598197038,
+        "margin": -2826,
+        "margin_pct": -36.39407598197038,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -81,8 +81,8 @@
         "total_votes": 7361,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 741,
-        "margin_pct": 10.066567042521395,
+        "margin": -741,
+        "margin_pct": -10.066567042521395,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -95,8 +95,8 @@
         "total_votes": 7867,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 1643,
-        "margin_pct": 20.88470827507309,
+        "margin": -1643,
+        "margin_pct": -20.88470827507309,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -123,8 +123,8 @@
         "total_votes": 7122,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 2757,
-        "margin_pct": 38.711036225779274,
+        "margin": -2757,
+        "margin_pct": -38.711036225779274,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -151,8 +151,8 @@
         "total_votes": 6990,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 2046,
-        "margin_pct": 29.270386266094423,
+        "margin": -2046,
+        "margin_pct": -29.270386266094423,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -165,8 +165,8 @@
         "total_votes": 3390,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 133,
-        "margin_pct": 3.9233038348082596,
+        "margin": -133,
+        "margin_pct": -3.9233038348082596,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -221,8 +221,8 @@
         "total_votes": 5898,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 2230,
-        "margin_pct": 37.80942692438114,
+        "margin": -2230,
+        "margin_pct": -37.80942692438114,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -277,8 +277,8 @@
         "total_votes": 5994,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 1467,
-        "margin_pct": 24.474474474474476,
+        "margin": -1467,
+        "margin_pct": -24.474474474474476,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -361,8 +361,8 @@
         "total_votes": 7502,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 4522,
-        "margin_pct": 60.277259397494,
+        "margin": -4522,
+        "margin_pct": -60.277259397494,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -375,8 +375,8 @@
         "total_votes": 7288,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 2144,
-        "margin_pct": 29.418221734357846,
+        "margin": -2144,
+        "margin_pct": -29.418221734357846,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -403,8 +403,8 @@
         "total_votes": 8084,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 2645,
-        "margin_pct": 32.71895101434934,
+        "margin": -2645,
+        "margin_pct": -32.71895101434934,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -417,8 +417,8 @@
         "total_votes": 8423,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 3169,
-        "margin_pct": 37.6231746408643,
+        "margin": -3169,
+        "margin_pct": -37.6231746408643,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -431,8 +431,8 @@
         "total_votes": 7438,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 4065,
-        "margin_pct": 54.6517881150847,
+        "margin": -4065,
+        "margin_pct": -54.6517881150847,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -445,8 +445,8 @@
         "total_votes": 7664,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 4526,
-        "margin_pct": 59.055323590814204,
+        "margin": -4526,
+        "margin_pct": -59.055323590814204,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -459,8 +459,8 @@
         "total_votes": 6983,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 555,
-        "margin_pct": 7.947873406845196,
+        "margin": -555,
+        "margin_pct": -7.947873406845196,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -501,8 +501,8 @@
         "total_votes": 10820,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 3953,
-        "margin_pct": 36.534195933456566,
+        "margin": -3953,
+        "margin_pct": -36.534195933456566,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -529,8 +529,8 @@
         "total_votes": 5778,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 2467,
-        "margin_pct": 42.69643475250952,
+        "margin": -2467,
+        "margin_pct": -42.69643475250952,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -557,8 +557,8 @@
         "total_votes": 4829,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 2584,
-        "margin_pct": 53.51004348726445,
+        "margin": -2584,
+        "margin_pct": -53.51004348726445,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -571,8 +571,8 @@
         "total_votes": 7964,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 5489,
-        "margin_pct": 68.92265193370166,
+        "margin": -5489,
+        "margin_pct": -68.92265193370166,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -585,8 +585,8 @@
         "total_votes": 10519,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 2826,
-        "margin_pct": 26.865671641791046,
+        "margin": -2826,
+        "margin_pct": -26.865671641791046,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -599,8 +599,8 @@
         "total_votes": 7503,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 986,
-        "margin_pct": 13.141410102625617,
+        "margin": -986,
+        "margin_pct": -13.141410102625617,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -627,8 +627,8 @@
         "total_votes": 8580,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 597,
-        "margin_pct": 6.9580419580419575,
+        "margin": -597,
+        "margin_pct": -6.9580419580419575,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -655,8 +655,8 @@
         "total_votes": 8051,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 4500,
-        "margin_pct": 55.89367780399951,
+        "margin": -4500,
+        "margin_pct": -55.89367780399951,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -683,8 +683,8 @@
         "total_votes": 5718,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 4163,
-        "margin_pct": 72.80517663518712,
+        "margin": -4163,
+        "margin_pct": -72.80517663518712,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -697,8 +697,8 @@
         "total_votes": 6404,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 2503,
-        "margin_pct": 39.08494690818239,
+        "margin": -2503,
+        "margin_pct": -39.08494690818239,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -711,8 +711,8 @@
         "total_votes": 8971,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 5664,
-        "margin_pct": 63.13677404971575,
+        "margin": -5664,
+        "margin_pct": -63.13677404971575,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -725,8 +725,8 @@
         "total_votes": 7695,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 638,
-        "margin_pct": 8.29109811565952,
+        "margin": -638,
+        "margin_pct": -8.29109811565952,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -767,8 +767,8 @@
         "total_votes": 7632,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 3118,
-        "margin_pct": 40.85429769392033,
+        "margin": -3118,
+        "margin_pct": -40.85429769392033,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -781,8 +781,8 @@
         "total_votes": 10172,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 5,
-        "margin_pct": 0.04915454187966968,
+        "margin": -5,
+        "margin_pct": -0.04915454187966968,
         "winner": "DEM",
         "competitiveness": {
           "color": "#f7f7f7"
@@ -795,8 +795,8 @@
         "total_votes": 9794,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 5246,
-        "margin_pct": 53.56340616704105,
+        "margin": -5246,
+        "margin_pct": -53.56340616704105,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -879,8 +879,8 @@
         "total_votes": 10124,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 2744,
-        "margin_pct": 27.10391149743184,
+        "margin": -2744,
+        "margin_pct": -27.10391149743184,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -893,8 +893,8 @@
         "total_votes": 9075,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 1406,
-        "margin_pct": 15.493112947658402,
+        "margin": -1406,
+        "margin_pct": -15.493112947658402,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -907,8 +907,8 @@
         "total_votes": 8067,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 6645,
-        "margin_pct": 82.3726292301971,
+        "margin": -6645,
+        "margin_pct": -82.3726292301971,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -921,8 +921,8 @@
         "total_votes": 10166,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 5852,
-        "margin_pct": 57.56443045445603,
+        "margin": -5852,
+        "margin_pct": -57.56443045445603,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -935,8 +935,8 @@
         "total_votes": 7115,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 6671,
-        "margin_pct": 93.75966268446943,
+        "margin": -6671,
+        "margin_pct": -93.75966268446943,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -949,8 +949,8 @@
         "total_votes": 6283,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 1209,
-        "margin_pct": 19.24240012732771,
+        "margin": -1209,
+        "margin_pct": -19.24240012732771,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -963,8 +963,8 @@
         "total_votes": 6277,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 5891,
-        "margin_pct": 93.85056555679465,
+        "margin": -5891,
+        "margin_pct": -93.85056555679465,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -977,8 +977,8 @@
         "total_votes": 8006,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 6465,
-        "margin_pct": 80.75193604796402,
+        "margin": -6465,
+        "margin_pct": -80.75193604796402,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -991,8 +991,8 @@
         "total_votes": 6758,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 5337,
-        "margin_pct": 78.97306895531221,
+        "margin": -5337,
+        "margin_pct": -78.97306895531221,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1005,8 +1005,8 @@
         "total_votes": 8109,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 5692,
-        "margin_pct": 70.19361203600937,
+        "margin": -5692,
+        "margin_pct": -70.19361203600937,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1061,8 +1061,8 @@
         "total_votes": 8437,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 1972,
-        "margin_pct": 23.373236932558967,
+        "margin": -1972,
+        "margin_pct": -23.373236932558967,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -1117,8 +1117,8 @@
         "total_votes": 7683,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 3157,
-        "margin_pct": 41.09071977092282,
+        "margin": -3157,
+        "margin_pct": -41.09071977092282,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1145,8 +1145,8 @@
         "total_votes": 6076,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 4348,
-        "margin_pct": 71.56023699802502,
+        "margin": -4348,
+        "margin_pct": -71.56023699802502,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1187,8 +1187,8 @@
         "total_votes": 8956,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 4186,
-        "margin_pct": 46.73961589995534,
+        "margin": -4186,
+        "margin_pct": -46.73961589995534,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1271,8 +1271,8 @@
         "total_votes": 9358,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 558,
-        "margin_pct": 5.962812566787775,
+        "margin": -558,
+        "margin_pct": -5.962812566787775,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -1313,8 +1313,8 @@
         "total_votes": 8386,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 5028,
-        "margin_pct": 59.95707130932506,
+        "margin": -5028,
+        "margin_pct": -59.95707130932506,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1341,8 +1341,8 @@
         "total_votes": 9173,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 1773,
-        "margin_pct": 19.32846397034776,
+        "margin": -1773,
+        "margin_pct": -19.32846397034776,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -1369,8 +1369,8 @@
         "total_votes": 6482,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 2707,
-        "margin_pct": 41.76180191298982,
+        "margin": -2707,
+        "margin_pct": -41.76180191298982,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1425,8 +1425,8 @@
         "total_votes": 5868,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 1054,
-        "margin_pct": 17.96182685753238,
+        "margin": -1054,
+        "margin_pct": -17.96182685753238,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -1439,8 +1439,8 @@
         "total_votes": 6395,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 4941,
-        "margin_pct": 77.26348709929633,
+        "margin": -4941,
+        "margin_pct": -77.26348709929633,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1537,8 +1537,8 @@
         "total_votes": 6390,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 3495,
-        "margin_pct": 54.694835680751176,
+        "margin": -3495,
+        "margin_pct": -54.694835680751176,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1607,8 +1607,8 @@
         "total_votes": 4515,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 540,
-        "margin_pct": 11.960132890365449,
+        "margin": -540,
+        "margin_pct": -11.960132890365449,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -1663,8 +1663,8 @@
         "total_votes": 5661,
         "dem_candidate": "Scott Colom",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 4135,
-        "margin_pct": 73.04363186716128,
+        "margin": -4135,
+        "margin_pct": -73.04363186716128,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"

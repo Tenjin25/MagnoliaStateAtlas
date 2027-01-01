@@ -137,8 +137,8 @@
         "total_votes": 7567,
         "dem_candidate": "Tim Johnson",
         "rep_candidate": "Tate Reeves",
-        "margin": 1003,
-        "margin_pct": 13.25492269063037,
+        "margin": -1003,
+        "margin_pct": -13.25492269063037,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -151,8 +151,8 @@
         "total_votes": 10289,
         "dem_candidate": "Tim Johnson",
         "rep_candidate": "Tate Reeves",
-        "margin": 1564,
-        "margin_pct": 15.200699776460297,
+        "margin": -1564,
+        "margin_pct": -15.200699776460297,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -165,8 +165,8 @@
         "total_votes": 12625,
         "dem_candidate": "Tim Johnson",
         "rep_candidate": "Tate Reeves",
-        "margin": 1565,
-        "margin_pct": 12.396039603960396,
+        "margin": -1565,
+        "margin_pct": -12.396039603960396,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -207,8 +207,8 @@
         "total_votes": 12783,
         "dem_candidate": "Tim Johnson",
         "rep_candidate": "Tate Reeves",
-        "margin": 3419,
-        "margin_pct": 26.746460142376595,
+        "margin": -3419,
+        "margin_pct": -26.746460142376595,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -277,8 +277,8 @@
         "total_votes": 7638,
         "dem_candidate": "Tim Johnson",
         "rep_candidate": "Tate Reeves",
-        "margin": 934,
-        "margin_pct": 12.228332024090076,
+        "margin": -934,
+        "margin_pct": -12.228332024090076,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -291,8 +291,8 @@
         "total_votes": 6273,
         "dem_candidate": "Tim Johnson",
         "rep_candidate": "Tate Reeves",
-        "margin": 124,
-        "margin_pct": 1.9767256496094374,
+        "margin": -124,
+        "margin_pct": -1.9767256496094374,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -347,8 +347,8 @@
         "total_votes": 12779,
         "dem_candidate": "Tim Johnson",
         "rep_candidate": "Tate Reeves",
-        "margin": 4984,
-        "margin_pct": 39.00148681430472,
+        "margin": -4984,
+        "margin_pct": -39.00148681430472,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -361,8 +361,8 @@
         "total_votes": 15969,
         "dem_candidate": "Tim Johnson",
         "rep_candidate": "Tate Reeves",
-        "margin": 3397,
-        "margin_pct": 21.272465401715824,
+        "margin": -3397,
+        "margin_pct": -21.272465401715824,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -375,8 +375,8 @@
         "total_votes": 11773,
         "dem_candidate": "Tim Johnson",
         "rep_candidate": "Tate Reeves",
-        "margin": 6314,
-        "margin_pct": 53.63119001104222,
+        "margin": -6314,
+        "margin_pct": -53.63119001104222,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -389,8 +389,8 @@
         "total_votes": 12987,
         "dem_candidate": "Tim Johnson",
         "rep_candidate": "Tate Reeves",
-        "margin": 510,
-        "margin_pct": 3.927003927003927,
+        "margin": -510,
+        "margin_pct": -3.927003927003927,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -431,8 +431,8 @@
         "total_votes": 8638,
         "dem_candidate": "Tim Johnson",
         "rep_candidate": "Tate Reeves",
-        "margin": 388,
-        "margin_pct": 4.491780504746469,
+        "margin": -388,
+        "margin_pct": -4.491780504746469,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -501,8 +501,8 @@
         "total_votes": 12986,
         "dem_candidate": "Tim Johnson",
         "rep_candidate": "Tate Reeves",
-        "margin": 1030,
-        "margin_pct": 7.931618666255968,
+        "margin": -1030,
+        "margin_pct": -7.931618666255968,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -515,8 +515,8 @@
         "total_votes": 9396,
         "dem_candidate": "Tim Johnson",
         "rep_candidate": "Tate Reeves",
-        "margin": 216,
-        "margin_pct": 2.2988505747126435,
+        "margin": -216,
+        "margin_pct": -2.2988505747126435,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"

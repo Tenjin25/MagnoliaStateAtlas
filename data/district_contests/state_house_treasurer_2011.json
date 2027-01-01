@@ -67,8 +67,8 @@
         "total_votes": 4849,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 706,
-        "margin_pct": 14.559703031552898,
+        "margin": -706,
+        "margin_pct": -14.559703031552898,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -123,8 +123,8 @@
         "total_votes": 5592,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 673,
-        "margin_pct": 12.035050071530758,
+        "margin": -673,
+        "margin_pct": -12.035050071530758,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -151,8 +151,8 @@
         "total_votes": 8494,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 1560,
-        "margin_pct": 18.365905344949375,
+        "margin": -1560,
+        "margin_pct": -18.365905344949375,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -165,8 +165,8 @@
         "total_votes": 2776,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 352,
-        "margin_pct": 12.680115273775217,
+        "margin": -352,
+        "margin_pct": -12.680115273775217,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -221,8 +221,8 @@
         "total_votes": 4667,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 668,
-        "margin_pct": 14.313263338332977,
+        "margin": -668,
+        "margin_pct": -14.313263338332977,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -361,8 +361,8 @@
         "total_votes": 3672,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 533,
-        "margin_pct": 14.515250544662308,
+        "margin": -533,
+        "margin_pct": -14.515250544662308,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -375,8 +375,8 @@
         "total_votes": 6260,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 748,
-        "margin_pct": 11.948881789137381,
+        "margin": -748,
+        "margin_pct": -11.948881789137381,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -403,8 +403,8 @@
         "total_votes": 7043,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 1660,
-        "margin_pct": 23.56950163282692,
+        "margin": -1660,
+        "margin_pct": -23.56950163282692,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -417,8 +417,8 @@
         "total_votes": 6127,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 471,
-        "margin_pct": 7.68728578423372,
+        "margin": -471,
+        "margin_pct": -7.68728578423372,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -431,8 +431,8 @@
         "total_votes": 6182,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 349,
-        "margin_pct": 5.645422193464898,
+        "margin": -349,
+        "margin_pct": -5.645422193464898,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -445,8 +445,8 @@
         "total_votes": 1757,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 660,
-        "margin_pct": 37.564029595902106,
+        "margin": -660,
+        "margin_pct": -37.564029595902106,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -501,8 +501,8 @@
         "total_votes": 6374,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 302,
-        "margin_pct": 4.737998117351742,
+        "margin": -302,
+        "margin_pct": -4.737998117351742,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -529,8 +529,8 @@
         "total_votes": 4664,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 313,
-        "margin_pct": 6.710977701543739,
+        "margin": -313,
+        "margin_pct": -6.710977701543739,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -571,8 +571,8 @@
         "total_votes": 1790,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 908,
-        "margin_pct": 50.726256983240226,
+        "margin": -908,
+        "margin_pct": -50.726256983240226,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -585,8 +585,8 @@
         "total_votes": 7745,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 1180,
-        "margin_pct": 15.235635894125243,
+        "margin": -1180,
+        "margin_pct": -15.235635894125243,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -697,8 +697,8 @@
         "total_votes": 4857,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 550,
-        "margin_pct": 11.323862466543133,
+        "margin": -550,
+        "margin_pct": -11.323862466543133,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -711,8 +711,8 @@
         "total_votes": 2624,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 882,
-        "margin_pct": 33.61280487804878,
+        "margin": -882,
+        "margin_pct": -33.61280487804878,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -767,8 +767,8 @@
         "total_votes": 5470,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 287,
-        "margin_pct": 5.246800731261426,
+        "margin": -287,
+        "margin_pct": -5.246800731261426,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -795,8 +795,8 @@
         "total_votes": 5136,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 1531,
-        "margin_pct": 29.80919003115265,
+        "margin": -1531,
+        "margin_pct": -29.80919003115265,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -907,8 +907,8 @@
         "total_votes": 7119,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 2587,
-        "margin_pct": 36.3393735075151,
+        "margin": -2587,
+        "margin_pct": -36.3393735075151,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -921,8 +921,8 @@
         "total_votes": 6755,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 1550,
-        "margin_pct": 22.945965951147297,
+        "margin": -1550,
+        "margin_pct": -22.945965951147297,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -935,8 +935,8 @@
         "total_votes": 4932,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 3446,
-        "margin_pct": 69.87023519870236,
+        "margin": -3446,
+        "margin_pct": -69.87023519870236,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -949,8 +949,8 @@
         "total_votes": 5347,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 690,
-        "margin_pct": 12.904432391995513,
+        "margin": -690,
+        "margin_pct": -12.904432391995513,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -963,8 +963,8 @@
         "total_votes": 5029,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 3205,
-        "margin_pct": 63.73036388944124,
+        "margin": -3205,
+        "margin_pct": -63.73036388944124,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -977,8 +977,8 @@
         "total_votes": 7380,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 3395,
-        "margin_pct": 46.00271002710027,
+        "margin": -3395,
+        "margin_pct": -46.00271002710027,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -991,8 +991,8 @@
         "total_votes": 5134,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 787,
-        "margin_pct": 15.329178028827425,
+        "margin": -787,
+        "margin_pct": -15.329178028827425,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -1005,8 +1005,8 @@
         "total_votes": 6583,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 1958,
-        "margin_pct": 29.743278140665353,
+        "margin": -1958,
+        "margin_pct": -29.743278140665353,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -1061,8 +1061,8 @@
         "total_votes": 6883,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 454,
-        "margin_pct": 6.5959610634897565,
+        "margin": -454,
+        "margin_pct": -6.5959610634897565,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -1117,8 +1117,8 @@
         "total_votes": 6018,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 1050,
-        "margin_pct": 17.44765702891326,
+        "margin": -1050,
+        "margin_pct": -17.44765702891326,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -1145,8 +1145,8 @@
         "total_votes": 4621,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 1168,
-        "margin_pct": 25.275914304263146,
+        "margin": -1168,
+        "margin_pct": -25.275914304263146,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -1271,8 +1271,8 @@
         "total_votes": 4606,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 133,
-        "margin_pct": 2.8875379939209727,
+        "margin": -133,
+        "margin_pct": -2.8875379939209727,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -1313,8 +1313,8 @@
         "total_votes": 5551,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 1052,
-        "margin_pct": 18.951540263015673,
+        "margin": -1052,
+        "margin_pct": -18.951540263015673,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -1369,8 +1369,8 @@
         "total_votes": 2864,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 636,
-        "margin_pct": 22.206703910614525,
+        "margin": -636,
+        "margin_pct": -22.206703910614525,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -1439,8 +1439,8 @@
         "total_votes": 5163,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 1317,
-        "margin_pct": 25.508425334108075,
+        "margin": -1317,
+        "margin_pct": -25.508425334108075,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -1537,8 +1537,8 @@
         "total_votes": 5685,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 2666,
-        "margin_pct": 46.89533861037819,
+        "margin": -2666,
+        "margin_pct": -46.89533861037819,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1663,8 +1663,8 @@
         "total_votes": 2847,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 1636,
-        "margin_pct": 57.463997190024585,
+        "margin": -1636,
+        "margin_pct": -57.463997190024585,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"

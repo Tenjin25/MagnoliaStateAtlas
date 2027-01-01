@@ -25,8 +25,8 @@
         "total_votes": 221492,
         "dem_candidate": "Larry Bradford",
         "rep_candidate": "Shad White",
-        "margin": 46814,
-        "margin_pct": 21.13575208133928,
+        "margin": -46814,
+        "margin_pct": -21.13575208133928,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"

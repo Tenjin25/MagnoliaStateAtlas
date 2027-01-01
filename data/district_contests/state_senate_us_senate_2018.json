@@ -151,8 +151,8 @@
         "total_votes": 14122,
         "dem_candidate": "David Baria",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 1631,
-        "margin_pct": 11.549355615351933,
+        "margin": -1631,
+        "margin_pct": -11.549355615351933,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -165,8 +165,8 @@
         "total_votes": 17736,
         "dem_candidate": "David Baria",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 5576,
-        "margin_pct": 31.438881371222372,
+        "margin": -5576,
+        "margin_pct": -31.438881371222372,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -179,8 +179,8 @@
         "total_votes": 16575,
         "dem_candidate": "David Baria",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 4579,
-        "margin_pct": 27.625942684766216,
+        "margin": -4579,
+        "margin_pct": -27.625942684766216,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -221,8 +221,8 @@
         "total_votes": 17948,
         "dem_candidate": "David Baria",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 5167,
-        "margin_pct": 28.788722977490526,
+        "margin": -5167,
+        "margin_pct": -28.788722977490526,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -291,8 +291,8 @@
         "total_votes": 17719,
         "dem_candidate": "David Baria",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 4608,
-        "margin_pct": 26.005982278909645,
+        "margin": -4608,
+        "margin_pct": -26.005982278909645,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -305,8 +305,8 @@
         "total_votes": 16385,
         "dem_candidate": "David Baria",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 2275,
-        "margin_pct": 13.884650595056454,
+        "margin": -2275,
+        "margin_pct": -13.884650595056454,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -333,8 +333,8 @@
         "total_votes": 18240,
         "dem_candidate": "David Baria",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 2649,
-        "margin_pct": 14.523026315789473,
+        "margin": -2649,
+        "margin_pct": -14.523026315789473,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -361,8 +361,8 @@
         "total_votes": 21546,
         "dem_candidate": "David Baria",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 8335,
-        "margin_pct": 38.68467464958693,
+        "margin": -8335,
+        "margin_pct": -38.68467464958693,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -375,8 +375,8 @@
         "total_votes": 20723,
         "dem_candidate": "David Baria",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 7984,
-        "margin_pct": 38.52724026444048,
+        "margin": -7984,
+        "margin_pct": -38.52724026444048,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -389,8 +389,8 @@
         "total_votes": 16686,
         "dem_candidate": "David Baria",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 11698,
-        "margin_pct": 70.10667625554356,
+        "margin": -11698,
+        "margin_pct": -70.10667625554356,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -403,8 +403,8 @@
         "total_votes": 18063,
         "dem_candidate": "David Baria",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 4717,
-        "margin_pct": 26.114156009522226,
+        "margin": -4717,
+        "margin_pct": -26.114156009522226,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -445,8 +445,8 @@
         "total_votes": 17302,
         "dem_candidate": "David Baria",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 4079,
-        "margin_pct": 23.575309212807767,
+        "margin": -4079,
+        "margin_pct": -23.575309212807767,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -473,8 +473,8 @@
         "total_votes": 18296,
         "dem_candidate": "David Baria",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 2908,
-        "margin_pct": 15.894184521206823,
+        "margin": -2908,
+        "margin_pct": -15.894184521206823,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -515,8 +515,8 @@
         "total_votes": 22282,
         "dem_candidate": "David Baria",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 4431,
-        "margin_pct": 19.886006642132664,
+        "margin": -4431,
+        "margin_pct": -19.886006642132664,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -529,8 +529,8 @@
         "total_votes": 20212,
         "dem_candidate": "David Baria",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 3898,
-        "margin_pct": 19.285572926974076,
+        "margin": -3898,
+        "margin_pct": -19.285572926974076,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"

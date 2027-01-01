@@ -137,8 +137,8 @@
         "total_votes": 7408,
         "dem_candidate": "Addie Lee Green",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 1333,
-        "margin_pct": 17.994060475161987,
+        "margin": -1333,
+        "margin_pct": -17.994060475161987,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -151,8 +151,8 @@
         "total_votes": 10122,
         "dem_candidate": "Addie Lee Green",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 2216,
-        "margin_pct": 21.892906540209445,
+        "margin": -2216,
+        "margin_pct": -21.892906540209445,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -165,8 +165,8 @@
         "total_votes": 12395,
         "dem_candidate": "Addie Lee Green",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 2428,
-        "margin_pct": 19.588543767648243,
+        "margin": -2428,
+        "margin_pct": -19.588543767648243,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -207,8 +207,8 @@
         "total_votes": 12678,
         "dem_candidate": "Addie Lee Green",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 3460,
-        "margin_pct": 27.291370878687488,
+        "margin": -3460,
+        "margin_pct": -27.291370878687488,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -277,8 +277,8 @@
         "total_votes": 7628,
         "dem_candidate": "Addie Lee Green",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 61,
-        "margin_pct": 0.7996853696906135,
+        "margin": -61,
+        "margin_pct": -0.7996853696906135,
         "winner": "DEM",
         "competitiveness": {
           "color": "#c7ddf0"
@@ -291,8 +291,8 @@
         "total_votes": 6263,
         "dem_candidate": "Addie Lee Green",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 89,
-        "margin_pct": 1.421044228005748,
+        "margin": -89,
+        "margin_pct": -1.421044228005748,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -347,8 +347,8 @@
         "total_votes": 12646,
         "dem_candidate": "Addie Lee Green",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 4363,
-        "margin_pct": 34.501027993041276,
+        "margin": -4363,
+        "margin_pct": -34.501027993041276,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -361,8 +361,8 @@
         "total_votes": 15874,
         "dem_candidate": "Addie Lee Green",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 2990,
-        "margin_pct": 18.83583217840494,
+        "margin": -2990,
+        "margin_pct": -18.83583217840494,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -375,8 +375,8 @@
         "total_votes": 11681,
         "dem_candidate": "Addie Lee Green",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 6180,
-        "margin_pct": 52.906429244071575,
+        "margin": -6180,
+        "margin_pct": -52.906429244071575,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -431,8 +431,8 @@
         "total_votes": 8540,
         "dem_candidate": "Addie Lee Green",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 705,
-        "margin_pct": 8.255269320843091,
+        "margin": -705,
+        "margin_pct": -8.255269320843091,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -459,8 +459,8 @@
         "total_votes": 12971,
         "dem_candidate": "Addie Lee Green",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 185,
-        "margin_pct": 1.4262585768252254,
+        "margin": -185,
+        "margin_pct": -1.4262585768252254,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -501,8 +501,8 @@
         "total_votes": 13012,
         "dem_candidate": "Addie Lee Green",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 1069,
-        "margin_pct": 8.215493390716262,
+        "margin": -1069,
+        "margin_pct": -8.215493390716262,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -515,8 +515,8 @@
         "total_votes": 9428,
         "dem_candidate": "Addie Lee Green",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 174,
-        "margin_pct": 1.845566397963513,
+        "margin": -174,
+        "margin_pct": -1.845566397963513,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"

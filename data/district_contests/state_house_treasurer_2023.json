@@ -67,8 +67,8 @@
         "total_votes": 6294,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 1274,
-        "margin_pct": 20.241499841118525,
+        "margin": -1274,
+        "margin_pct": -20.241499841118525,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -123,8 +123,8 @@
         "total_votes": 6376,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 1550,
-        "margin_pct": 24.3099121706399,
+        "margin": -1550,
+        "margin_pct": -24.3099121706399,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -151,8 +151,8 @@
         "total_votes": 7999,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 941,
-        "margin_pct": 11.763970496312039,
+        "margin": -941,
+        "margin_pct": -11.763970496312039,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -221,8 +221,8 @@
         "total_votes": 5994,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 1676,
-        "margin_pct": 27.961294627961298,
+        "margin": -1676,
+        "margin_pct": -27.961294627961298,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -361,8 +361,8 @@
         "total_votes": 4649,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 1911,
-        "margin_pct": 41.10561411056141,
+        "margin": -1911,
+        "margin_pct": -41.10561411056141,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -375,8 +375,8 @@
         "total_votes": 7059,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 2117,
-        "margin_pct": 29.990083581243805,
+        "margin": -2117,
+        "margin_pct": -29.990083581243805,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -403,8 +403,8 @@
         "total_votes": 6251,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 2351,
-        "margin_pct": 37.609982402815554,
+        "margin": -2351,
+        "margin_pct": -37.609982402815554,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -417,8 +417,8 @@
         "total_votes": 7441,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 1347,
-        "margin_pct": 18.10240559064642,
+        "margin": -1347,
+        "margin_pct": -18.10240559064642,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -431,8 +431,8 @@
         "total_votes": 6611,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 2247,
-        "margin_pct": 33.9888065345636,
+        "margin": -2247,
+        "margin_pct": -33.9888065345636,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -445,8 +445,8 @@
         "total_votes": 6270,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 2990,
-        "margin_pct": 47.687400318979265,
+        "margin": -2990,
+        "margin_pct": -47.687400318979265,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -501,8 +501,8 @@
         "total_votes": 9147,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 2171,
-        "margin_pct": 23.734557778506616,
+        "margin": -2171,
+        "margin_pct": -23.734557778506616,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -529,8 +529,8 @@
         "total_votes": 7644,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 1584,
-        "margin_pct": 20.722135007849293,
+        "margin": -1584,
+        "margin_pct": -20.722135007849293,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -557,8 +557,8 @@
         "total_votes": 2832,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 612,
-        "margin_pct": 21.610169491525426,
+        "margin": -612,
+        "margin_pct": -21.610169491525426,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -571,8 +571,8 @@
         "total_votes": 5096,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 1922,
-        "margin_pct": 37.71585557299843,
+        "margin": -1922,
+        "margin_pct": -37.71585557299843,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -585,8 +585,8 @@
         "total_votes": 8395,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 2517,
-        "margin_pct": 29.982132221560455,
+        "margin": -2517,
+        "margin_pct": -29.982132221560455,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -627,8 +627,8 @@
         "total_votes": 7218,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 126,
-        "margin_pct": 1.7456359102244388,
+        "margin": -126,
+        "margin_pct": -1.7456359102244388,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -655,8 +655,8 @@
         "total_votes": 6896,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 2990,
-        "margin_pct": 43.3584686774942,
+        "margin": -2990,
+        "margin_pct": -43.3584686774942,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -683,8 +683,8 @@
         "total_votes": 4373,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 2035,
-        "margin_pct": 46.53555911273725,
+        "margin": -2035,
+        "margin_pct": -46.53555911273725,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -697,8 +697,8 @@
         "total_votes": 6161,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 2279,
-        "margin_pct": 36.990748255153385,
+        "margin": -2279,
+        "margin_pct": -36.990748255153385,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -711,8 +711,8 @@
         "total_votes": 7691,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 3903,
-        "margin_pct": 50.747627096606415,
+        "margin": -3903,
+        "margin_pct": -50.747627096606415,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -767,8 +767,8 @@
         "total_votes": 6309,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 1697,
-        "margin_pct": 26.898082104929465,
+        "margin": -1697,
+        "margin_pct": -26.898082104929465,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -795,8 +795,8 @@
         "total_votes": 7373,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 3215,
-        "margin_pct": 43.60504543605045,
+        "margin": -3215,
+        "margin_pct": -43.60504543605045,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -879,8 +879,8 @@
         "total_votes": 8892,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 1344,
-        "margin_pct": 15.114709851551957,
+        "margin": -1344,
+        "margin_pct": -15.114709851551957,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -907,8 +907,8 @@
         "total_votes": 7003,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 4669,
-        "margin_pct": 66.67142653148652,
+        "margin": -4669,
+        "margin_pct": -66.67142653148652,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -921,8 +921,8 @@
         "total_votes": 8063,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 2837,
-        "margin_pct": 35.1854148579933,
+        "margin": -2837,
+        "margin_pct": -35.1854148579933,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -935,8 +935,8 @@
         "total_votes": 6485,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 4287,
-        "margin_pct": 66.10639938319198,
+        "margin": -4287,
+        "margin_pct": -66.10639938319198,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -949,8 +949,8 @@
         "total_votes": 5034,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 1384,
-        "margin_pct": 27.49304727850616,
+        "margin": -1384,
+        "margin_pct": -27.49304727850616,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -963,8 +963,8 @@
         "total_votes": 5084,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 4254,
-        "margin_pct": 83.67427222659323,
+        "margin": -4254,
+        "margin_pct": -83.67427222659323,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -977,8 +977,8 @@
         "total_votes": 7018,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 4728,
-        "margin_pct": 67.36962097463665,
+        "margin": -4728,
+        "margin_pct": -67.36962097463665,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -991,8 +991,8 @@
         "total_votes": 5804,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 3424,
-        "margin_pct": 58.99379738111647,
+        "margin": -3424,
+        "margin_pct": -58.99379738111647,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1005,8 +1005,8 @@
         "total_votes": 6973,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 3555,
-        "margin_pct": 50.9823605334863,
+        "margin": -3555,
+        "margin_pct": -50.9823605334863,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1061,8 +1061,8 @@
         "total_votes": 7338,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 2148,
-        "margin_pct": 29.27228127555192,
+        "margin": -2148,
+        "margin_pct": -29.27228127555192,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -1117,8 +1117,8 @@
         "total_votes": 6290,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 2154,
-        "margin_pct": 34.24483306836248,
+        "margin": -2154,
+        "margin_pct": -34.24483306836248,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -1145,8 +1145,8 @@
         "total_votes": 3660,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 2014,
-        "margin_pct": 55.02732240437158,
+        "margin": -2014,
+        "margin_pct": -55.02732240437158,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1187,8 +1187,8 @@
         "total_votes": 8160,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 2248,
-        "margin_pct": 27.54901960784314,
+        "margin": -2248,
+        "margin_pct": -27.54901960784314,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -1271,8 +1271,8 @@
         "total_votes": 8448,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 1046,
-        "margin_pct": 12.381628787878787,
+        "margin": -1046,
+        "margin_pct": -12.381628787878787,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -1313,8 +1313,8 @@
         "total_votes": 6961,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 3123,
-        "margin_pct": 44.864243643154715,
+        "margin": -3123,
+        "margin_pct": -44.864243643154715,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1341,8 +1341,8 @@
         "total_votes": 9174,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 562,
-        "margin_pct": 6.126008284281665,
+        "margin": -562,
+        "margin_pct": -6.126008284281665,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -1369,8 +1369,8 @@
         "total_votes": 6825,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 1951,
-        "margin_pct": 28.586080586080588,
+        "margin": -1951,
+        "margin_pct": -28.586080586080588,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -1439,8 +1439,8 @@
         "total_votes": 5178,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 2744,
-        "margin_pct": 52.9934337582078,
+        "margin": -2744,
+        "margin_pct": -52.9934337582078,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1537,8 +1537,8 @@
         "total_votes": 4540,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 1970,
-        "margin_pct": 43.392070484581495,
+        "margin": -1970,
+        "margin_pct": -43.392070484581495,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1663,8 +1663,8 @@
         "total_votes": 3922,
         "dem_candidate": "Addie L. Green",
         "rep_candidate": "David McRae",
-        "margin": 2360,
-        "margin_pct": 60.173380928097906,
+        "margin": -2360,
+        "margin_pct": -60.173380928097906,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"

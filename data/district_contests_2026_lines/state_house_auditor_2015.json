@@ -67,8 +67,8 @@
         "total_votes": 2537,
         "dem_candidate": "Jocelyn Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 402,
-        "margin_pct": 15.845486795427671,
+        "margin": -402,
+        "margin_pct": -15.845486795427671,
         "winner": "REP",
         "competitiveness": {
           "color": "#e93a2d"
@@ -95,8 +95,8 @@
         "total_votes": 4930,
         "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 665,
-        "margin_pct": 13.488843813387424,
+        "margin": -665,
+        "margin_pct": -13.488843813387424,
         "winner": "REP",
         "competitiveness": {
           "color": "#e93a2d"
@@ -123,8 +123,8 @@
         "total_votes": 3291,
         "dem_candidate": "Jocelyn Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 974,
-        "margin_pct": 29.59586751747189,
+        "margin": -974,
+        "margin_pct": -29.59586751747189,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -137,8 +137,8 @@
         "total_votes": 1787,
         "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 530,
-        "margin_pct": 29.65864577504197,
+        "margin": -530,
+        "margin_pct": -29.65864577504197,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -193,8 +193,8 @@
         "total_votes": 4294,
         "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 99,
-        "margin_pct": 2.305542617605962,
+        "margin": -99,
+        "margin_pct": -2.305542617605962,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -305,8 +305,8 @@
         "total_votes": 4371,
         "dem_candidate": "Jocelyn \"Joce\" Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 176,
-        "margin_pct": 4.026538549531,
+        "margin": -176,
+        "margin_pct": -4.026538549531,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -375,8 +375,8 @@
         "total_votes": 5264,
         "dem_candidate": "Jocelyn \"Joce\" Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 103,
-        "margin_pct": 1.9566869300911856,
+        "margin": -103,
+        "margin_pct": -1.9566869300911856,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -389,8 +389,8 @@
         "total_votes": 3024,
         "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 168,
-        "margin_pct": 5.555555555555555,
+        "margin": -168,
+        "margin_pct": -5.555555555555555,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -445,8 +445,8 @@
         "total_votes": 8673,
         "dem_candidate": "Jocelyn \"Joce\" Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 681,
-        "margin_pct": 7.851954341058458,
+        "margin": -681,
+        "margin_pct": -7.851954341058458,
         "winner": "REP",
         "competitiveness": {
           "color": "#f7634b"
@@ -473,8 +473,8 @@
         "total_votes": 2743,
         "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 237,
-        "margin_pct": 8.640174990885892,
+        "margin": -237,
+        "margin_pct": -8.640174990885892,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -501,8 +501,8 @@
         "total_votes": 3209,
         "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 1167,
-        "margin_pct": 36.36646930507946,
+        "margin": -1167,
+        "margin_pct": -36.36646930507946,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -585,8 +585,8 @@
         "total_votes": 2520,
         "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 33,
-        "margin_pct": 1.3095238095238095,
+        "margin": -33,
+        "margin_pct": -1.3095238095238095,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -599,8 +599,8 @@
         "total_votes": 6556,
         "dem_candidate": "Stacey E. Pickering",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 65,
-        "margin_pct": 0.9914582062233069,
+        "margin": -65,
+        "margin_pct": -0.9914582062233069,
         "winner": "DEM",
         "competitiveness": {
           "color": "#c7ddf0"
@@ -613,8 +613,8 @@
         "total_votes": 3790,
         "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 801,
-        "margin_pct": 21.13456464379947,
+        "margin": -801,
+        "margin_pct": -21.13456464379947,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -627,8 +627,8 @@
         "total_votes": 3433,
         "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 139,
-        "margin_pct": 4.04893678997961,
+        "margin": -139,
+        "margin_pct": -4.04893678997961,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -641,8 +641,8 @@
         "total_votes": 1675,
         "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 598,
-        "margin_pct": 35.701492537313435,
+        "margin": -598,
+        "margin_pct": -35.701492537313435,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -697,8 +697,8 @@
         "total_votes": 3880,
         "dem_candidate": "Jocelyn \"Joce\" Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 196,
-        "margin_pct": 5.051546391752577,
+        "margin": -196,
+        "margin_pct": -5.051546391752577,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -725,8 +725,8 @@
         "total_votes": 4137,
         "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 966,
-        "margin_pct": 23.3502538071066,
+        "margin": -966,
+        "margin_pct": -23.3502538071066,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -837,8 +837,8 @@
         "total_votes": 5300,
         "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 2368,
-        "margin_pct": 44.67924528301887,
+        "margin": -2368,
+        "margin_pct": -44.67924528301887,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -851,8 +851,8 @@
         "total_votes": 6669,
         "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 598,
-        "margin_pct": 8.966861598440545,
+        "margin": -598,
+        "margin_pct": -8.966861598440545,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -865,8 +865,8 @@
         "total_votes": 5993,
         "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 4079,
-        "margin_pct": 68.0627398631737,
+        "margin": -4079,
+        "margin_pct": -68.0627398631737,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -893,8 +893,8 @@
         "total_votes": 4454,
         "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 2934,
-        "margin_pct": 65.87337224966322,
+        "margin": -2934,
+        "margin_pct": -65.87337224966322,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -907,8 +907,8 @@
         "total_votes": 5754,
         "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 2765,
-        "margin_pct": 48.05352798053528,
+        "margin": -2765,
+        "margin_pct": -48.05352798053528,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -921,8 +921,8 @@
         "total_votes": 4654,
         "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 1445,
-        "margin_pct": 31.048560378169316,
+        "margin": -1445,
+        "margin_pct": -31.048560378169316,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -935,8 +935,8 @@
         "total_votes": 4823,
         "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 1676,
-        "margin_pct": 34.75015550487249,
+        "margin": -1676,
+        "margin_pct": -34.75015550487249,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -1047,8 +1047,8 @@
         "total_votes": 5279,
         "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 882,
-        "margin_pct": 16.7077097935215,
+        "margin": -882,
+        "margin_pct": -16.7077097935215,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -1187,8 +1187,8 @@
         "total_votes": 8038,
         "dem_candidate": "Jocelyn \"Joce\" Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 1407,
-        "margin_pct": 17.504354316994277,
+        "margin": -1407,
+        "margin_pct": -17.504354316994277,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -1243,8 +1243,8 @@
         "total_votes": 4705,
         "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 1979,
-        "margin_pct": 42.06163655685441,
+        "margin": -1979,
+        "margin_pct": -42.06163655685441,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1271,8 +1271,8 @@
         "total_votes": 4811,
         "dem_candidate": "Stacey E. Pickering",
         "rep_candidate": "Joceyln Pepper Pritchett",
-        "margin": 24,
-        "margin_pct": 0.4988567865308668,
+        "margin": -24,
+        "margin_pct": -0.4988567865308668,
         "winner": "DEM",
         "competitiveness": {
           "color": "#c7ddf0"
@@ -1369,8 +1369,8 @@
         "total_votes": 2592,
         "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 525,
-        "margin_pct": 20.25462962962963,
+        "margin": -525,
+        "margin_pct": -20.25462962962963,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -1397,8 +1397,8 @@
         "total_votes": 4515,
         "dem_candidate": "Stacey E. Pickering",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 1241,
-        "margin_pct": 27.486157253599114,
+        "margin": -1241,
+        "margin_pct": -27.486157253599114,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -1453,8 +1453,8 @@
         "total_votes": 2196,
         "dem_candidate": "J Pepper Pritchett",
         "rep_candidate": "Stacey Pickering",
-        "margin": 803,
-        "margin_pct": 36.56648451730419,
+        "margin": -803,
+        "margin_pct": -36.56648451730419,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -1579,8 +1579,8 @@
         "total_votes": 2419,
         "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 1039,
-        "margin_pct": 42.95163290615957,
+        "margin": -1039,
+        "margin_pct": -42.95163290615957,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"

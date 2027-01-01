@@ -53,8 +53,8 @@
         "total_votes": 3014,
         "dem_candidate": "Travis W. Childers",
         "rep_candidate": "Thad Cochran",
-        "margin": 36,
-        "margin_pct": 1.1944260119442602,
+        "margin": -36,
+        "margin_pct": -1.1944260119442602,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -81,8 +81,8 @@
         "total_votes": 4810,
         "dem_candidate": "Travis W. Childers",
         "rep_candidate": "Thad Cochran",
-        "margin": 869,
-        "margin_pct": 18.06652806652807,
+        "margin": -869,
+        "margin_pct": -18.06652806652807,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -137,8 +137,8 @@
         "total_votes": 3471,
         "dem_candidate": "Travis W. Childers",
         "rep_candidate": "Thad Cochran",
-        "margin": 683,
-        "margin_pct": 19.67732641889945,
+        "margin": -683,
+        "margin_pct": -19.67732641889945,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -151,8 +151,8 @@
         "total_votes": 7308,
         "dem_candidate": "Travis W. Childers",
         "rep_candidate": "Thad Cochran",
-        "margin": 436,
-        "margin_pct": 5.966064586754242,
+        "margin": -436,
+        "margin_pct": -5.966064586754242,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -249,8 +249,8 @@
         "total_votes": 7310,
         "dem_candidate": "Travis W. Childers",
         "rep_candidate": "Thad Cochran",
-        "margin": 403,
-        "margin_pct": 5.512995896032832,
+        "margin": -403,
+        "margin_pct": -5.512995896032832,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -319,8 +319,8 @@
         "total_votes": 633,
         "dem_candidate": "Travis W. Childers",
         "rep_candidate": "Thad Cochran",
-        "margin": 46,
-        "margin_pct": 7.266982622432859,
+        "margin": -46,
+        "margin_pct": -7.266982622432859,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -375,8 +375,8 @@
         "total_votes": 8928,
         "dem_candidate": "Travis W. Childers",
         "rep_candidate": "Thad Cochran",
-        "margin": 490,
-        "margin_pct": 5.488351254480286,
+        "margin": -490,
+        "margin_pct": -5.488351254480286,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -445,8 +445,8 @@
         "total_votes": 7589,
         "dem_candidate": "Travis W. Childers",
         "rep_candidate": "Thad Cochran",
-        "margin": 202,
-        "margin_pct": 2.6617472657794177,
+        "margin": -202,
+        "margin_pct": -2.6617472657794177,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"

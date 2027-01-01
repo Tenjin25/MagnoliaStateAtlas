@@ -25,8 +25,8 @@
         "total_votes": 236442,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": 30788,
-        "margin_pct": 13.021375220984426,
+        "margin": -30788,
+        "margin_pct": -13.021375220984426,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"

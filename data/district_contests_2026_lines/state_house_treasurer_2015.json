@@ -865,8 +865,8 @@
         "total_votes": 4724,
         "dem_candidate": "Viola V McFarland",
         "rep_candidate": "Lynn Fitch",
-        "margin": 478,
-        "margin_pct": 10.118543607112617,
+        "margin": -478,
+        "margin_pct": -10.118543607112617,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -893,8 +893,8 @@
         "total_votes": 3603,
         "dem_candidate": "Viola V McFarland",
         "rep_candidate": "Lynn Fitch",
-        "margin": 341,
-        "margin_pct": 9.464335276158756,
+        "margin": -341,
+        "margin_pct": -9.464335276158756,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"

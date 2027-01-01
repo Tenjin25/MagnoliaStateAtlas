@@ -25,8 +25,8 @@
         "total_votes": 284993,
         "dem_candidate": "Ty Pinkins",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 46987,
-        "margin_pct": 16.487071612285213,
+        "margin": -46987,
+        "margin_pct": -16.487071612285213,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"

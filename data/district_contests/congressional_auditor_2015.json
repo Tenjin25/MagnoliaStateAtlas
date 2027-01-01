@@ -25,8 +25,8 @@
         "total_votes": 152396,
         "dem_candidate": "Jocelyn 'Joce' Pepper Pritchett",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 9893,
-        "margin_pct": 6.491640200530198,
+        "margin": -9893,
+        "margin_pct": -6.491640200530198,
         "winner": "REP",
         "competitiveness": {
           "color": "#f7634b"

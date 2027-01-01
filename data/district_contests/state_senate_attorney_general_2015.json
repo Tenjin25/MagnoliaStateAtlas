@@ -25,8 +25,8 @@
         "total_votes": 10740,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 820,
-        "margin_pct": 7.635009310986965,
+        "margin": -820,
+        "margin_pct": -7.635009310986965,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -39,8 +39,8 @@
         "total_votes": 13660,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 410,
-        "margin_pct": 3.001464128843338,
+        "margin": -410,
+        "margin_pct": -3.001464128843338,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -53,8 +53,8 @@
         "total_votes": 11795,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 193,
-        "margin_pct": 1.636286562102586,
+        "margin": -193,
+        "margin_pct": -1.636286562102586,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -81,8 +81,8 @@
         "total_votes": 10262,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 2848,
-        "margin_pct": 27.752874683297602,
+        "margin": -2848,
+        "margin_pct": -27.752874683297602,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -95,8 +95,8 @@
         "total_votes": 8958,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 1338,
-        "margin_pct": 14.936369725385132,
+        "margin": -1338,
+        "margin_pct": -14.936369725385132,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -109,8 +109,8 @@
         "total_votes": 6788,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 158,
-        "margin_pct": 2.327637006482027,
+        "margin": -158,
+        "margin_pct": -2.327637006482027,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -123,8 +123,8 @@
         "total_votes": 10536,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 958,
-        "margin_pct": 9.092634776006074,
+        "margin": -958,
+        "margin_pct": -9.092634776006074,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -137,8 +137,8 @@
         "total_votes": 7572,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 3188,
-        "margin_pct": 42.102482831484416,
+        "margin": -3188,
+        "margin_pct": -42.102482831484416,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -151,8 +151,8 @@
         "total_votes": 10374,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 5154,
-        "margin_pct": 49.6818970503181,
+        "margin": -5154,
+        "margin_pct": -49.6818970503181,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -165,8 +165,8 @@
         "total_votes": 12730,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 6638,
-        "margin_pct": 52.14454045561665,
+        "margin": -6638,
+        "margin_pct": -52.14454045561665,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -179,8 +179,8 @@
         "total_votes": 9566,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 658,
-        "margin_pct": 6.878528120426511,
+        "margin": -658,
+        "margin_pct": -6.878528120426511,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -193,8 +193,8 @@
         "total_votes": 13856,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 538,
-        "margin_pct": 3.882794457274827,
+        "margin": -538,
+        "margin_pct": -3.882794457274827,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -207,8 +207,8 @@
         "total_votes": 12886,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 6668,
-        "margin_pct": 51.74608101815924,
+        "margin": -6668,
+        "margin_pct": -51.74608101815924,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -277,8 +277,8 @@
         "total_votes": 7699,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 2267,
-        "margin_pct": 29.445382517210028,
+        "margin": -2267,
+        "margin_pct": -29.445382517210028,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -291,8 +291,8 @@
         "total_votes": 6407,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 1979,
-        "margin_pct": 30.888091150304355,
+        "margin": -1979,
+        "margin_pct": -30.888091150304355,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -305,8 +305,8 @@
         "total_votes": 11734,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 1192,
-        "margin_pct": 10.158513720811317,
+        "margin": -1192,
+        "margin_pct": -10.158513720811317,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -319,8 +319,8 @@
         "total_votes": 11143,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 3747,
-        "margin_pct": 33.62649196805169,
+        "margin": -3747,
+        "margin_pct": -33.62649196805169,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -347,8 +347,8 @@
         "total_votes": 12893,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 7745,
-        "margin_pct": 60.07135655006592,
+        "margin": -7745,
+        "margin_pct": -60.07135655006592,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -361,8 +361,8 @@
         "total_votes": 16105,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 7451,
-        "margin_pct": 46.26513505122632,
+        "margin": -7451,
+        "margin_pct": -46.26513505122632,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -375,8 +375,8 @@
         "total_votes": 11874,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 8912,
-        "margin_pct": 75.05474145191174,
+        "margin": -8912,
+        "margin_pct": -75.05474145191174,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -389,8 +389,8 @@
         "total_votes": 13072,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 4186,
-        "margin_pct": 32.02264381884945,
+        "margin": -4186,
+        "margin_pct": -32.02264381884945,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -431,8 +431,8 @@
         "total_votes": 8688,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 3286,
-        "margin_pct": 37.82228360957643,
+        "margin": -3286,
+        "margin_pct": -37.82228360957643,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -459,8 +459,8 @@
         "total_votes": 13009,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 3873,
-        "margin_pct": 29.77169651779537,
+        "margin": -3873,
+        "margin_pct": -29.77169651779537,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -473,8 +473,8 @@
         "total_votes": 12997,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 1695,
-        "margin_pct": 13.041471108717396,
+        "margin": -1695,
+        "margin_pct": -13.041471108717396,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -501,8 +501,8 @@
         "total_votes": 13141,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 5759,
-        "margin_pct": 43.82467087740659,
+        "margin": -5759,
+        "margin_pct": -43.82467087740659,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -515,8 +515,8 @@
         "total_votes": 9450,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 2960,
-        "margin_pct": 31.322751322751323,
+        "margin": -2960,
+        "margin_pct": -31.322751322751323,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -543,8 +543,8 @@
         "total_votes": 1089,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 117,
-        "margin_pct": 10.743801652892563,
+        "margin": -117,
+        "margin_pct": -10.743801652892563,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -655,8 +655,8 @@
         "total_votes": 6849,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 835,
-        "margin_pct": 12.191560811797343,
+        "margin": -835,
+        "margin_pct": -12.191560811797343,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -669,8 +669,8 @@
         "total_votes": 7285,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 321,
-        "margin_pct": 4.406314344543583,
+        "margin": -321,
+        "margin_pct": -4.406314344543583,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -697,8 +697,8 @@
         "total_votes": 3872,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 224,
-        "margin_pct": 5.785123966942149,
+        "margin": -224,
+        "margin_pct": -5.785123966942149,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"

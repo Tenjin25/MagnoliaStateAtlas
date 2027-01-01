@@ -151,8 +151,8 @@
         "total_votes": 19090,
         "dem_candidate": "Albert N. Gore Jr.",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 5669,
-        "margin_pct": 29.696176008381354,
+        "margin": -5669,
+        "margin_pct": -29.696176008381354,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -165,8 +165,8 @@
         "total_votes": 19583,
         "dem_candidate": "Albert N. Gore Jr.",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 5447,
-        "margin_pct": 27.814941530919672,
+        "margin": -5447,
+        "margin_pct": -27.814941530919672,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -179,8 +179,8 @@
         "total_votes": 20938,
         "dem_candidate": "Albert N. Gore Jr.",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 5671,
-        "margin_pct": 27.084726334893496,
+        "margin": -5671,
+        "margin_pct": -27.084726334893496,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -221,8 +221,8 @@
         "total_votes": 21833,
         "dem_candidate": "Albert N. Gore Jr.",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 5778,
-        "margin_pct": 26.464526175972154,
+        "margin": -5778,
+        "margin_pct": -26.464526175972154,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -291,8 +291,8 @@
         "total_votes": 16300,
         "dem_candidate": "Albert N. Gore Jr.",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 5948,
-        "margin_pct": 36.490797546012274,
+        "margin": -5948,
+        "margin_pct": -36.490797546012274,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -333,8 +333,8 @@
         "total_votes": 21342,
         "dem_candidate": "Albert N. Gore Jr.",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 2616,
-        "margin_pct": 12.257520382344673,
+        "margin": -2616,
+        "margin_pct": -12.257520382344673,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -361,8 +361,8 @@
         "total_votes": 23546,
         "dem_candidate": "Albert N. Gore Jr.",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 12644,
-        "margin_pct": 53.6991421048161,
+        "margin": -12644,
+        "margin_pct": -53.6991421048161,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -375,8 +375,8 @@
         "total_votes": 24144,
         "dem_candidate": "Albert N. Gore Jr.",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 8348,
-        "margin_pct": 34.57587806494367,
+        "margin": -8348,
+        "margin_pct": -34.57587806494367,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -389,8 +389,8 @@
         "total_votes": 23868,
         "dem_candidate": "Albert N. Gore Jr.",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 15885,
-        "margin_pct": 66.55354449472097,
+        "margin": -15885,
+        "margin_pct": -66.55354449472097,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -403,8 +403,8 @@
         "total_votes": 16796,
         "dem_candidate": "Albert N. Gore Jr.",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 1549,
-        "margin_pct": 9.222433912836388,
+        "margin": -1549,
+        "margin_pct": -9.222433912836388,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -445,8 +445,8 @@
         "total_votes": 22845,
         "dem_candidate": "Albert N. Gore Jr.",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 5356,
-        "margin_pct": 23.444955132414094,
+        "margin": -5356,
+        "margin_pct": -23.444955132414094,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -515,8 +515,8 @@
         "total_votes": 19753,
         "dem_candidate": "Albert N. Gore Jr.",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 3191,
-        "margin_pct": 16.15450817597327,
+        "margin": -3191,
+        "margin_pct": -16.15450817597327,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -669,8 +669,8 @@
         "total_votes": 20263,
         "dem_candidate": "Albert N. Gore Jr.",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 1606,
-        "margin_pct": 7.925776045008143,
+        "margin": -1606,
+        "margin_pct": -7.925776045008143,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -683,8 +683,8 @@
         "total_votes": 20142,
         "dem_candidate": "Albert N. Gore Jr.",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 5948,
-        "margin_pct": 29.530334624168404,
+        "margin": -5948,
+        "margin_pct": -29.530334624168404,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -697,8 +697,8 @@
         "total_votes": 13246,
         "dem_candidate": "Albert N. Gore Jr.",
         "rep_candidate": "Roger F. Wicker",
-        "margin": 4723,
-        "margin_pct": 35.656047108561076,
+        "margin": -4723,
+        "margin_pct": -35.656047108561076,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"

@@ -11,8 +11,8 @@
         "total_votes": 114749,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 8739,
-        "margin_pct": 7.615752642724555,
+        "margin": -8739,
+        "margin_pct": -7.615752642724555,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -25,8 +25,8 @@
         "total_votes": 154614,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Mike Hurst",
-        "margin": 62932,
-        "margin_pct": 40.7026530585846,
+        "margin": -62932,
+        "margin_pct": -40.7026530585846,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"

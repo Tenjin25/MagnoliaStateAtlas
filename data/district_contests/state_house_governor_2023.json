@@ -67,8 +67,8 @@
         "total_votes": 6534,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 1623,
-        "margin_pct": 24.839302112029387,
+        "margin": -1623,
+        "margin_pct": -24.839302112029387,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -123,8 +123,8 @@
         "total_votes": 6766,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 2316,
-        "margin_pct": 34.22997339639373,
+        "margin": -2316,
+        "margin_pct": -34.22997339639373,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -151,8 +151,8 @@
         "total_votes": 8173,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 1832,
-        "margin_pct": 22.4152697907745,
+        "margin": -1832,
+        "margin_pct": -22.4152697907745,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -165,8 +165,8 @@
         "total_votes": 3205,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 169,
-        "margin_pct": 5.273010920436818,
+        "margin": -169,
+        "margin_pct": -5.273010920436818,
         "winner": "DEM",
         "competitiveness": {
           "color": "#9ecae1"
@@ -221,8 +221,8 @@
         "total_votes": 6143,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 2606,
-        "margin_pct": 42.422269249552336,
+        "margin": -2606,
+        "margin_pct": -42.422269249552336,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -361,8 +361,8 @@
         "total_votes": 4892,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 2457,
-        "margin_pct": 50.22485690923958,
+        "margin": -2457,
+        "margin_pct": -50.22485690923958,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -375,8 +375,8 @@
         "total_votes": 7141,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 2735,
-        "margin_pct": 38.29995798907716,
+        "margin": -2735,
+        "margin_pct": -38.29995798907716,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -403,8 +403,8 @@
         "total_votes": 6532,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 3104,
-        "margin_pct": 47.519902020820574,
+        "margin": -3104,
+        "margin_pct": -47.519902020820574,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -417,8 +417,8 @@
         "total_votes": 7688,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 2523,
-        "margin_pct": 32.81737773152965,
+        "margin": -2523,
+        "margin_pct": -32.81737773152965,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -431,8 +431,8 @@
         "total_votes": 6831,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 2945,
-        "margin_pct": 43.11228224271703,
+        "margin": -2945,
+        "margin_pct": -43.11228224271703,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -445,8 +445,8 @@
         "total_votes": 6431,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 4094,
-        "margin_pct": 63.66039496190328,
+        "margin": -4094,
+        "margin_pct": -63.66039496190328,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -501,8 +501,8 @@
         "total_votes": 9309,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 3205,
-        "margin_pct": 34.429047158663664,
+        "margin": -3205,
+        "margin_pct": -34.429047158663664,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -529,8 +529,8 @@
         "total_votes": 7799,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 2746,
-        "margin_pct": 35.20964226182844,
+        "margin": -2746,
+        "margin_pct": -35.20964226182844,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -557,8 +557,8 @@
         "total_votes": 2860,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 803,
-        "margin_pct": 28.076923076923077,
+        "margin": -803,
+        "margin_pct": -28.076923076923077,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -571,8 +571,8 @@
         "total_votes": 5162,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 2428,
-        "margin_pct": 47.03603254552499,
+        "margin": -2428,
+        "margin_pct": -47.03603254552499,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -585,8 +585,8 @@
         "total_votes": 8640,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 3356,
-        "margin_pct": 38.842592592592595,
+        "margin": -3356,
+        "margin_pct": -38.842592592592595,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -627,8 +627,8 @@
         "total_votes": 7336,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 915,
-        "margin_pct": 12.472737186477644,
+        "margin": -915,
+        "margin_pct": -12.472737186477644,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -655,8 +655,8 @@
         "total_votes": 7044,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 3673,
-        "margin_pct": 52.14366837024418,
+        "margin": -3673,
+        "margin_pct": -52.14366837024418,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -683,8 +683,8 @@
         "total_votes": 4467,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 2448,
-        "margin_pct": 54.80188045668234,
+        "margin": -2448,
+        "margin_pct": -54.80188045668234,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -697,8 +697,8 @@
         "total_votes": 6292,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 2837,
-        "margin_pct": 45.08900190718372,
+        "margin": -2837,
+        "margin_pct": -45.08900190718372,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -711,8 +711,8 @@
         "total_votes": 8054,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 4947,
-        "margin_pct": 61.4228954556742,
+        "margin": -4947,
+        "margin_pct": -61.4228954556742,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -767,8 +767,8 @@
         "total_votes": 6399,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 2514,
-        "margin_pct": 39.28738865447726,
+        "margin": -2514,
+        "margin_pct": -39.28738865447726,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -795,8 +795,8 @@
         "total_votes": 7444,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 3883,
-        "margin_pct": 52.16281569048898,
+        "margin": -3883,
+        "margin_pct": -52.16281569048898,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -879,8 +879,8 @@
         "total_votes": 9042,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 2822,
-        "margin_pct": 31.209909312099093,
+        "margin": -2822,
+        "margin_pct": -31.209909312099093,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -893,8 +893,8 @@
         "total_votes": 7772,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 859,
-        "margin_pct": 11.052496139989707,
+        "margin": -859,
+        "margin_pct": -11.052496139989707,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -907,8 +907,8 @@
         "total_votes": 7100,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 5729,
-        "margin_pct": 80.69014084507043,
+        "margin": -5729,
+        "margin_pct": -80.69014084507043,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -921,8 +921,8 @@
         "total_votes": 8152,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 3791,
-        "margin_pct": 46.503925417075564,
+        "margin": -3791,
+        "margin_pct": -46.503925417075564,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -935,8 +935,8 @@
         "total_votes": 6621,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 5516,
-        "margin_pct": 83.31067814529527,
+        "margin": -5516,
+        "margin_pct": -83.31067814529527,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -949,8 +949,8 @@
         "total_votes": 5080,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 1948,
-        "margin_pct": 38.346456692913385,
+        "margin": -1948,
+        "margin_pct": -38.346456692913385,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -963,8 +963,8 @@
         "total_votes": 5177,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 4870,
-        "margin_pct": 94.06992466679544,
+        "margin": -4870,
+        "margin_pct": -94.06992466679544,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -977,8 +977,8 @@
         "total_votes": 7138,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 5665,
-        "margin_pct": 79.36396749789857,
+        "margin": -5665,
+        "margin_pct": -79.36396749789857,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -991,8 +991,8 @@
         "total_votes": 5884,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 4131,
-        "margin_pct": 70.2073419442556,
+        "margin": -4131,
+        "margin_pct": -70.2073419442556,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1005,8 +1005,8 @@
         "total_votes": 7058,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 4734,
-        "margin_pct": 67.07282516293567,
+        "margin": -4734,
+        "margin_pct": -67.07282516293567,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1061,8 +1061,8 @@
         "total_votes": 7426,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 2865,
-        "margin_pct": 38.580662537032055,
+        "margin": -2865,
+        "margin_pct": -38.580662537032055,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -1117,8 +1117,8 @@
         "total_votes": 6405,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 2810,
-        "margin_pct": 43.871975019516,
+        "margin": -2810,
+        "margin_pct": -43.871975019516,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1145,8 +1145,8 @@
         "total_votes": 3717,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 2332,
-        "margin_pct": 62.738767823513584,
+        "margin": -2332,
+        "margin_pct": -62.738767823513584,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1187,8 +1187,8 @@
         "total_votes": 8294,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 2947,
-        "margin_pct": 35.531709669640705,
+        "margin": -2947,
+        "margin_pct": -35.531709669640705,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -1271,8 +1271,8 @@
         "total_votes": 8579,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 1944,
-        "margin_pct": 22.659983681081712,
+        "margin": -1944,
+        "margin_pct": -22.659983681081712,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -1313,8 +1313,8 @@
         "total_votes": 7123,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 3629,
-        "margin_pct": 50.947634423697885,
+        "margin": -3629,
+        "margin_pct": -50.947634423697885,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1341,8 +1341,8 @@
         "total_votes": 9350,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 1157,
-        "margin_pct": 12.37433155080214,
+        "margin": -1157,
+        "margin_pct": -12.37433155080214,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
@@ -1369,8 +1369,8 @@
         "total_votes": 6870,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 2437,
-        "margin_pct": 35.47307132459971,
+        "margin": -2437,
+        "margin_pct": -35.47307132459971,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08519c"
@@ -1425,8 +1425,8 @@
         "total_votes": 4842,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 467,
-        "margin_pct": 9.644774886410575,
+        "margin": -467,
+        "margin_pct": -9.644774886410575,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -1439,8 +1439,8 @@
         "total_votes": 5232,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 3335,
-        "margin_pct": 63.74235474006116,
+        "margin": -3335,
+        "margin_pct": -63.74235474006116,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1537,8 +1537,8 @@
         "total_votes": 4603,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 2294,
-        "margin_pct": 49.83706278514013,
+        "margin": -2294,
+        "margin_pct": -49.83706278514013,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"
@@ -1607,8 +1607,8 @@
         "total_votes": 2884,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 177,
-        "margin_pct": 6.137309292649099,
+        "margin": -177,
+        "margin_pct": -6.137309292649099,
         "winner": "DEM",
         "competitiveness": {
           "color": "#5b9fd0"
@@ -1663,8 +1663,8 @@
         "total_votes": 4020,
         "dem_candidate": "Brandon Presley",
         "rep_candidate": "Tate Reeves",
-        "margin": 2749,
-        "margin_pct": 68.38308457711443,
+        "margin": -2749,
+        "margin_pct": -68.38308457711443,
         "winner": "DEM",
         "competitiveness": {
           "color": "#08306b"

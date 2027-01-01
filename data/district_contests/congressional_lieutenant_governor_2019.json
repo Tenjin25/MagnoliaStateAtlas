@@ -25,8 +25,8 @@
         "total_votes": 235745,
         "dem_candidate": "Jay Hughes",
         "rep_candidate": "Delbert Hosemann",
-        "margin": 38159,
-        "margin_pct": 16.186557509173046,
+        "margin": -38159,
+        "margin_pct": -16.186557509173046,
         "winner": "DEM",
         "competitiveness": {
           "color": "#3f8fc9"
