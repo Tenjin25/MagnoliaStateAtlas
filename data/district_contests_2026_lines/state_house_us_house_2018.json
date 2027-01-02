@@ -1,0 +1,1725 @@
+{
+  "year": 2018,
+  "scope": "state_house",
+  "contest_type": "us_house",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 1327,
+        "rep_votes": 6048,
+        "other_votes": 40,
+        "total_votes": 7415,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 4721,
+        "margin_pct": 63.6682400539447,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 1452,
+        "rep_votes": 5268,
+        "other_votes": 43,
+        "total_votes": 6763,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 3816,
+        "margin_pct": 56.4246636108236,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "3": {
+        "dem_votes": 1247,
+        "rep_votes": 5705,
+        "other_votes": 47,
+        "total_votes": 6999,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 4458,
+        "margin_pct": 63.69481354479212,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 1353,
+        "rep_votes": 5941,
+        "other_votes": 58,
+        "total_votes": 7352,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 4588,
+        "margin_pct": 62.40478781284005,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "5": {
+        "dem_votes": 4860,
+        "rep_votes": 2846,
+        "other_votes": 72,
+        "total_votes": 7778,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": -2014,
+        "margin_pct": -25.893545898688608,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "6": {
+        "dem_votes": 2450,
+        "rep_votes": 4595,
+        "other_votes": 56,
+        "total_votes": 7101,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 2145,
+        "margin_pct": 30.207013096746937,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "7": {
+        "dem_votes": 2329,
+        "rep_votes": 4765,
+        "other_votes": 59,
+        "total_votes": 7153,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 2436,
+        "margin_pct": 34.0556409897945,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "8": {
+        "dem_votes": 1995,
+        "rep_votes": 5009,
+        "other_votes": 44,
+        "total_votes": 7048,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 3014,
+        "margin_pct": 42.7639046538025,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "9": {
+        "dem_votes": 5101,
+        "rep_votes": 1479,
+        "other_votes": 1054,
+        "total_votes": 7634,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Trent Kelly",
+        "margin": -3622,
+        "margin_pct": -47.44563793555148,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "10": {
+        "dem_votes": 3728,
+        "rep_votes": 1541,
+        "other_votes": 2330,
+        "total_votes": 7599,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Trent Kelly",
+        "margin": -2187,
+        "margin_pct": -28.78010264508488,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "11": {
+        "dem_votes": 4315,
+        "rep_votes": 1277,
+        "other_votes": 1015,
+        "total_votes": 6607,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Trent Kelly",
+        "margin": -3038,
+        "margin_pct": -45.98153473588618,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "12": {
+        "dem_votes": 1480,
+        "rep_votes": 1790,
+        "other_votes": 25,
+        "total_votes": 3295,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 310,
+        "margin_pct": 9.408194233687405,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "13": {
+        "dem_votes": 3800,
+        "rep_votes": 7069,
+        "other_votes": 65,
+        "total_votes": 10934,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 3269,
+        "margin_pct": 29.897567221510883,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "14": {
+        "dem_votes": 1211,
+        "rep_votes": 5754,
+        "other_votes": 55,
+        "total_votes": 7020,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 4543,
+        "margin_pct": 64.71509971509971,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "15": {
+        "dem_votes": 1292,
+        "rep_votes": 5745,
+        "other_votes": 37,
+        "total_votes": 7074,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 4453,
+        "margin_pct": 62.94882668928471,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "16": {
+        "dem_votes": 3102,
+        "rep_votes": 2494,
+        "other_votes": 55,
+        "total_votes": 5651,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": -608,
+        "margin_pct": -10.759157671208635,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "17": {
+        "dem_votes": 1813,
+        "rep_votes": 5586,
+        "other_votes": 39,
+        "total_votes": 7438,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 3773,
+        "margin_pct": 50.726001613336926,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "18": {
+        "dem_votes": 1775,
+        "rep_votes": 6297,
+        "other_votes": 55,
+        "total_votes": 8127,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 4522,
+        "margin_pct": 55.64168819982773,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "19": {
+        "dem_votes": 983,
+        "rep_votes": 6092,
+        "other_votes": 38,
+        "total_votes": 7113,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 5109,
+        "margin_pct": 71.82623365668495,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "20": {
+        "dem_votes": 2304,
+        "rep_votes": 3391,
+        "other_votes": 55,
+        "total_votes": 5750,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 1087,
+        "margin_pct": 18.904347826086955,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "21": {
+        "dem_votes": 778,
+        "rep_votes": 5958,
+        "other_votes": 40,
+        "total_votes": 6776,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 5180,
+        "margin_pct": 76.44628099173553,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "22": {
+        "dem_votes": 2809,
+        "rep_votes": 5241,
+        "other_votes": 72,
+        "total_votes": 8122,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 2432,
+        "margin_pct": 29.943363703521303,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "23": {
+        "dem_votes": 4767,
+        "rep_votes": 2439,
+        "other_votes": 1357,
+        "total_votes": 8563,
+        "dem_candidate": "Trent Kelly",
+        "rep_candidate": "Trent Kelly",
+        "margin": -2328,
+        "margin_pct": -27.18673362139437,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "24": {
+        "dem_votes": 1955,
+        "rep_votes": 5485,
+        "other_votes": 52,
+        "total_votes": 7492,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 3530,
+        "margin_pct": 47.11692471970102,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "25": {
+        "dem_votes": 2350,
+        "rep_votes": 4441,
+        "other_votes": 47,
+        "total_votes": 6838,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 2091,
+        "margin_pct": 30.579116700789704,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "26": {
+        "dem_votes": 6448,
+        "rep_votes": 298,
+        "other_votes": 1100,
+        "total_votes": 7846,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Irving Harris",
+        "margin": -6150,
+        "margin_pct": -78.38388988019372,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "27": {
+        "dem_votes": 4136,
+        "rep_votes": 1726,
+        "other_votes": 875,
+        "total_votes": 6737,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Michael Guest",
+        "margin": -2410,
+        "margin_pct": -35.772599079709074,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "28": {
+        "dem_votes": 1252,
+        "rep_votes": 5729,
+        "other_votes": 44,
+        "total_votes": 7025,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 4477,
+        "margin_pct": 63.72953736654804,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "29": {
+        "dem_votes": 5723,
+        "rep_votes": 0,
+        "other_votes": 2334,
+        "total_votes": 8057,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "",
+        "margin": -5723,
+        "margin_pct": -71.0314012659799,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "30": {
+        "dem_votes": 5740,
+        "rep_votes": 0,
+        "other_votes": 2288,
+        "total_votes": 8028,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Irving Harris",
+        "margin": -5740,
+        "margin_pct": -71.49975087194818,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "31": {
+        "dem_votes": 6117,
+        "rep_votes": 0,
+        "other_votes": 1496,
+        "total_votes": 7613,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Irving Harris",
+        "margin": -6117,
+        "margin_pct": -80.34940233810588,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "32": {
+        "dem_votes": 6114,
+        "rep_votes": 0,
+        "other_votes": 1592,
+        "total_votes": 7706,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "",
+        "margin": -6114,
+        "margin_pct": -79.34077342330652,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "33": {
+        "dem_votes": 2104,
+        "rep_votes": 3103,
+        "other_votes": 63,
+        "total_votes": 5270,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 999,
+        "margin_pct": 18.956356736242885,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "34": {
+        "dem_votes": 4133,
+        "rep_votes": 0,
+        "other_votes": 3929,
+        "total_votes": 8062,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Trent Kelly",
+        "margin": -4133,
+        "margin_pct": -51.265194740759114,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "35": {
+        "dem_votes": 2340,
+        "rep_votes": 6162,
+        "other_votes": 56,
+        "total_votes": 8558,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 3822,
+        "margin_pct": 44.65996728207525,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "36": {
+        "dem_votes": 5278,
+        "rep_votes": 4160,
+        "other_votes": 71,
+        "total_votes": 9509,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": -1118,
+        "margin_pct": -11.757282574403197,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "37": {
+        "dem_votes": 2209,
+        "rep_votes": 6198,
+        "other_votes": 47,
+        "total_votes": 8454,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 3989,
+        "margin_pct": 47.184764608469365,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "38": {
+        "dem_votes": 166,
+        "rep_votes": 91,
+        "other_votes": 4,
+        "total_votes": 261,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": -75,
+        "margin_pct": -28.735632183908045,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "39": {
+        "dem_votes": 2495,
+        "rep_votes": 4836,
+        "other_votes": 62,
+        "total_votes": 7393,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 2341,
+        "margin_pct": 31.665088597321787,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "40": {
+        "dem_votes": 2768,
+        "rep_votes": 1894,
+        "other_votes": 54,
+        "total_votes": 4716,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": -874,
+        "margin_pct": -18.532654792196777,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "41": {
+        "dem_votes": 5021,
+        "rep_votes": 1867,
+        "other_votes": 73,
+        "total_votes": 6961,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": -3154,
+        "margin_pct": -45.30958195661543,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "42": {
+        "dem_votes": 5648,
+        "rep_votes": 4094,
+        "other_votes": 73,
+        "total_votes": 9815,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Trent Kelly",
+        "margin": -1554,
+        "margin_pct": -15.832908813041263,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "43": {
+        "dem_votes": 200,
+        "rep_votes": 219,
+        "other_votes": 1,
+        "total_votes": 420,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 19,
+        "margin_pct": 4.523809523809524,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "44": {
+        "dem_votes": 2624,
+        "rep_votes": 4004,
+        "other_votes": 279,
+        "total_votes": 6907,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": 1380,
+        "margin_pct": 19.979730707977414,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "45": {
+        "dem_votes": 4188,
+        "rep_votes": 4422,
+        "other_votes": 42,
+        "total_votes": 8652,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": 234,
+        "margin_pct": 2.7045769764216363,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "46": {
+        "dem_votes": 2321,
+        "rep_votes": 2045,
+        "other_votes": 4044,
+        "total_votes": 8410,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Bennie G. Thompson",
+        "margin": -276,
+        "margin_pct": -3.281807372175981,
+        "winner": "OTHER",
+        "competitiveness": {
+          "color": "#9ca3af"
+        }
+      },
+      "47": {
+        "dem_votes": 5589,
+        "rep_votes": 0,
+        "other_votes": 1511,
+        "total_votes": 7100,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "",
+        "margin": -5589,
+        "margin_pct": -78.71830985915493,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "48": {
+        "dem_votes": 3413,
+        "rep_votes": 0,
+        "other_votes": 4318,
+        "total_votes": 7731,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Trent Kelly",
+        "margin": -3413,
+        "margin_pct": -44.1469408873367,
+        "winner": "OTHER",
+        "competitiveness": {
+          "color": "#9ca3af"
+        }
+      },
+      "49": {
+        "dem_votes": 5347,
+        "rep_votes": 0,
+        "other_votes": 804,
+        "total_votes": 6151,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "",
+        "margin": -5347,
+        "margin_pct": -86.9289546415217,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "50": {
+        "dem_votes": 5458,
+        "rep_votes": 0,
+        "other_votes": 2467,
+        "total_votes": 7925,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "",
+        "margin": -5458,
+        "margin_pct": -68.87066246056783,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "51": {
+        "dem_votes": 6964,
+        "rep_votes": 0,
+        "other_votes": 1353,
+        "total_votes": 8317,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "",
+        "margin": -6964,
+        "margin_pct": -83.73211494529278,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "52": {
+        "dem_votes": 2539,
+        "rep_votes": 4326,
+        "other_votes": 52,
+        "total_votes": 6917,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 1787,
+        "margin_pct": 25.834899522914554,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "53": {
+        "dem_votes": 2937,
+        "rep_votes": 5605,
+        "other_votes": 75,
+        "total_votes": 8617,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Micheal Guest",
+        "margin": 2668,
+        "margin_pct": 30.962051758152487,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "54": {
+        "dem_votes": 3622,
+        "rep_votes": 0,
+        "other_votes": 5185,
+        "total_votes": 8807,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Michael Guest",
+        "margin": -3622,
+        "margin_pct": -41.12637674577041,
+        "winner": "OTHER",
+        "competitiveness": {
+          "color": "#9ca3af"
+        }
+      },
+      "55": {
+        "dem_votes": 5415,
+        "rep_votes": 0,
+        "other_votes": 2101,
+        "total_votes": 7516,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "",
+        "margin": -5415,
+        "margin_pct": -72.04630122405536,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "56": {
+        "dem_votes": 3834,
+        "rep_votes": 2372,
+        "other_votes": 2887,
+        "total_votes": 9093,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Michael Guest",
+        "margin": -1462,
+        "margin_pct": -16.078301990542176,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "57": {
+        "dem_votes": 5967,
+        "rep_votes": 267,
+        "other_votes": 1470,
+        "total_votes": 7704,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Michael Guest",
+        "margin": -5700,
+        "margin_pct": -73.98753894080997,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "58": {
+        "dem_votes": 2113,
+        "rep_votes": 7026,
+        "other_votes": 74,
+        "total_votes": 9213,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": 4913,
+        "margin_pct": 53.32682079670031,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "59": {
+        "dem_votes": 1805,
+        "rep_votes": 6780,
+        "other_votes": 114,
+        "total_votes": 8699,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": 4975,
+        "margin_pct": 57.190481664559144,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "60": {
+        "dem_votes": 1799,
+        "rep_votes": 5937,
+        "other_votes": 60,
+        "total_votes": 7796,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": 4138,
+        "margin_pct": 53.07850179579271,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "61": {
+        "dem_votes": 1262,
+        "rep_votes": 5128,
+        "other_votes": 71,
+        "total_votes": 6461,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": 3866,
+        "margin_pct": 59.83593870917815,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "62": {
+        "dem_votes": 1684,
+        "rep_votes": 6233,
+        "other_votes": 85,
+        "total_votes": 8002,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": 4549,
+        "margin_pct": 56.848287928017996,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "63": {
+        "dem_votes": 5466,
+        "rep_votes": 0,
+        "other_votes": 4052,
+        "total_votes": 9518,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "",
+        "margin": -5466,
+        "margin_pct": -57.428031098970365,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "64": {
+        "dem_votes": 4056,
+        "rep_votes": 5656,
+        "other_votes": 104,
+        "total_votes": 9816,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": 1600,
+        "margin_pct": 16.299918500407497,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "65": {
+        "dem_votes": 6716,
+        "rep_votes": 688,
+        "other_votes": 536,
+        "total_votes": 7940,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Michael Guest",
+        "margin": -6028,
+        "margin_pct": -75.91939546599497,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "66": {
+        "dem_votes": 6332,
+        "rep_votes": 0,
+        "other_votes": 2616,
+        "total_votes": 8948,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Michael Guest",
+        "margin": -6332,
+        "margin_pct": -70.7644166294144,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "67": {
+        "dem_votes": 7880,
+        "rep_votes": 154,
+        "other_votes": 252,
+        "total_votes": 8286,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Michael Guest",
+        "margin": -7726,
+        "margin_pct": -93.24161235819454,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "68": {
+        "dem_votes": 2602,
+        "rep_votes": 3497,
+        "other_votes": 56,
+        "total_votes": 6155,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": 895,
+        "margin_pct": 14.54102355808286,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "69": {
+        "dem_votes": 6450,
+        "rep_votes": 0,
+        "other_votes": 289,
+        "total_votes": 6739,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "",
+        "margin": -6450,
+        "margin_pct": -95.71152990057871,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "70": {
+        "dem_votes": 6806,
+        "rep_votes": 0,
+        "other_votes": 920,
+        "total_votes": 7726,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Michael Guest",
+        "margin": -6806,
+        "margin_pct": -88.09215635516438,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "71": {
+        "dem_votes": 5234,
+        "rep_votes": 24,
+        "other_votes": 1037,
+        "total_votes": 6295,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Michael Guest",
+        "margin": -5210,
+        "margin_pct": -82.76409849086576,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "72": {
+        "dem_votes": 5704,
+        "rep_votes": 1801,
+        "other_votes": 146,
+        "total_votes": 7651,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Michael Guest",
+        "margin": -3903,
+        "margin_pct": -51.012939485034636,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "73": {
+        "dem_votes": 3000,
+        "rep_votes": 8885,
+        "other_votes": 97,
+        "total_votes": 11982,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": 5885,
+        "margin_pct": 49.11533967618094,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "74": {
+        "dem_votes": 2188,
+        "rep_votes": 9252,
+        "other_votes": 128,
+        "total_votes": 11568,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": 7064,
+        "margin_pct": 61.065006915629326,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "75": {
+        "dem_votes": 2157,
+        "rep_votes": 5385,
+        "other_votes": 279,
+        "total_votes": 7821,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": 3228,
+        "margin_pct": 41.2734944380514,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "76": {
+        "dem_votes": 5584,
+        "rep_votes": 0,
+        "other_votes": 3034,
+        "total_votes": 8618,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Michael Guest",
+        "margin": -5584,
+        "margin_pct": -64.79461592016709,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "77": {
+        "dem_votes": 2818,
+        "rep_votes": 5833,
+        "other_votes": 90,
+        "total_votes": 8741,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": 3015,
+        "margin_pct": 34.492620981581055,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "78": {
+        "dem_votes": 2849,
+        "rep_votes": 5858,
+        "other_votes": 69,
+        "total_votes": 8776,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": 3009,
+        "margin_pct": 34.286690975387415,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "79": {
+        "dem_votes": 2953,
+        "rep_votes": 7037,
+        "other_votes": 142,
+        "total_votes": 10132,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": 4084,
+        "margin_pct": 40.307935254638764,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "80": {
+        "dem_votes": 4970,
+        "rep_votes": 2743,
+        "other_votes": 59,
+        "total_votes": 7772,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": -2227,
+        "margin_pct": -28.65414307771487,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "81": {
+        "dem_votes": 1932,
+        "rep_votes": 5537,
+        "other_votes": 42,
+        "total_votes": 7511,
+        "dem_candidate": "Randy Mack Wadkins",
+        "rep_candidate": "Trent Kelly",
+        "margin": 3605,
+        "margin_pct": 47.99627213420317,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "82": {
+        "dem_votes": 4775,
+        "rep_votes": 1456,
+        "other_votes": 51,
+        "total_votes": 6282,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": -3319,
+        "margin_pct": -52.83349251830627,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "83": {
+        "dem_votes": 2127,
+        "rep_votes": 7034,
+        "other_votes": 46,
+        "total_votes": 9207,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": 4907,
+        "margin_pct": 53.29640490930814,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "84": {
+        "dem_votes": 2473,
+        "rep_votes": 6013,
+        "other_votes": 57,
+        "total_votes": 8543,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": 3540,
+        "margin_pct": 41.43743415661946,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "85": {
+        "dem_votes": 6390,
+        "rep_votes": 0,
+        "other_votes": 2389,
+        "total_votes": 8779,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Michael Guest",
+        "margin": -6390,
+        "margin_pct": -72.78733340927212,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "86": {
+        "dem_votes": 2893,
+        "rep_votes": 5902,
+        "other_votes": 63,
+        "total_votes": 8858,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 3009,
+        "margin_pct": 33.969293294197335,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "87": {
+        "dem_votes": 1720,
+        "rep_votes": 6724,
+        "other_votes": 88,
+        "total_votes": 8532,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 5004,
+        "margin_pct": 58.64978902953587,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "88": {
+        "dem_votes": 1343,
+        "rep_votes": 7732,
+        "other_votes": 75,
+        "total_votes": 9150,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 6389,
+        "margin_pct": 69.82513661202185,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "89": {
+        "dem_votes": 1989,
+        "rep_votes": 5964,
+        "other_votes": 92,
+        "total_votes": 8045,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 3975,
+        "margin_pct": 49.40957116221256,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "90": {
+        "dem_votes": 3535,
+        "rep_votes": 5838,
+        "other_votes": 123,
+        "total_votes": 9496,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": 2303,
+        "margin_pct": 24.252316764953665,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "91": {
+        "dem_votes": 4682,
+        "rep_votes": 5154,
+        "other_votes": 109,
+        "total_votes": 9945,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": 472,
+        "margin_pct": 4.746103569632981,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "92": {
+        "dem_votes": 2120,
+        "rep_votes": 5762,
+        "other_votes": 980,
+        "total_votes": 8862,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Micheal Guest",
+        "margin": 3642,
+        "margin_pct": 41.09681787406906,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "93": {
+        "dem_votes": 1292,
+        "rep_votes": 5810,
+        "other_votes": 73,
+        "total_votes": 7175,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 4518,
+        "margin_pct": 62.96864111498258,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "94": {
+        "dem_votes": 6621,
+        "rep_votes": 1897,
+        "other_votes": 350,
+        "total_votes": 8868,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": -4724,
+        "margin_pct": -53.2701849345963,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "95": {
+        "dem_votes": 1641,
+        "rep_votes": 6383,
+        "other_votes": 91,
+        "total_votes": 8115,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 4742,
+        "margin_pct": 58.434996919285275,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "96": {
+        "dem_votes": 4890,
+        "rep_votes": 4205,
+        "other_votes": 98,
+        "total_votes": 9193,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": -685,
+        "margin_pct": -7.451321657783096,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "97": {
+        "dem_votes": 2866,
+        "rep_votes": 6095,
+        "other_votes": 109,
+        "total_votes": 9070,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": 3229,
+        "margin_pct": 35.60088202866593,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "98": {
+        "dem_votes": 3817,
+        "rep_votes": 2292,
+        "other_votes": 88,
+        "total_votes": 6197,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Michael Guest",
+        "margin": -1525,
+        "margin_pct": -24.60868162013878,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "99": {
+        "dem_votes": 2772,
+        "rep_votes": 6159,
+        "other_votes": 86,
+        "total_votes": 9017,
+        "dem_candidate": "Michael Ted Evans",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 3387,
+        "margin_pct": 37.56238216701785,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "100": {
+        "dem_votes": 2557,
+        "rep_votes": 6370,
+        "other_votes": 53,
+        "total_votes": 8980,
+        "dem_candidate": "Jeramy Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 3813,
+        "margin_pct": 42.46102449888641,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "101": {
+        "dem_votes": 2107,
+        "rep_votes": 5358,
+        "other_votes": 67,
+        "total_votes": 7532,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 3251,
+        "margin_pct": 43.16250663834307,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "102": {
+        "dem_votes": 2596,
+        "rep_votes": 3099,
+        "other_votes": 62,
+        "total_votes": 5757,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 503,
+        "margin_pct": 8.737189508424526,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "103": {
+        "dem_votes": 4896,
+        "rep_votes": 1306,
+        "other_votes": 51,
+        "total_votes": 6253,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": -3590,
+        "margin_pct": -57.412442027826636,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "104": {
+        "dem_votes": 1537,
+        "rep_votes": 6778,
+        "other_votes": 68,
+        "total_votes": 8383,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 5241,
+        "margin_pct": 62.51938446856734,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "105": {
+        "dem_votes": 1585,
+        "rep_votes": 5713,
+        "other_votes": 63,
+        "total_votes": 7361,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 4128,
+        "margin_pct": 56.07933704659693,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "106": {
+        "dem_votes": 1666,
+        "rep_votes": 5891,
+        "other_votes": 63,
+        "total_votes": 7620,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 4225,
+        "margin_pct": 55.44619422572179,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "107": {
+        "dem_votes": 1138,
+        "rep_votes": 6265,
+        "other_votes": 68,
+        "total_votes": 7471,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 5127,
+        "margin_pct": 68.62535135858654,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "108": {
+        "dem_votes": 1464,
+        "rep_votes": 5155,
+        "other_votes": 58,
+        "total_votes": 6677,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 3691,
+        "margin_pct": 55.27931705855923,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "109": {
+        "dem_votes": 879,
+        "rep_votes": 7751,
+        "other_votes": 61,
+        "total_votes": 8691,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 6872,
+        "margin_pct": 79.07030261189738,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "110": {
+        "dem_votes": 3711,
+        "rep_votes": 1045,
+        "other_votes": 52,
+        "total_votes": 4808,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": -2666,
+        "margin_pct": -55.44925124792013,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "111": {
+        "dem_votes": 2500,
+        "rep_votes": 5779,
+        "other_votes": 92,
+        "total_votes": 8371,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 3279,
+        "margin_pct": 39.17094731812209,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "112": {
+        "dem_votes": 2840,
+        "rep_votes": 5525,
+        "other_votes": 99,
+        "total_votes": 8464,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 2685,
+        "margin_pct": 31.72258979206049,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "113": {
+        "dem_votes": 1982,
+        "rep_votes": 4273,
+        "other_votes": 81,
+        "total_votes": 6336,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 2291,
+        "margin_pct": 36.1584595959596,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "114": {
+        "dem_votes": 1194,
+        "rep_votes": 3639,
+        "other_votes": 76,
+        "total_votes": 4909,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 2445,
+        "margin_pct": 49.80647789773885,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "115": {
+        "dem_votes": 1801,
+        "rep_votes": 2054,
+        "other_votes": 64,
+        "total_votes": 3919,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 253,
+        "margin_pct": 6.455728502168921,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "116": {
+        "dem_votes": 1408,
+        "rep_votes": 4952,
+        "other_votes": 110,
+        "total_votes": 6470,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 3544,
+        "margin_pct": 54.77588871715611,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "117": {
+        "dem_votes": 2191,
+        "rep_votes": 4004,
+        "other_votes": 97,
+        "total_votes": 6292,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 1813,
+        "margin_pct": 28.814367450731087,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "118": {
+        "dem_votes": 2193,
+        "rep_votes": 4556,
+        "other_votes": 99,
+        "total_votes": 6848,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 2363,
+        "margin_pct": 34.50642523364486,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "119": {
+        "dem_votes": 3971,
+        "rep_votes": 962,
+        "other_votes": 42,
+        "total_votes": 4975,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": -3009,
+        "margin_pct": -60.482412060301506,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "120": {
+        "dem_votes": 2589,
+        "rep_votes": 5129,
+        "other_votes": 95,
+        "total_votes": 7813,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 2540,
+        "margin_pct": 32.50991936516063,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "121": {
+        "dem_votes": 2084,
+        "rep_votes": 4415,
+        "other_votes": 81,
+        "total_votes": 6580,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 2331,
+        "margin_pct": 35.42553191489362,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "122": {
+        "dem_votes": 2270,
+        "rep_votes": 4707,
+        "other_votes": 88,
+        "total_votes": 7065,
+        "dem_candidate": "Jeramey Anderson",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 2437,
+        "margin_pct": 34.49398443029016,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "VEST election-year precinct boundaries, area-weighted to 2020 Census VTDs",
+    "historical_house_projection": true,
+    "match_coverage_pct": 100.0,
+    "matched_precinct_keys": 1816,
+    "district_lines_year": 2026
+  }
+}

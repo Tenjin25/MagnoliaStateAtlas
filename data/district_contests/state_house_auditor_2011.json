@@ -1476,13 +1476,13 @@
       },
       "106": {
         "dem_votes": 0,
-        "rep_votes": 4719,
-        "other_votes": 975,
-        "total_votes": 5694,
+        "rep_votes": 4850,
+        "other_votes": 1037,
+        "total_votes": 5887,
         "dem_candidate": "",
         "rep_candidate": "Stacey E. Pickering",
-        "margin": 4719,
-        "margin_pct": 82.87671232876713,
+        "margin": 4850,
+        "margin_pct": 82.38491591642602,
         "winner": "REP",
         "competitiveness": {
           "color": "#67000d"
@@ -1717,8 +1717,8 @@
   "meta": {
     "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
     "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
-    "match_coverage_pct": 78.1368792365843,
-    "matched_precinct_keys": 1388,
+    "match_coverage_pct": 78.16135093943444,
+    "matched_precinct_keys": 1389,
     "district_lines_year": 2022
   }
 }

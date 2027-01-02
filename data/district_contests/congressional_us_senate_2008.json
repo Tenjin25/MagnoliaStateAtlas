@@ -5,14 +5,14 @@
   "general": {
     "results": {
       "1": {
-        "dem_votes": 67166,
-        "rep_votes": 138676,
+        "dem_votes": 72222,
+        "rep_votes": 148762,
         "other_votes": 0,
-        "total_votes": 205842,
+        "total_votes": 220984,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": 71510,
-        "margin_pct": 34.74023765800954,
+        "margin": 76540,
+        "margin_pct": 34.63599174600876,
         "winner": "REP",
         "competitiveness": {
           "color": "#a50f15"
@@ -65,8 +65,8 @@
   "meta": {
     "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
     "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
-    "match_coverage_pct": 72.54964757457456,
-    "matched_precinct_keys": 1159,
+    "match_coverage_pct": 65.3392952512618,
+    "matched_precinct_keys": 1173,
     "district_lines_year": 2022
   }
 }

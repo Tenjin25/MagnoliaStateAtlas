@@ -1,0 +1,73 @@
+{
+  "year": 2014,
+  "scope": "congressional",
+  "contest_type": "us_house",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 33003,
+        "rep_votes": 84413,
+        "other_votes": 3902,
+        "total_votes": 121318,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 51410,
+        "margin_pct": 42.37623435928716,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 84481,
+        "rep_votes": 9171,
+        "other_votes": 40335,
+        "total_votes": 133987,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Gregg Harper",
+        "margin": -75310,
+        "margin_pct": -56.20694544993171,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "3": {
+        "dem_votes": 36864,
+        "rep_votes": 93344,
+        "other_votes": 5641,
+        "total_votes": 135849,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 56480,
+        "margin_pct": 41.57557287871092,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 24538,
+        "rep_votes": 74389,
+        "other_votes": 6161,
+        "total_votes": 105088,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 49851,
+        "margin_pct": 47.437385809987816,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "historical_house_projection": true,
+    "match_coverage_pct": 79.23657028257374,
+    "matched_precinct_keys": 1384,
+    "district_lines_year": 2022
+  }
+}

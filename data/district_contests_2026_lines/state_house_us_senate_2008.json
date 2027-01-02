@@ -61,14 +61,14 @@
         }
       },
       "5": {
-        "dem_votes": 4476,
-        "rep_votes": 2709,
+        "dem_votes": 5186,
+        "rep_votes": 3345,
         "other_votes": 0,
-        "total_votes": 7185,
+        "total_votes": 8531,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": -1767,
-        "margin_pct": -24.592901878914404,
+        "margin": -1841,
+        "margin_pct": -21.580119563943263,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -131,42 +131,56 @@
         }
       },
       "10": {
-        "dem_votes": 0,
-        "rep_votes": 0,
+        "dem_votes": 117,
+        "rep_votes": 341,
         "other_votes": 0,
-        "total_votes": 0,
+        "total_votes": 458,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": 0,
-        "margin_pct": 0,
-        "winner": "TIE",
+        "margin": 224,
+        "margin_pct": 48.90829694323144,
+        "winner": "REP",
         "competitiveness": {
-          "color": "#f7f7f7"
+          "color": "#67000d"
         }
       },
       "11": {
-        "dem_votes": 0,
-        "rep_votes": 0,
+        "dem_votes": 535,
+        "rep_votes": 1226,
         "other_votes": 0,
-        "total_votes": 0,
+        "total_votes": 1761,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": 0,
-        "margin_pct": 0,
-        "winner": "TIE",
+        "margin": 691,
+        "margin_pct": 39.239068710959685,
+        "winner": "REP",
         "competitiveness": {
-          "color": "#f7f7f7"
+          "color": "#a50f15"
+        }
+      },
+      "12": {
+        "dem_votes": 1065,
+        "rep_votes": 2333,
+        "other_votes": 0,
+        "total_votes": 3398,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 1268,
+        "margin_pct": 37.316068275456146,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
         }
       },
       "13": {
-        "dem_votes": 975,
-        "rep_votes": 2942,
+        "dem_votes": 2567,
+        "rep_votes": 6055,
         "other_votes": 0,
-        "total_votes": 3917,
+        "total_votes": 8622,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": 1967,
-        "margin_pct": 50.21700280827164,
+        "margin": 3488,
+        "margin_pct": 40.454650893064255,
         "winner": "REP",
         "competitiveness": {
           "color": "#67000d"
@@ -299,14 +313,14 @@
         }
       },
       "23": {
-        "dem_votes": 1565,
-        "rep_votes": 3778,
+        "dem_votes": 2601,
+        "rep_votes": 6215,
         "other_votes": 0,
-        "total_votes": 5343,
+        "total_votes": 8816,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": 2213,
-        "margin_pct": 41.41867864495602,
+        "margin": 3614,
+        "margin_pct": 40.99364791288566,
         "winner": "REP",
         "competitiveness": {
           "color": "#67000d"
@@ -1675,8 +1689,8 @@
   "meta": {
     "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
     "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
-    "match_coverage_pct": 72.54964757457456,
-    "matched_precinct_keys": 1159,
+    "match_coverage_pct": 65.3392952512618,
+    "matched_precinct_keys": 1173,
     "district_lines_year": 2026
   }
 }

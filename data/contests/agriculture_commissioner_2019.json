@@ -26027,7 +26027,7 @@
       "rep_votes": 1784,
       "other_votes": 0,
       "total_votes": 4544,
-      "dem_candidate": "Rickey L Cole",
+      "dem_candidate": "Rickey L. Cole",
       "rep_candidate": "Andy Gipson",
       "margin": -976,
       "margin_pct": -21.47887323943662,
@@ -26625,6 +26625,7 @@
   },
   "meta": {
     "source": "OpenElections Mississippi",
+    "county_source": "OpenElections Mississippi county returns with precinct totals where needed",
     "office": "agriculture_commissioner",
     "precinct_bridge": "VEST election-year precinct boundaries, area-weighted to 2020 Census VTDs",
     "dem_total": 358318,

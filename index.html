@@ -599,7 +599,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <!-- Load the full UI weight range so labels, section kickers, and display text keep their intended hierarchy. -->
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap&v=2026-08-25-typography-tooltip-v2" rel="stylesheet">
-    <link href="./css/atlas-main.css?v=mississippi-theme-v1" rel="stylesheet">
+    <link href="./css/atlas-main.css?v=ms-atlas-2026-12-31-2008-recaps-v1" rel="stylesheet">
 <style id="selected-panel-type-scale">
   #focus-card .focus-pill-value { font-size: 16.5px; }
   .desktop-statewide-kicker,
@@ -1864,21 +1864,21 @@ document.addEventListener('DOMContentLoaded', function() {
       </div>
     </div>
 
-    <script src="./js/atlas-classification.js?v=2026-12-28-friendly-names-v2"></script>
-    <script src="./js/atlas-comparison.js?v=2026-12-28-friendly-names-v2"></script>
-    <script src="./js/atlas-custom-region.js?v=2026-12-28-friendly-names-v2"></script>
-    <script src="./js/atlas-core.js?v=2026-12-28-friendly-names-v2"></script>
-    <script src="./js/atlas-data.js?v=2026-12-28-friendly-names-v2"></script>
-    <script src="./js/atlas-display.js?v=2026-12-28-friendly-names-v2"></script>
-    <script src="./js/atlas-election.js?v=2026-12-28-friendly-names-v2"></script>
-    <script src="./js/atlas-legend.js?v=2026-12-28-friendly-names-v2"></script>
-    <script src="./js/atlas-manifest.js?v=2026-12-28-friendly-names-v2"></script>
-    <script src="./js/atlas-modeling.js?v=2026-12-28-friendly-names-v2"></script>
-    <script src="./js/atlas-provenance.js?v=2026-12-28-friendly-names-v2"></script>
-    <script src="./js/atlas-regions.js?v=2026-12-28-friendly-names-v2"></script>
-    <script src="./js/atlas-trends.js?v=2026-12-28-friendly-names-v2"></script>
-    <script src="./js/atlas-turnout.js?v=2026-12-28-friendly-names-v2"></script>
-    <script src="./js/atlas-url-state.js?v=2026-12-28-friendly-names-v2"></script>
+    <script src="./js/atlas-classification.js?v=ms-atlas-2026-12-31-2008-recaps-v1"></script>
+    <script src="./js/atlas-comparison.js?v=ms-atlas-2026-12-31-2008-recaps-v1"></script>
+    <script src="./js/atlas-custom-region.js?v=ms-atlas-2026-12-31-2008-recaps-v1"></script>
+    <script src="./js/atlas-core.js?v=ms-atlas-2026-12-31-2008-recaps-v1"></script>
+    <script src="./js/atlas-data.js?v=ms-atlas-2026-12-31-2008-recaps-v1"></script>
+    <script src="./js/atlas-display.js?v=ms-atlas-2026-12-31-2008-recaps-v1"></script>
+    <script src="./js/atlas-election.js?v=ms-atlas-2026-12-31-2008-recaps-v1"></script>
+    <script src="./js/atlas-legend.js?v=ms-atlas-2026-12-31-2008-recaps-v1"></script>
+    <script src="./js/atlas-manifest.js?v=ms-atlas-2026-12-31-2008-recaps-v1"></script>
+    <script src="./js/atlas-modeling.js?v=ms-atlas-2026-12-31-2008-recaps-v1"></script>
+    <script src="./js/atlas-provenance.js?v=ms-atlas-2026-12-31-2008-recaps-v1"></script>
+    <script src="./js/atlas-regions.js?v=ms-atlas-2026-12-31-2008-recaps-v1"></script>
+    <script src="./js/atlas-trends.js?v=ms-atlas-2026-12-31-2008-recaps-v1"></script>
+    <script src="./js/atlas-turnout.js?v=ms-atlas-2026-12-31-2008-recaps-v1"></script>
+    <script src="./js/atlas-url-state.js?v=ms-atlas-2026-12-31-2008-recaps-v1"></script>
     <script>
     // --- CONFIG ---
     const ATLAS_CREATOR_SIGNATURE = Object.freeze({
@@ -1911,8 +1911,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Cache destroyer token for static data requests.
     // Bump this value when you want browsers/CDNs to fetch fresh files immediately.
-    const DATA_CACHE_BUSTER = 'ms-atlas-2026-12-31-madison2';
-    const APP_BUILD_ID = 'ms-atlas-2026-12-31-madison2';
+    const DATA_CACHE_BUSTER = 'ms-atlas-2026-12-31-2008-recaps-v1';
+    const APP_BUILD_ID = 'ms-atlas-2026-12-31-2008-recaps-v1';
 
     function withCacheBuster(path) {
       return window.AtlasData.withCacheBuster(path, DATA_CACHE_BUSTER);
@@ -2514,7 +2514,8 @@ document.addEventListener('DOMContentLoaded', function() {
           other_votes: Number.isFinite(other) ? other : 0,
           total_votes: Number.isFinite(providedTotal) ? providedTotal : ((Number.isFinite(dem) ? dem : 0) + (Number.isFinite(rep) ? rep : 0) + (Number.isFinite(other) ? other : 0)),
           dem_candidate: String(raw.dem_candidate || ''),
-          rep_candidate: String(raw.rep_candidate || '')
+          rep_candidate: String(raw.rep_candidate || ''),
+          winner: String(raw.winner || '')
         };
       });
       if (!Object.keys(normalized).length) return rows;
@@ -2796,7 +2797,8 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     function getVisibleManifestEntries(entries) {
-      return window.AtlasManifest.getVisibleManifestEntries(entries, contestManifest);
+      return window.AtlasManifest.getVisibleManifestEntries(entries, contestManifest)
+        .filter(entry => entry.scope || entry.contest_type !== 'us_house' || Number(entry.year) >= 2022);
     }
 
     // Named pre-2018 judicial files → Wikipedia seat numbers (Hunter COA is year-aware).
@@ -2943,9 +2945,7 @@ document.addEventListener('DOMContentLoaded', function() {
         : [];
       if (!years.length) return [];
       if (ct === 'us_senate') {
-        const preferred = [y - 6, y - 12].filter(v => years.includes(v));
-        const rest = years.filter(v => !preferred.includes(v)).sort((a, b) => b - a);
-        return [...preferred, ...rest];
+        return years.filter(previous => (y - previous) % 6 === 0).reverse();
       }
       // Judicial seat families (named + seat_NN): always prefer the most recent
       // earlier election for that seat. Preferring y-8/y-16 first caused counties
@@ -11793,6 +11793,9 @@ document.addEventListener('DOMContentLoaded', function() {
 	          } else {
                 opt.textContent = `${formatContestDropdownLabel(label)} (${item.year})${modeledSuffix}`;
 	          }
+              if (item.contestType === 'us_house' && item.year < 2022) {
+                opt.textContent += ' · projected';
+              }
 	          if (q) {
 	            const hay = `${label} ${item.year} ${item.contestType} ${formatContestName(item.contestType, item.year)}`.toUpperCase();
 	            if (!hay.includes(q)) return;
@@ -13467,6 +13470,12 @@ document.addEventListener('DOMContentLoaded', function() {
       return window.AtlasElection.flipInfo(prevSignedPct, curSignedPct);
     }
 
+    function resultWinnerForFlip(dem, rep, total, reportedWinner, adjusted = false) {
+      if (!(total > 0)) return 'T';
+      if (reportedWinner && (!adjusted || reportedWinner === 'OTHER')) return reportedWinner;
+      return winnerFromSignedMarginPct(signedMarginPctFromVotes(dem, rep, total));
+    }
+
     function winnerMarginCall(repVotes, demVotes, totalVotes, repCandidate, demCandidate, signedPctOverride = NaN, options = {}) {
       const signedFromVotes = signedMarginPctFromVotes(demVotes, repVotes, totalVotes);
       const signed = Number.isFinite(Number(signedPctOverride)) ? Number(signedPctOverride) : signedFromVotes;
@@ -13709,7 +13718,9 @@ document.addEventListener('DOMContentLoaded', function() {
         content.innerHTML = buildWinnersLegendHTML();
       } else if (mode === 'flips') {
         if (header) header.textContent = 'Flips';
-        if (subtitle) subtitle.textContent = 'Highlights places that switched parties compared with the prior comparable election.';
+        if (subtitle) subtitle.textContent = meta.fromYear && meta.toYear
+          ? `Party changes from ${meta.fromYear} to ${meta.toYear}.`
+          : 'No prior comparable election is available.';
         if (badge) badge.textContent = colorblind ? 'Flips · CB' : 'Flips';
         if (footer) footer.textContent = 'Neutral areas either did not flip or do not have a usable prior result.';
         content.innerHTML = buildFlipsLegendHTML();
@@ -24830,20 +24841,7 @@ document.addEventListener('DOMContentLoaded', function() {
           ? `${CONFIG.paths.contests_dir}/${manifestFile}`
           : `${CONFIG.paths.contests_dir}/${key}.json`;
         const payload = await loadJSON(payloadPath);
-        return (payload.rows || []).map(r => ({
-          year: Number(year),
-          county: r.county,
-          [`${contestType}_dem`]: Number(r.dem_votes) || 0,
-          [`${contestType}_rep`]: Number(r.rep_votes) || 0,
-          [`${contestType}_other`]: Number(r.other_votes) || 0,
-          [`${contestType}_total`]: Number(r.total_votes) || 0,
-          [`${contestType}_dem_candidate`]: r.dem_candidate || '',
-          [`${contestType}_rep_candidate`]: r.rep_candidate || '',
-          [`${contestType}_margin`]: Number(r.margin) || 0,
-          [`${contestType}_margin_pct`]: Number(r.margin_pct) || 0,
-          [`${contestType}_winner`]: r.winner || '',
-          [`${contestType}_color`]: r.color || ''
-        }));
+        return attachOfficialCountyTotalsToRows(mapContestPayloadRows(payload, contestType, year), payload);
       } catch (jsonErr) {
         if (contestType === 'president' && PRESIDENT_OPEN_ELECTIONS_CSV[Number(year)]) {
           try {
@@ -24872,9 +24870,7 @@ document.addEventListener('DOMContentLoaded', function() {
       );
       for (const cy of candidates) {
         const priorType = resolveJudicialFamilyContestTypeForYear(contestType, y, cy);
-        // County hover/flip metadata only needs the compact 100-row county file.
-        // Load the full crosswalked precinct slice solely when Shift/Flips is
-        // actively coloring precinct geometry.
+        // Keep the published county totals even when precinct comparisons are enabled.
         const rows = includePrecinctMargins
           ? await tryLoadContestSliceStrict(priorType, cy)
           : await loadCountyContestSlice(priorType, cy);
@@ -24909,6 +24905,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
 
 	      const prevPrecinctMarginByNorm = new Map();
+	      const prevPrecinctWinnerByNorm = new Map();
 	      const prevCountyTotals = {};
 	      let precinctIdx = null;
         let precinctAliasIdx = null;
@@ -25088,16 +25085,22 @@ document.addEventListener('DOMContentLoaded', function() {
 
         if (includePrecinctMargins) {
           const mPct = Number(r[`${prevType}_margin_pct`] ?? r.margin_pct ?? 0);
-          const primaryNorm = normalizeCountyName(rowName);
+          const primaryNorm = normalizeCountyToken(rowName);
           precinctNormVariantsLite(rowName).forEach(n => {
             const key = (n || '').toString().trim().toUpperCase();
             if (!key) return;
             // Exact result keys outrank compatibility aliases from other precincts.
             if (key === primaryNorm || !prevPrecinctMarginByNorm.has(key)) {
               prevPrecinctMarginByNorm.set(key, mPct);
+              prevPrecinctWinnerByNorm.set(key, resultWinnerForFlip(dem, rep, total, r[`${prevType}_winner`]));
             }
           });
         }
+      });
+      Object.entries(getOfficialCountyTotalsFromRows(prevMeta.rows) || {}).forEach(([county, totals]) => {
+        prevCountyTotals[normalizeCountyToken(county)] = {
+          dem: totals.dem_votes, rep: totals.rep_votes, total: totals.total_votes, winner: totals.winner
+        };
       });
 
       return {
@@ -25105,6 +25108,7 @@ document.addEventListener('DOMContentLoaded', function() {
         year: y,
         prevYear: prevMeta.year,
         prevPrecinctMarginByNorm,
+        prevPrecinctWinnerByNorm,
         prevCountyTotals,
         hasPrecinctMargins: includePrecinctMargins
       };
@@ -26478,6 +26482,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 [`${contestType}_rep`]: Number(adjusted.rep || 0),
                 [`${contestType}_other`]: Number(adjusted.other || 0),
                 [`${contestType}_total`]: Number(adjusted.total || 0),
+                [`${contestType}_winner`]: totals.winner,
                 [`${contestType}_dem_candidate`]: String(totals?.dem_candidate || existing[`${contestType}_dem_candidate`] || ''),
                 [`${contestType}_rep_candidate`]: String(totals?.rep_candidate || existing[`${contestType}_rep_candidate`] || '')
               };
@@ -26783,8 +26788,9 @@ document.addEventListener('DOMContentLoaded', function() {
 
           if (mode === 'flips') {
             const prev = vizPrevCache?.prevCountyTotals?.[countyName] || null;
-            const prevSigned = prev ? signedCountyMarginPctDisplayValue(prev.dem, prev.rep, prev.total) : 0;
-            const f = flipInfo(prevSigned, signedMarginPct);
+            const previousWinner = prev ? resultWinnerForFlip(prev.dem, prev.rep, prev.total, prev.winner) : 'T';
+            const currentWinner = resultWinnerForFlip(demVotes, repVotes, totalVotes, row[`${contestType}_winner`], !!scenarioSwingPct);
+            const f = window.AtlasElection.winnerFlipInfo(previousWinner, currentWinner);
             color = f.flipped ? colorForFlipMode(f.to) : colorForFlipMode('T');
           } else if (mode === 'winners') {
             color = colorForWinnerMode(winner);
@@ -26854,10 +26860,10 @@ document.addEventListener('DOMContentLoaded', function() {
           const repVotes = Number(row[`${contestType}_rep`] || 0);
           const totalVotes = Number(row[`${contestType}_total`] || 0);
           if (totalVotes <= 0) continue;
-          const curSigned = signedMarginPctFromVotes(demVotes, repVotes, totalVotes);
           const prev = vizPrevCache.prevCountyTotals?.[countyNorm] || null;
-          const prevSigned = prev ? signedMarginPctFromVotes(prev.dem, prev.rep, prev.total) : 0;
-          const f = flipInfo(prevSigned, curSigned);
+          const previousWinner = prev ? resultWinnerForFlip(prev.dem, prev.rep, prev.total, prev.winner) : 'T';
+          const currentWinner = resultWinnerForFlip(demVotes, repVotes, totalVotes, row[`${contestType}_winner`], !!scenarioSwingPct);
+          const f = window.AtlasElection.winnerFlipInfo(previousWinner, currentWinner);
           if (!f.flipped) continue;
           const toColor = colorForFlipMode(f.to);
           flipColorExpr.push(['==', ['upcase', ['coalesce', ['get', 'NAME20'], ['get', 'CountyName'], ['get', 'COUNTYNAME'], ['get', 'county_nam'], ['get', 'NAME']]], countyNorm]);
@@ -26868,8 +26874,8 @@ document.addEventListener('DOMContentLoaded', function() {
         flipColorExpr.push('rgba(15,23,42,0.35)');
         flipWidthExpr.push(1);
         try {
-          map.setPaintProperty('county-stroke', 'line-color', flipColorExpr);
-          map.setPaintProperty('county-stroke', 'line-width', flipWidthExpr);
+          map.setPaintProperty('county-stroke', 'line-color', flipColorExpr.length > 2 ? flipColorExpr : flipColorExpr[1]);
+          map.setPaintProperty('county-stroke', 'line-width', flipWidthExpr.length > 2 ? flipWidthExpr : 1);
         } catch (_) {}
       } else if (map.getLayer('county-stroke')) {
         try {
@@ -26894,6 +26900,7 @@ document.addEventListener('DOMContentLoaded', function() {
           // For modern precinct geometry, some polygons may exist that have no row in the selected
           // contest/year (newer splits/renames vs historical exports). Default those to transparent
           // so the underlying county fill remains visible, instead of showing a “missing” gray block.
+          if (mode === 'flips') return colorForFlipMode('T');
           if (!useVtdCountyBackfill) return 'rgba(0,0,0,0)';
           if (!countyFillColorByNorm.size) return '#d1d5db';
           const fb = ['match', ['get', 'county_norm']];
@@ -26935,12 +26942,15 @@ document.addEventListener('DOMContentLoaded', function() {
             let color = '#d1d5db';
 
             if (mode === 'flips') {
-              const curSigned = isNaN(signedMarginPct) ? signedMarginPctFromVotes(demVotes, repVotes, totalVotes) : signedMarginPct;
-              let prevSigned = 0;
+              let previousWinner = 'T';
               for (const n of precinctNames) {
-                if (vizPrevCache?.prevPrecinctMarginByNorm?.has(n)) { prevSigned = vizPrevCache.prevPrecinctMarginByNorm.get(n); break; }
+                if (vizPrevCache?.prevPrecinctWinnerByNorm?.has(n)) {
+                  previousWinner = vizPrevCache.prevPrecinctWinnerByNorm.get(n);
+                  break;
+                }
               }
-              const f = flipInfo(prevSigned, curSigned);
+              const currentWinner = resultWinnerForFlip(demVotes, repVotes, totalVotes, winnerRaw, !!scenarioSwingPct);
+              const f = window.AtlasElection.winnerFlipInfo(previousWinner, currentWinner);
               color = f.flipped ? colorForFlipMode(f.to) : colorForFlipMode('T');
             } else if (mode === 'winners') {
               color = colorForWinnerMode(winner);
@@ -27312,29 +27322,20 @@ document.addEventListener('DOMContentLoaded', function() {
                 demoRow?.pacific_vap_pct ?? demoRow?.pacific_pct ?? demoRow?.Pacific,
                 demoRow?.multiracial_vap_pct ?? demoRow?.multiracial_pct ?? demoRow?.Multiracial
               );
-            } else if (winnerRaw === 'OTHER') {
-              if (mode === 'flips') {
-                const prevRow = prevResults ? (prevResults[String(districtId)] || prevResults[String(districtNum)] || null) : null;
-                const transition = window.AtlasElection.winnerFlipInfo(prevRow?.winner, row.winner);
-                color = colorForFlipMode(transition.flipped ? 'O' : 'T');
-              } else if (mode === 'winners') {
-                color = colorForWinnerMode('O');
-              } else {
-                color = '#9ca3af';
-              }
             } else if (mode === 'flips') {
               let prevRow = prevResults ? (prevResults[String(districtId)] || prevResults[String(Number(districtId))] || null) : null;
               if (prevRow) prevRow = await getCountyEquivalentDistrictResultRow(districtScope, districtId, contestType, prevYear, prevRow);
-              const prevSigned = prevRow ? signedDistrictMarginPctForDisplay(
-                districtScope,
-                districtId,
+              const previousWinner = prevRow ? resultWinnerForFlip(
                 Number(prevRow.dem_votes || 0),
                 Number(prevRow.rep_votes || 0),
                 Number(prevRow.total_votes || (Number(prevRow.dem_votes || 0) + Number(prevRow.rep_votes || 0) + Number(prevRow.other_votes || 0))),
-                prevRow.margin_pct
-              ) : 0;
-              const f = flipInfo(prevSigned, signed);
+                prevRow.winner
+              ) : 'T';
+              const currentWinner = resultWinnerForFlip(demVotes, repVotes, rowTotalVotes, winnerRaw, !!scenarioSwingPct);
+              const f = window.AtlasElection.winnerFlipInfo(previousWinner, currentWinner);
               color = f.flipped ? colorForFlipMode(f.to) : colorForFlipMode('T');
+            } else if (winnerRaw === 'OTHER') {
+              color = mode === 'winners' ? colorForWinnerMode('O') : '#9ca3af';
             } else if (mode === 'winners') {
               color = colorForWinnerMode(winner);
             } else if (mode === 'shift' && prevResults && prevYear) {

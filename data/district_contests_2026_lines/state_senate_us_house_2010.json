@@ -1,0 +1,745 @@
+{
+  "year": 2010,
+  "scope": "state_senate",
+  "contest_type": "us_house",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 3019,
+        "rep_votes": 6726,
+        "other_votes": 998,
+        "total_votes": 10743,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 3707,
+        "margin_pct": 34.50619007725961,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "2": {
+        "dem_votes": 2911,
+        "rep_votes": 7367,
+        "other_votes": 582,
+        "total_votes": 10860,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 4456,
+        "margin_pct": 41.03130755064457,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "3": {
+        "dem_votes": 4123,
+        "rep_votes": 6904,
+        "other_votes": 268,
+        "total_votes": 11295,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 2781,
+        "margin_pct": 24.621513944223107,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 4257,
+        "rep_votes": 7336,
+        "other_votes": 318,
+        "total_votes": 11911,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 3079,
+        "margin_pct": 25.850054571404584,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "5": {
+        "dem_votes": 6110,
+        "rep_votes": 7267,
+        "other_votes": 412,
+        "total_votes": 13789,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 1157,
+        "margin_pct": 8.390746247008485,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "6": {
+        "dem_votes": 4742,
+        "rep_votes": 11383,
+        "other_votes": 323,
+        "total_votes": 16448,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 6641,
+        "margin_pct": 40.37572957198444,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "7": {
+        "dem_votes": 3957,
+        "rep_votes": 2923,
+        "other_votes": 128,
+        "total_votes": 7008,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": -1034,
+        "margin_pct": -14.754566210045661,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "8": {
+        "dem_votes": 6083,
+        "rep_votes": 7175,
+        "other_votes": 478,
+        "total_votes": 13736,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 1092,
+        "margin_pct": 7.949912638322656,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "9": {
+        "dem_votes": 4075,
+        "rep_votes": 5941,
+        "other_votes": 844,
+        "total_votes": 10860,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 1866,
+        "margin_pct": 17.18232044198895,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "10": {
+        "dem_votes": 7862,
+        "rep_votes": 8095,
+        "other_votes": 511,
+        "total_votes": 16468,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 233,
+        "margin_pct": 1.414865193101773,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "11": {
+        "dem_votes": 5439,
+        "rep_votes": 2942,
+        "other_votes": 257,
+        "total_votes": 8638,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Bill Marcy",
+        "margin": -2497,
+        "margin_pct": -28.907154433896736,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "12": {
+        "dem_votes": 6519,
+        "rep_votes": 4348,
+        "other_votes": 103,
+        "total_votes": 10970,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Bill Marcy",
+        "margin": -2171,
+        "margin_pct": -19.790337283500456,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "13": {
+        "dem_votes": 7086,
+        "rep_votes": 4694,
+        "other_votes": 111,
+        "total_votes": 11891,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Bill Marcy",
+        "margin": -2392,
+        "margin_pct": -20.116054158607348,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "14": {
+        "dem_votes": 4060,
+        "rep_votes": 7458,
+        "other_votes": 161,
+        "total_votes": 11679,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Bill Marcy",
+        "margin": 3398,
+        "margin_pct": 29.094956759996577,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "15": {
+        "dem_votes": 4367,
+        "rep_votes": 8843,
+        "other_votes": 280,
+        "total_votes": 13490,
+        "dem_candidate": "Joel L.Gill",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 4476,
+        "margin_pct": 33.18013343217198,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "16": {
+        "dem_votes": 8434,
+        "rep_votes": 4789,
+        "other_votes": 190,
+        "total_votes": 13413,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": -3645,
+        "margin_pct": -27.17512860657571,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "17": {
+        "dem_votes": 3047,
+        "rep_votes": 5831,
+        "other_votes": 182,
+        "total_votes": 9060,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 2784,
+        "margin_pct": 30.728476821192054,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "18": {
+        "dem_votes": 3601,
+        "rep_votes": 8309,
+        "other_votes": 90,
+        "total_votes": 12000,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 4708,
+        "margin_pct": 39.233333333333334,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "19": {
+        "dem_votes": 3015,
+        "rep_votes": 7391,
+        "other_votes": 412,
+        "total_votes": 10818,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 4376,
+        "margin_pct": 40.45110001848771,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "20": {
+        "dem_votes": 1701,
+        "rep_votes": 12407,
+        "other_votes": 177,
+        "total_votes": 14285,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 10706,
+        "margin_pct": 74.94574728736437,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "21": {
+        "dem_votes": 5274,
+        "rep_votes": 2969,
+        "other_votes": 64,
+        "total_votes": 8307,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Bill Marcy",
+        "margin": -2305,
+        "margin_pct": -27.747682677260144,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "22": {
+        "dem_votes": 946,
+        "rep_votes": 3316,
+        "other_votes": 2289,
+        "total_votes": 6551,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Bill Marcy",
+        "margin": 2370,
+        "margin_pct": 36.17768279651962,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "23": {
+        "dem_votes": 4135,
+        "rep_votes": 8581,
+        "other_votes": 626,
+        "total_votes": 13342,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Bill Marcy",
+        "margin": 4446,
+        "margin_pct": 33.32333982911108,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "24": {
+        "dem_votes": 8130,
+        "rep_votes": 5974,
+        "other_votes": 1195,
+        "total_votes": 15299,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Bill Marcy",
+        "margin": -2156,
+        "margin_pct": -14.092424341460227,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "25": {
+        "dem_votes": 2561,
+        "rep_votes": 7471,
+        "other_votes": 47,
+        "total_votes": 10079,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 4910,
+        "margin_pct": 48.715150312531,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "26": {
+        "dem_votes": 12226,
+        "rep_votes": 3446,
+        "other_votes": 89,
+        "total_votes": 15761,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Bill Marcy",
+        "margin": -8780,
+        "margin_pct": -55.707125182412284,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "27": {
+        "dem_votes": 11445,
+        "rep_votes": 6617,
+        "other_votes": 129,
+        "total_votes": 18191,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Bill Marcy",
+        "margin": -4828,
+        "margin_pct": -26.54059699851575,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "28": {
+        "dem_votes": 11697,
+        "rep_votes": 2609,
+        "other_votes": 110,
+        "total_votes": 14416,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Bill Marcy",
+        "margin": -9088,
+        "margin_pct": -63.04106548279689,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "29": {
+        "dem_votes": 5380,
+        "rep_votes": 5454,
+        "other_votes": 83,
+        "total_votes": 10917,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Bill Marcy",
+        "margin": 74,
+        "margin_pct": 0.6778418979573143,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c7ddf0"
+        }
+      },
+      "30": {
+        "dem_votes": 1508,
+        "rep_votes": 8424,
+        "other_votes": 175,
+        "total_votes": 10107,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 6916,
+        "margin_pct": 68.42782230137529,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "31": {
+        "dem_votes": 3860,
+        "rep_votes": 8319,
+        "other_votes": 72,
+        "total_votes": 12251,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 4459,
+        "margin_pct": 36.397028813974366,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "32": {
+        "dem_votes": 6826,
+        "rep_votes": 5130,
+        "other_votes": 72,
+        "total_votes": 12028,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": -1696,
+        "margin_pct": -14.10043232457599,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "33": {
+        "dem_votes": 3016,
+        "rep_votes": 9803,
+        "other_votes": 82,
+        "total_votes": 12901,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 6787,
+        "margin_pct": 52.60832493605147,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "34": {
+        "dem_votes": 6709,
+        "rep_votes": 9297,
+        "other_votes": 190,
+        "total_votes": 16196,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "Gregg Harper",
+        "margin": 2588,
+        "margin_pct": 15.979254136823906,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "35": {
+        "dem_votes": 4060,
+        "rep_votes": 7231,
+        "other_votes": 94,
+        "total_votes": 11385,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 3171,
+        "margin_pct": 27.85243741765481,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "36": {
+        "dem_votes": 2766,
+        "rep_votes": 13209,
+        "other_votes": 227,
+        "total_votes": 16202,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 10443,
+        "margin_pct": 64.45500555486977,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "37": {
+        "dem_votes": 6059,
+        "rep_votes": 5056,
+        "other_votes": 73,
+        "total_votes": 11188,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": -1003,
+        "margin_pct": -8.964962459778333,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "38": {
+        "dem_votes": 3152,
+        "rep_votes": 5632,
+        "other_votes": 73,
+        "total_votes": 8857,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 2480,
+        "margin_pct": 28.000451620187423,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "39": {
+        "dem_votes": 2754,
+        "rep_votes": 6694,
+        "other_votes": 42,
+        "total_votes": 9490,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 3940,
+        "margin_pct": 41.51738672286617,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "40": {
+        "dem_votes": 4694,
+        "rep_votes": 9907,
+        "other_votes": 239,
+        "total_votes": 14840,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 5213,
+        "margin_pct": 35.12803234501348,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "41": {
+        "dem_votes": 5869,
+        "rep_votes": 11174,
+        "other_votes": 259,
+        "total_votes": 17302,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 5305,
+        "margin_pct": 30.661195237544792,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "42": {
+        "dem_votes": 4591,
+        "rep_votes": 6950,
+        "other_votes": 163,
+        "total_votes": 11704,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 2359,
+        "margin_pct": 20.1555023923445,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "43": {
+        "dem_votes": 4715,
+        "rep_votes": 6965,
+        "other_votes": 110,
+        "total_votes": 11790,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 2250,
+        "margin_pct": 19.083969465648856,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "44": {
+        "dem_votes": 4826,
+        "rep_votes": 7422,
+        "other_votes": 185,
+        "total_votes": 12433,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 2596,
+        "margin_pct": 20.879916351644816,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "45": {
+        "dem_votes": 4580,
+        "rep_votes": 5210,
+        "other_votes": 176,
+        "total_votes": 9966,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 630,
+        "margin_pct": 6.321493076459964,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "46": {
+        "dem_votes": 5614,
+        "rep_votes": 5550,
+        "other_votes": 108,
+        "total_votes": 11272,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "Steven Palazzo",
+        "margin": -64,
+        "margin_pct": -0.5677785663591199,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c7ddf0"
+        }
+      },
+      "47": {
+        "dem_votes": 6153,
+        "rep_votes": 7187,
+        "other_votes": 144,
+        "total_votes": 13484,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 1034,
+        "margin_pct": 7.668347671314151,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "48": {
+        "dem_votes": 6897,
+        "rep_votes": 3067,
+        "other_votes": 130,
+        "total_votes": 10094,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "Steven Palazzo",
+        "margin": -3830,
+        "margin_pct": -37.94333267287497,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "49": {
+        "dem_votes": 6580,
+        "rep_votes": 5019,
+        "other_votes": 115,
+        "total_votes": 11714,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "Steven Palazzo",
+        "margin": -1561,
+        "margin_pct": -13.325934778897047,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "50": {
+        "dem_votes": 3932,
+        "rep_votes": 3387,
+        "other_votes": 72,
+        "total_votes": 7391,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "Steven Palazzo",
+        "margin": -545,
+        "margin_pct": -7.373833040184008,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "51": {
+        "dem_votes": 6000,
+        "rep_votes": 4536,
+        "other_votes": 97,
+        "total_votes": 10633,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "Steven Palazzo",
+        "margin": -1464,
+        "margin_pct": -13.768456691432332,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "52": {
+        "dem_votes": 5898,
+        "rep_votes": 5431,
+        "other_votes": 106,
+        "total_votes": 11435,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "Steven Palazzo",
+        "margin": -467,
+        "margin_pct": -4.083952776563183,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "historical_house_projection": true,
+    "match_coverage_pct": 79.49905459267592,
+    "matched_precinct_keys": 1410,
+    "district_lines_year": 2026
+  }
+}

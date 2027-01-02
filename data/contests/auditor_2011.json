@@ -13416,6 +13416,20 @@
     },
     {
       "year": 2011,
+      "county": "PEARL RIVER - 000110",
+      "dem_votes": 0,
+      "rep_votes": 131,
+      "other_votes": 62,
+      "total_votes": 193,
+      "dem_candidate": "",
+      "rep_candidate": "Stacey E. Pickering",
+      "margin": 131,
+      "margin_pct": 67.87564766839378,
+      "winner": "REP",
+      "color": "#67000d"
+    },
+    {
+      "year": 2011,
       "county": "PEARL RIVER - 000130",
       "dem_votes": 0,
       "rep_votes": 240,
@@ -20423,6 +20437,7 @@
   },
   "meta": {
     "source": "OpenElections Mississippi",
+    "county_source": "OpenElections Mississippi county returns with precinct totals where needed",
     "office": "auditor",
     "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
     "dem_total": 0,

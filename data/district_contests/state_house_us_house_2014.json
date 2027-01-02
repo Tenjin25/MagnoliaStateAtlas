@@ -1,0 +1,1725 @@
+{
+  "year": 2014,
+  "scope": "state_house",
+  "contest_type": "us_house",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 618,
+        "rep_votes": 2407,
+        "other_votes": 130,
+        "total_votes": 3155,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 1789,
+        "margin_pct": 56.70364500792393,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 706,
+        "rep_votes": 2501,
+        "other_votes": 102,
+        "total_votes": 3309,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 1795,
+        "margin_pct": 54.24599576911454,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "3": {
+        "dem_votes": 967,
+        "rep_votes": 2990,
+        "other_votes": 118,
+        "total_votes": 4075,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelea",
+        "margin": 2023,
+        "margin_pct": 49.644171779141104,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 890,
+        "rep_votes": 3486,
+        "other_votes": 139,
+        "total_votes": 4515,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 2596,
+        "margin_pct": 57.49723145071982,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "5": {
+        "dem_votes": 2286,
+        "rep_votes": 1650,
+        "other_votes": 112,
+        "total_votes": 4048,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": -636,
+        "margin_pct": -15.711462450592887,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "6": {
+        "dem_votes": 923,
+        "rep_votes": 2530,
+        "other_votes": 106,
+        "total_votes": 3559,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 1607,
+        "margin_pct": 45.1531329025007,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "7": {
+        "dem_votes": 747,
+        "rep_votes": 2707,
+        "other_votes": 118,
+        "total_votes": 3572,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 1960,
+        "margin_pct": 54.871220604703254,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "8": {
+        "dem_votes": 820,
+        "rep_votes": 2722,
+        "other_votes": 128,
+        "total_votes": 3670,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 1902,
+        "margin_pct": 51.82561307901907,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "9": {
+        "dem_votes": 3482,
+        "rep_votes": 665,
+        "other_votes": 958,
+        "total_votes": 5105,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": -2817,
+        "margin_pct": -55.18119490695397,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "10": {
+        "dem_votes": 1712,
+        "rep_votes": 1504,
+        "other_votes": 1246,
+        "total_votes": 4462,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelea",
+        "margin": -208,
+        "margin_pct": -4.661586732406993,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "11": {
+        "dem_votes": 2864,
+        "rep_votes": 236,
+        "other_votes": 1366,
+        "total_votes": 4466,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": -2628,
+        "margin_pct": -58.844603672189876,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "12": {
+        "dem_votes": 647,
+        "rep_votes": 1284,
+        "other_votes": 80,
+        "total_votes": 2011,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelea",
+        "margin": 637,
+        "margin_pct": 31.67578319244157,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "13": {
+        "dem_votes": 1206,
+        "rep_votes": 3462,
+        "other_votes": 164,
+        "total_votes": 4832,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelea",
+        "margin": 2256,
+        "margin_pct": 46.688741721854306,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "14": {
+        "dem_votes": 680,
+        "rep_votes": 2958,
+        "other_votes": 84,
+        "total_votes": 3722,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 2278,
+        "margin_pct": 61.20365394948952,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "15": {
+        "dem_votes": 887,
+        "rep_votes": 3269,
+        "other_votes": 187,
+        "total_votes": 4343,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 2382,
+        "margin_pct": 54.84688003684089,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "16": {
+        "dem_votes": 1953,
+        "rep_votes": 1731,
+        "other_votes": 94,
+        "total_votes": 3778,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": -222,
+        "margin_pct": -5.8761249338274215,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "17": {
+        "dem_votes": 1182,
+        "rep_votes": 3720,
+        "other_votes": 149,
+        "total_votes": 5051,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 2538,
+        "margin_pct": 50.247475747376754,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "18": {
+        "dem_votes": 1187,
+        "rep_votes": 4709,
+        "other_votes": 206,
+        "total_votes": 6102,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 3522,
+        "margin_pct": 57.71878072763028,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "19": {
+        "dem_votes": 1004,
+        "rep_votes": 4097,
+        "other_votes": 197,
+        "total_votes": 5298,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 3093,
+        "margin_pct": 58.38052095130239,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "20": {
+        "dem_votes": 542,
+        "rep_votes": 1429,
+        "other_votes": 87,
+        "total_votes": 2058,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 887,
+        "margin_pct": 43.100097181729836,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "21": {
+        "dem_votes": 511,
+        "rep_votes": 2511,
+        "other_votes": 124,
+        "total_votes": 3146,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 2000,
+        "margin_pct": 63.57279084551812,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "22": {
+        "dem_votes": 496,
+        "rep_votes": 1004,
+        "other_votes": 49,
+        "total_votes": 1549,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 508,
+        "margin_pct": 32.79535183989671,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "23": {
+        "dem_votes": 1096,
+        "rep_votes": 3804,
+        "other_votes": 135,
+        "total_votes": 5035,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 2708,
+        "margin_pct": 53.78351539225422,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "24": {
+        "dem_votes": 712,
+        "rep_votes": 3015,
+        "other_votes": 118,
+        "total_votes": 3845,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 2303,
+        "margin_pct": 59.89596879063719,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "25": {
+        "dem_votes": 686,
+        "rep_votes": 1861,
+        "other_votes": 102,
+        "total_votes": 2649,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 1175,
+        "margin_pct": 44.35636089090223,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "26": {
+        "dem_votes": 2728,
+        "rep_votes": 0,
+        "other_votes": 856,
+        "total_votes": 3584,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "",
+        "margin": -2728,
+        "margin_pct": -76.11607142857143,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "27": {
+        "dem_votes": 2605,
+        "rep_votes": 37,
+        "other_votes": 1432,
+        "total_votes": 4074,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Gregg Harper",
+        "margin": -2568,
+        "margin_pct": -63.03387334315169,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "28": {
+        "dem_votes": 593,
+        "rep_votes": 3588,
+        "other_votes": 164,
+        "total_votes": 4345,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 2995,
+        "margin_pct": 68.92980437284236,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "29": {
+        "dem_votes": 4777,
+        "rep_votes": 0,
+        "other_votes": 1542,
+        "total_votes": 6319,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "",
+        "margin": -4777,
+        "margin_pct": -75.5974046526349,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "30": {
+        "dem_votes": 3072,
+        "rep_votes": 0,
+        "other_votes": 1161,
+        "total_votes": 4233,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "",
+        "margin": -3072,
+        "margin_pct": -72.57264351523742,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "31": {
+        "dem_votes": 3753,
+        "rep_votes": 0,
+        "other_votes": 1599,
+        "total_votes": 5352,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "",
+        "margin": -3753,
+        "margin_pct": -70.12331838565022,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "32": {
+        "dem_votes": 1367,
+        "rep_votes": 0,
+        "other_votes": 1044,
+        "total_votes": 2411,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "",
+        "margin": -1367,
+        "margin_pct": -56.698465367067605,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "33": {
+        "dem_votes": 812,
+        "rep_votes": 1714,
+        "other_votes": 175,
+        "total_votes": 2701,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 902,
+        "margin_pct": 33.39503887449093,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "34": {
+        "dem_votes": 445,
+        "rep_votes": 135,
+        "other_votes": 586,
+        "total_votes": 1166,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Alan Nunnelea",
+        "margin": -310,
+        "margin_pct": -26.58662092624357,
+        "winner": "OTHER",
+        "competitiveness": {
+          "color": "#9ca3af"
+        }
+      },
+      "35": {
+        "dem_votes": 1366,
+        "rep_votes": 4411,
+        "other_votes": 147,
+        "total_votes": 5924,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 3045,
+        "margin_pct": 51.40108035111412,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "36": {
+        "dem_votes": 3012,
+        "rep_votes": 2606,
+        "other_votes": 154,
+        "total_votes": 5772,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": -406,
+        "margin_pct": -7.033957033957034,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "37": {
+        "dem_votes": 957,
+        "rep_votes": 4386,
+        "other_votes": 144,
+        "total_votes": 5487,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 3429,
+        "margin_pct": 62.493165664297436,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "38": {
+        "dem_votes": 1814,
+        "rep_votes": 1792,
+        "other_votes": 92,
+        "total_votes": 3698,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": -22,
+        "margin_pct": -0.5949161709031909,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f4c9c5"
+        }
+      },
+      "39": {
+        "dem_votes": 1003,
+        "rep_votes": 3198,
+        "other_votes": 135,
+        "total_votes": 4336,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 2195,
+        "margin_pct": 50.62269372693727,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "40": {
+        "dem_votes": 562,
+        "rep_votes": 636,
+        "other_votes": 52,
+        "total_votes": 1250,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 74,
+        "margin_pct": 5.92,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "41": {
+        "dem_votes": 1562,
+        "rep_votes": 1164,
+        "other_votes": 92,
+        "total_votes": 2818,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": -398,
+        "margin_pct": -14.123491838183108,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "42": {
+        "dem_votes": 3121,
+        "rep_votes": 2282,
+        "other_votes": 103,
+        "total_votes": 5506,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelea",
+        "margin": -839,
+        "margin_pct": -15.237922266618234,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "43": {
+        "dem_votes": 748,
+        "rep_votes": 2067,
+        "other_votes": 54,
+        "total_votes": 2869,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 1319,
+        "margin_pct": 45.97420704078076,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "44": {
+        "dem_votes": 636,
+        "rep_votes": 3739,
+        "other_votes": 240,
+        "total_votes": 4615,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 3103,
+        "margin_pct": 67.23726977248104,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "45": {
+        "dem_votes": 2025,
+        "rep_votes": 2821,
+        "other_votes": 136,
+        "total_votes": 4982,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 796,
+        "margin_pct": 15.977519068647132,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "46": {
+        "dem_votes": 2417,
+        "rep_votes": 173,
+        "other_votes": 2876,
+        "total_votes": 5466,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": -2244,
+        "margin_pct": -41.05378704720088,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "47": {
+        "dem_votes": 1081,
+        "rep_votes": 0,
+        "other_votes": 647,
+        "total_votes": 1728,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "",
+        "margin": -1081,
+        "margin_pct": -62.557870370370374,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "48": {
+        "dem_votes": 1890,
+        "rep_votes": 0,
+        "other_votes": 2838,
+        "total_votes": 4728,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": -1890,
+        "margin_pct": -39.974619289340104,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "49": {
+        "dem_votes": 2437,
+        "rep_votes": 0,
+        "other_votes": 1097,
+        "total_votes": 3534,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "",
+        "margin": -2437,
+        "margin_pct": -68.9586870401811,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "50": {
+        "dem_votes": 2776,
+        "rep_votes": 0,
+        "other_votes": 1128,
+        "total_votes": 3904,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "",
+        "margin": -2776,
+        "margin_pct": -71.10655737704919,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "51": {
+        "dem_votes": 871,
+        "rep_votes": 0,
+        "other_votes": 249,
+        "total_votes": 1120,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "",
+        "margin": -871,
+        "margin_pct": -77.76785714285714,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "52": {
+        "dem_votes": 1253,
+        "rep_votes": 2418,
+        "other_votes": 121,
+        "total_votes": 3792,
+        "dem_candidate": "Ron E. Dickey",
+        "rep_candidate": "Alan Nunnelee",
+        "margin": 1165,
+        "margin_pct": 30.72257383966245,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "53": {
+        "dem_votes": 775,
+        "rep_votes": 3051,
+        "other_votes": 88,
+        "total_votes": 3914,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 2276,
+        "margin_pct": 58.15022994379152,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "54": {
+        "dem_votes": 1696,
+        "rep_votes": 0,
+        "other_votes": 3249,
+        "total_votes": 4945,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Gregg Harper",
+        "margin": -1696,
+        "margin_pct": -34.297269969666324,
+        "winner": "OTHER",
+        "competitiveness": {
+          "color": "#9ca3af"
+        }
+      },
+      "55": {
+        "dem_votes": 2590,
+        "rep_votes": 0,
+        "other_votes": 1304,
+        "total_votes": 3894,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "",
+        "margin": -2590,
+        "margin_pct": -66.51258346173601,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "56": {
+        "dem_votes": 1721,
+        "rep_votes": 142,
+        "other_votes": 2742,
+        "total_votes": 4605,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Gregg Harper",
+        "margin": -1579,
+        "margin_pct": -34.28881650380022,
+        "winner": "OTHER",
+        "competitiveness": {
+          "color": "#9ca3af"
+        }
+      },
+      "57": {
+        "dem_votes": 2353,
+        "rep_votes": 366,
+        "other_votes": 853,
+        "total_votes": 3572,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Gregg Harper",
+        "margin": -1987,
+        "margin_pct": -55.627099664053745,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "58": {
+        "dem_votes": 217,
+        "rep_votes": 1617,
+        "other_votes": 39,
+        "total_votes": 1873,
+        "dem_candidate": "D.M. (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 1400,
+        "margin_pct": 74.74639615589963,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "59": {
+        "dem_votes": 645,
+        "rep_votes": 4390,
+        "other_votes": 231,
+        "total_votes": 5266,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 3745,
+        "margin_pct": 71.11659703759969,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "60": {
+        "dem_votes": 793,
+        "rep_votes": 3421,
+        "other_votes": 206,
+        "total_votes": 4420,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 2628,
+        "margin_pct": 59.457013574660635,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "61": {
+        "dem_votes": 411,
+        "rep_votes": 2854,
+        "other_votes": 156,
+        "total_votes": 3421,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 2443,
+        "margin_pct": 71.41186787489038,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "62": {
+        "dem_votes": 920,
+        "rep_votes": 3376,
+        "other_votes": 582,
+        "total_votes": 4878,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 2456,
+        "margin_pct": 50.34850348503485,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "63": {
+        "dem_votes": 3946,
+        "rep_votes": 0,
+        "other_votes": 2676,
+        "total_votes": 6622,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Gregg Harper",
+        "margin": -3946,
+        "margin_pct": -59.58924796134099,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "64": {
+        "dem_votes": 1751,
+        "rep_votes": 5367,
+        "other_votes": 167,
+        "total_votes": 7285,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 3616,
+        "margin_pct": 49.63623884694578,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "65": {
+        "dem_votes": 3603,
+        "rep_votes": 619,
+        "other_votes": 497,
+        "total_votes": 4719,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Gregg Harper",
+        "margin": -2984,
+        "margin_pct": -63.23373596100868,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "66": {
+        "dem_votes": 3439,
+        "rep_votes": 0,
+        "other_votes": 2150,
+        "total_votes": 5589,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "",
+        "margin": -3439,
+        "margin_pct": -61.531579889067814,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "67": {
+        "dem_votes": 3488,
+        "rep_votes": 202,
+        "other_votes": 131,
+        "total_votes": 3821,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Gregg Harper",
+        "margin": -3286,
+        "margin_pct": -85.99842973043705,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "68": {
+        "dem_votes": 1932,
+        "rep_votes": 930,
+        "other_votes": 113,
+        "total_votes": 2975,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Gregg Harper",
+        "margin": -1002,
+        "margin_pct": -33.680672268907564,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "69": {
+        "dem_votes": 3333,
+        "rep_votes": 0,
+        "other_votes": 276,
+        "total_votes": 3609,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "",
+        "margin": -3333,
+        "margin_pct": -92.35245220282626,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "70": {
+        "dem_votes": 4131,
+        "rep_votes": 0,
+        "other_votes": 846,
+        "total_votes": 4977,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "",
+        "margin": -4131,
+        "margin_pct": -83.00180831826401,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "71": {
+        "dem_votes": 2864,
+        "rep_votes": 0,
+        "other_votes": 1162,
+        "total_votes": 4026,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Gregg Harper",
+        "margin": -2864,
+        "margin_pct": -71.13760556383507,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "72": {
+        "dem_votes": 3236,
+        "rep_votes": 1136,
+        "other_votes": 152,
+        "total_votes": 4524,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Gregg Harper",
+        "margin": -2100,
+        "margin_pct": -46.41909814323608,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "73": {
+        "dem_votes": 487,
+        "rep_votes": 2057,
+        "other_votes": 76,
+        "total_votes": 2620,
+        "dem_candidate": "D.M. (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 1570,
+        "margin_pct": 59.92366412213741,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "74": {
+        "dem_votes": 726,
+        "rep_votes": 4750,
+        "other_votes": 325,
+        "total_votes": 5801,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 4024,
+        "margin_pct": 69.36735045681779,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "75": {
+        "dem_votes": 1594,
+        "rep_votes": 2892,
+        "other_votes": 543,
+        "total_votes": 5029,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 1298,
+        "margin_pct": 25.810300258500696,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "76": {
+        "dem_votes": 3352,
+        "rep_votes": 0,
+        "other_votes": 1573,
+        "total_votes": 4925,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Gregg Harper",
+        "margin": -3352,
+        "margin_pct": -68.06091370558376,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "77": {
+        "dem_votes": 1665,
+        "rep_votes": 4348,
+        "other_votes": 201,
+        "total_votes": 6214,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 2683,
+        "margin_pct": 43.17669777920824,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "78": {
+        "dem_votes": 1527,
+        "rep_votes": 2266,
+        "other_votes": 605,
+        "total_votes": 4398,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 739,
+        "margin_pct": 16.803092314688495,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "79": {
+        "dem_votes": 1585,
+        "rep_votes": 4334,
+        "other_votes": 407,
+        "total_votes": 6326,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 2749,
+        "margin_pct": 43.455580145431554,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "80": {
+        "dem_votes": 2861,
+        "rep_votes": 1543,
+        "other_votes": 200,
+        "total_votes": 4604,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarthy Palazzo",
+        "margin": -1318,
+        "margin_pct": -28.627280625543005,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "81": {
+        "dem_votes": 958,
+        "rep_votes": 4406,
+        "other_votes": 128,
+        "total_votes": 5492,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 3448,
+        "margin_pct": 62.7822286962855,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "82": {
+        "dem_votes": 1648,
+        "rep_votes": 1137,
+        "other_votes": 73,
+        "total_votes": 2858,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": -511,
+        "margin_pct": -17.879636109167247,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "83": {
+        "dem_votes": 857,
+        "rep_votes": 5113,
+        "other_votes": 171,
+        "total_votes": 6141,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 4256,
+        "margin_pct": 69.30467350594365,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "84": {
+        "dem_votes": 1790,
+        "rep_votes": 3995,
+        "other_votes": 158,
+        "total_votes": 5943,
+        "dem_candidate": "Gouglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 2205,
+        "margin_pct": 37.102473498233216,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "85": {
+        "dem_votes": 1435,
+        "rep_votes": 795,
+        "other_votes": 987,
+        "total_votes": 3217,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Gregg Harper",
+        "margin": -640,
+        "margin_pct": -19.89431147031396,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "86": {
+        "dem_votes": 831,
+        "rep_votes": 1940,
+        "other_votes": 76,
+        "total_votes": 2847,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 1109,
+        "margin_pct": 38.953284158763616,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "87": {
+        "dem_votes": 792,
+        "rep_votes": 4200,
+        "other_votes": 264,
+        "total_votes": 5256,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 3408,
+        "margin_pct": 64.84018264840182,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "88": {
+        "dem_votes": 705,
+        "rep_votes": 4521,
+        "other_votes": 330,
+        "total_votes": 5556,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarthy Palazzo",
+        "margin": 3816,
+        "margin_pct": 68.68250539956804,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "89": {
+        "dem_votes": 866,
+        "rep_votes": 3722,
+        "other_votes": 252,
+        "total_votes": 4840,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarthy Palazzo",
+        "margin": 2856,
+        "margin_pct": 59.008264462809926,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "90": {
+        "dem_votes": 1586,
+        "rep_votes": 3378,
+        "other_votes": 238,
+        "total_votes": 5202,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 1792,
+        "margin_pct": 34.448289119569395,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "91": {
+        "dem_votes": 1626,
+        "rep_votes": 1821,
+        "other_votes": 95,
+        "total_votes": 3542,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 195,
+        "margin_pct": 5.505364201016375,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "92": {
+        "dem_votes": 1272,
+        "rep_votes": 3634,
+        "other_votes": 827,
+        "total_votes": 5733,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 2362,
+        "margin_pct": 41.20006977149834,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "93": {
+        "dem_votes": 985,
+        "rep_votes": 3840,
+        "other_votes": 343,
+        "total_votes": 5168,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 2855,
+        "margin_pct": 55.2438080495356,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "94": {
+        "dem_votes": 2921,
+        "rep_votes": 1745,
+        "other_votes": 195,
+        "total_votes": 4861,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": -1176,
+        "margin_pct": -24.192552972639376,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "95": {
+        "dem_votes": 646,
+        "rep_votes": 3287,
+        "other_votes": 289,
+        "total_votes": 4222,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 2641,
+        "margin_pct": 62.55329227854097,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "96": {
+        "dem_votes": 1506,
+        "rep_votes": 2370,
+        "other_votes": 117,
+        "total_votes": 3993,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 864,
+        "margin_pct": 21.63786626596544,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "97": {
+        "dem_votes": 1030,
+        "rep_votes": 4082,
+        "other_votes": 127,
+        "total_votes": 5239,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 3052,
+        "margin_pct": 58.25539225042947,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "98": {
+        "dem_votes": 1246,
+        "rep_votes": 996,
+        "other_votes": 60,
+        "total_votes": 2302,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": -250,
+        "margin_pct": -10.860121633362294,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "99": {
+        "dem_votes": 1359,
+        "rep_votes": 3736,
+        "other_votes": 175,
+        "total_votes": 5270,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 2377,
+        "margin_pct": 45.10436432637571,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "100": {
+        "dem_votes": 1247,
+        "rep_votes": 4216,
+        "other_votes": 169,
+        "total_votes": 5632,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 2969,
+        "margin_pct": 52.71661931818182,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "101": {
+        "dem_votes": 635,
+        "rep_votes": 3050,
+        "other_votes": 203,
+        "total_votes": 3888,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 2415,
+        "margin_pct": 62.1141975308642,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "102": {
+        "dem_votes": 37,
+        "rep_votes": 55,
+        "other_votes": 6,
+        "total_votes": 98,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 18,
+        "margin_pct": 18.367346938775512,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "103": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "Douglas MacArthur (Doug) Magee",
+        "rep_candidate": "Gregg Harper",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "104": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "105": {
+        "dem_votes": 314,
+        "rep_votes": 2246,
+        "other_votes": 107,
+        "total_votes": 2667,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 1932,
+        "margin_pct": 72.44094488188976,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "106": {
+        "dem_votes": 932,
+        "rep_votes": 3547,
+        "other_votes": 298,
+        "total_votes": 4777,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 2615,
+        "margin_pct": 54.74146954155328,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "107": {
+        "dem_votes": 320,
+        "rep_votes": 2224,
+        "other_votes": 146,
+        "total_votes": 2690,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 1904,
+        "margin_pct": 70.78066914498142,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "108": {
+        "dem_votes": 807,
+        "rep_votes": 3367,
+        "other_votes": 221,
+        "total_votes": 4395,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 2560,
+        "margin_pct": 58.24800910125142,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "109": {
+        "dem_votes": 437,
+        "rep_votes": 4834,
+        "other_votes": 275,
+        "total_votes": 5546,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 4397,
+        "margin_pct": 79.28236566895059,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "110": {
+        "dem_votes": 2966,
+        "rep_votes": 1486,
+        "other_votes": 142,
+        "total_votes": 4594,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": -1480,
+        "margin_pct": -32.21593382673052,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "111": {
+        "dem_votes": 1096,
+        "rep_votes": 5399,
+        "other_votes": 335,
+        "total_votes": 6830,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 4303,
+        "margin_pct": 63.001464128843345,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "112": {
+        "dem_votes": 939,
+        "rep_votes": 2939,
+        "other_votes": 235,
+        "total_votes": 4113,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 2000,
+        "margin_pct": 48.62630683199611,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "113": {
+        "dem_votes": 201,
+        "rep_votes": 823,
+        "other_votes": 93,
+        "total_votes": 1117,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 622,
+        "margin_pct": 55.68487018800358,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "114": {
+        "dem_votes": 760,
+        "rep_votes": 2914,
+        "other_votes": 305,
+        "total_votes": 3979,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 2154,
+        "margin_pct": 54.134204574013566,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "115": {
+        "dem_votes": 890,
+        "rep_votes": 1291,
+        "other_votes": 175,
+        "total_votes": 2356,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 401,
+        "margin_pct": 17.02037351443124,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "116": {
+        "dem_votes": 685,
+        "rep_votes": 2821,
+        "other_votes": 272,
+        "total_votes": 3778,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 2136,
+        "margin_pct": 56.53785071466384,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "117": {
+        "dem_votes": 1105,
+        "rep_votes": 2816,
+        "other_votes": 325,
+        "total_votes": 4246,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 1711,
+        "margin_pct": 40.29674988224211,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "118": {
+        "dem_votes": 1166,
+        "rep_votes": 2271,
+        "other_votes": 270,
+        "total_votes": 3707,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 1105,
+        "margin_pct": 29.808470461289456,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "119": {
+        "dem_votes": 1667,
+        "rep_votes": 596,
+        "other_votes": 111,
+        "total_votes": 2374,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": -1071,
+        "margin_pct": -45.113732097725354,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "120": {
+        "dem_votes": 589,
+        "rep_votes": 1798,
+        "other_votes": 185,
+        "total_votes": 2572,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 1209,
+        "margin_pct": 47.00622083981337,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "121": {
+        "dem_votes": 598,
+        "rep_votes": 1932,
+        "other_votes": 150,
+        "total_votes": 2680,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 1334,
+        "margin_pct": 49.776119402985074,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "122": {
+        "dem_votes": 1312,
+        "rep_votes": 2892,
+        "other_votes": 391,
+        "total_votes": 4595,
+        "dem_candidate": "Matt Moore",
+        "rep_candidate": "Steven McCarty Palazzo",
+        "margin": 1580,
+        "margin_pct": 34.38520130576714,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "historical_house_projection": true,
+    "match_coverage_pct": 79.23657028257374,
+    "matched_precinct_keys": 1384,
+    "district_lines_year": 2022
+  }
+}

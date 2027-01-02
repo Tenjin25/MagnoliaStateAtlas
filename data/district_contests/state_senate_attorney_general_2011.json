@@ -551,14 +551,14 @@
         }
       },
       "40": {
-        "dem_votes": 5818,
-        "rep_votes": 8010,
+        "dem_votes": 5977,
+        "rep_votes": 8083,
         "other_votes": 0,
-        "total_votes": 13828,
+        "total_votes": 14060,
         "dem_candidate": "Jim Hood",
         "rep_candidate": "Steve Simpson",
-        "margin": 2192,
-        "margin_pct": 15.851894706392827,
+        "margin": 2106,
+        "margin_pct": 14.978662873399715,
         "winner": "REP",
         "competitiveness": {
           "color": "#e93a2d"
@@ -737,8 +737,8 @@
   "meta": {
     "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
     "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
-    "match_coverage_pct": 77.75456728936766,
-    "matched_precinct_keys": 1388,
+    "match_coverage_pct": 77.78096353108897,
+    "matched_precinct_keys": 1389,
     "district_lines_year": 2022
   }
 }

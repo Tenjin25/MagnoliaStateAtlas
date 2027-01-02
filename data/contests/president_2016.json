@@ -25917,12 +25917,12 @@
     "HARRISON": {
       "dem_votes": 21169,
       "rep_votes": 40354,
-      "other_votes": 1792,
-      "total_votes": 63315,
+      "other_votes": 1790,
+      "total_votes": 63313,
       "dem_candidate": "Hillary Clinton",
       "rep_candidate": "Donald J. Trump",
       "margin": 19185,
-      "margin_pct": 30.300876569533287,
+      "margin_pct": 30.30183374662392,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -26361,12 +26361,12 @@
     "RANKIN": {
       "dem_votes": 14110,
       "rep_votes": 47178,
-      "other_votes": 1534,
-      "total_votes": 62822,
+      "other_votes": 1480,
+      "total_votes": 62768,
       "dem_candidate": "Hillary Clinton",
       "rep_candidate": "Donald J. Trump",
       "margin": 33068,
-      "margin_pct": 52.63761102798383,
+      "margin_pct": 52.682895743053784,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -26421,12 +26421,12 @@
     "STONE": {
       "dem_votes": 1573,
       "rep_votes": 5306,
-      "other_votes": 167,
-      "total_votes": 7046,
+      "other_votes": 166,
+      "total_votes": 7045,
       "dem_candidate": "Hillary Clinton",
       "rep_candidate": "Donald J. Trump",
       "margin": 3733,
-      "margin_pct": 52.98041441952881,
+      "margin_pct": 52.987934705464866,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -26493,12 +26493,12 @@
     "TUNICA": {
       "dem_votes": 2667,
       "rep_votes": 853,
-      "other_votes": 48,
-      "total_votes": 3568,
+      "other_votes": 47,
+      "total_votes": 3567,
       "dem_candidate": "Hillary Clinton",
       "rep_candidate": "Donald J. Trump",
       "margin": -1814,
-      "margin_pct": -50.84080717488789,
+      "margin_pct": -50.85506027474068,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -26577,12 +26577,12 @@
     "WILKINSON": {
       "dem_votes": 2857,
       "rep_votes": 1318,
-      "other_votes": 47,
-      "total_votes": 4222,
+      "other_votes": 43,
+      "total_votes": 4218,
       "dem_candidate": "Hillary Clinton",
       "rep_candidate": "Donald J. Trump",
       "margin": -1539,
-      "margin_pct": -36.451918522027476,
+      "margin_pct": -36.486486486486484,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -26625,11 +26625,12 @@
   },
   "meta": {
     "source": "OpenElections Mississippi",
+    "county_source": "OpenElections Mississippi county returns with precinct totals where needed",
     "office": "president",
     "precinct_bridge": "VEST election-year precinct boundaries, area-weighted to 2020 Census VTDs",
     "dem_total": 485131,
     "rep_total": 700714,
-    "other_total": 23574,
-    "total_votes": 1209419
+    "other_total": 23512,
+    "total_votes": 1209357
   }
 }

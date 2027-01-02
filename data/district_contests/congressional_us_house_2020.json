@@ -1,0 +1,73 @@
+{
+  "year": 2020,
+  "scope": "congressional",
+  "contest_type": "us_house",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 99876,
+        "rep_votes": 223514,
+        "other_votes": 0,
+        "total_votes": 323390,
+        "dem_candidate": "Antonia Eliason",
+        "rep_candidate": "Trent Kelly",
+        "margin": 123638,
+        "margin_pct": 38.23185627261201,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "2": {
+        "dem_votes": 211368,
+        "rep_votes": 116993,
+        "other_votes": 0,
+        "total_votes": 328361,
+        "dem_candidate": "Bennie G Thompson",
+        "rep_candidate": "Brian Flowers",
+        "margin": -94375,
+        "margin_pct": -28.741232972247012,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "3": {
+        "dem_votes": 109878,
+        "rep_votes": 224218,
+        "other_votes": 0,
+        "total_votes": 334096,
+        "dem_candidate": "Dorothy Dot Benford",
+        "rep_candidate": "Michael Guest",
+        "margin": 114340,
+        "margin_pct": 34.22369618313299,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "4": {
+        "dem_votes": 0,
+        "rep_votes": 241303,
+        "other_votes": 0,
+        "total_votes": 241303,
+        "dem_candidate": "Dorothy Dot Benford",
+        "rep_candidate": "Steven M Palazzo",
+        "margin": 241303,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "VEST election-year precinct boundaries, area-weighted to 2020 Census VTDs",
+    "historical_house_projection": true,
+    "match_coverage_pct": 99.94331536691084,
+    "matched_precinct_keys": 1827,
+    "district_lines_year": 2022
+  }
+}

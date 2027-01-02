@@ -33,14 +33,14 @@
         }
       },
       "3": {
-        "dem_votes": 103797,
-        "rep_votes": 145592,
-        "other_votes": 3177,
-        "total_votes": 252566,
+        "dem_votes": 106650,
+        "rep_votes": 147295,
+        "other_votes": 3225,
+        "total_votes": 257170,
         "dem_candidate": "Michael A. Chiaradio",
         "rep_candidate": "Michael Guest",
-        "margin": 41795,
-        "margin_pct": 16.548149790549797,
+        "margin": 40645,
+        "margin_pct": 15.804720612824202,
         "winner": "REP",
         "competitiveness": {
           "color": "#e93a2d"

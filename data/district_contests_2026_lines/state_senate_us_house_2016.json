@@ -1,0 +1,717 @@
+{
+  "year": 2016,
+  "scope": "state_senate",
+  "contest_type": "us_house",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 5522,
+        "rep_votes": 13836,
+        "other_votes": 870,
+        "total_votes": 20228,
+        "dem_candidate": "Jacob Owens",
+        "rep_candidate": "Trent Kelly",
+        "margin": 8314,
+        "margin_pct": 41.101443543602926,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 5904,
+        "rep_votes": 13768,
+        "other_votes": 887,
+        "total_votes": 20559,
+        "dem_candidate": "Jacob Owens",
+        "rep_candidate": "Trent Kelly",
+        "margin": 7864,
+        "margin_pct": 38.250887689089936,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "3": {
+        "dem_votes": 6012,
+        "rep_votes": 17630,
+        "other_votes": 783,
+        "total_votes": 24425,
+        "dem_candidate": "Jacob Owens",
+        "rep_candidate": "Trent Kelly",
+        "margin": 11618,
+        "margin_pct": 47.56601842374616,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 4014,
+        "rep_votes": 18235,
+        "other_votes": 685,
+        "total_votes": 22934,
+        "dem_candidate": "Jacob Owens",
+        "rep_candidate": "Trent Kelly",
+        "margin": 14221,
+        "margin_pct": 62.00837184965553,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "5": {
+        "dem_votes": 2865,
+        "rep_votes": 20618,
+        "other_votes": 689,
+        "total_votes": 24172,
+        "dem_candidate": "Jacob Owens",
+        "rep_candidate": "Trent Kelly",
+        "margin": 17753,
+        "margin_pct": 73.4444812179381,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "6": {
+        "dem_votes": 3772,
+        "rep_votes": 19623,
+        "other_votes": 515,
+        "total_votes": 23910,
+        "dem_candidate": "Jacob Owens",
+        "rep_candidate": "Trent Kelly",
+        "margin": 15851,
+        "margin_pct": 66.29443747386031,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "7": {
+        "dem_votes": 8020,
+        "rep_votes": 13272,
+        "other_votes": 537,
+        "total_votes": 21829,
+        "dem_candidate": "Jacob Owens",
+        "rep_candidate": "Trent Kelly",
+        "margin": 5252,
+        "margin_pct": 24.059737047047506,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "8": {
+        "dem_votes": 5550,
+        "rep_votes": 13004,
+        "other_votes": 575,
+        "total_votes": 19129,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Trent Kelly",
+        "margin": 7454,
+        "margin_pct": 38.96701343509854,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "9": {
+        "dem_votes": 6539,
+        "rep_votes": 11295,
+        "other_votes": 879,
+        "total_votes": 18713,
+        "dem_candidate": "Jacob Owens",
+        "rep_candidate": "Trent Kelly",
+        "margin": 4756,
+        "margin_pct": 25.415486560145357,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "10": {
+        "dem_votes": 8651,
+        "rep_votes": 14696,
+        "other_votes": 957,
+        "total_votes": 24304,
+        "dem_candidate": "Jacob Owens",
+        "rep_candidate": "Trent Kelly",
+        "margin": 6045,
+        "margin_pct": 24.872448979591837,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "11": {
+        "dem_votes": 12020,
+        "rep_votes": 6037,
+        "other_votes": 747,
+        "total_votes": 18804,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Trent Kelly",
+        "margin": -5983,
+        "margin_pct": -31.817698362050628,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "12": {
+        "dem_votes": 15940,
+        "rep_votes": 5362,
+        "other_votes": 712,
+        "total_votes": 22014,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "John Bouie II",
+        "margin": -10578,
+        "margin_pct": -48.05124011992368,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "13": {
+        "dem_votes": 15468,
+        "rep_votes": 5153,
+        "other_votes": 774,
+        "total_votes": 21395,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "John Bouie ii",
+        "margin": -10315,
+        "margin_pct": -48.21219911194204,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "14": {
+        "dem_votes": 6035,
+        "rep_votes": 7561,
+        "other_votes": 988,
+        "total_votes": 14584,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "John Bouie ii",
+        "margin": 1526,
+        "margin_pct": 10.46352166758091,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "15": {
+        "dem_votes": 3301,
+        "rep_votes": 8329,
+        "other_votes": 385,
+        "total_votes": 12015,
+        "dem_candidate": "Jacob Owens",
+        "rep_candidate": "Trent Kelly",
+        "margin": 5028,
+        "margin_pct": 41.84769038701623,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "16": {
+        "dem_votes": 9521,
+        "rep_votes": 7003,
+        "other_votes": 555,
+        "total_votes": 17079,
+        "dem_candidate": "Jacob Owens",
+        "rep_candidate": "Trent Kelly",
+        "margin": -2518,
+        "margin_pct": -14.743251946835295,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "17": {
+        "dem_votes": 7135,
+        "rep_votes": 14829,
+        "other_votes": 727,
+        "total_votes": 22691,
+        "dem_candidate": "Jacob Owens",
+        "rep_candidate": "Trent Kelly",
+        "margin": 7694,
+        "margin_pct": 33.90771671587854,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "18": {
+        "dem_votes": 6229,
+        "rep_votes": 13820,
+        "other_votes": 922,
+        "total_votes": 20971,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Gregg Harper",
+        "margin": 7591,
+        "margin_pct": 36.19760621811072,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "19": {
+        "dem_votes": 5072,
+        "rep_votes": 13973,
+        "other_votes": 834,
+        "total_votes": 19879,
+        "dem_candidate": "Jacob Owens",
+        "rep_candidate": "Trent Kelly",
+        "margin": 8901,
+        "margin_pct": 44.77589415966598,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "20": {
+        "dem_votes": 4015,
+        "rep_votes": 19237,
+        "other_votes": 962,
+        "total_votes": 24214,
+        "dem_candidate": "Dennis C. Quinn",
+        "rep_candidate": "Gregg Harper",
+        "margin": 15222,
+        "margin_pct": 62.864458577682335,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "21": {
+        "dem_votes": 18629,
+        "rep_votes": 6894,
+        "other_votes": 957,
+        "total_votes": 26480,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "John Bouie ii",
+        "margin": -11735,
+        "margin_pct": -44.316465256797585,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "22": {
+        "dem_votes": 11676,
+        "rep_votes": 10728,
+        "other_votes": 668,
+        "total_votes": 23072,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Gregg Harper",
+        "margin": -948,
+        "margin_pct": -4.108876560332871,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "23": {
+        "dem_votes": 11578,
+        "rep_votes": 11498,
+        "other_votes": 1217,
+        "total_votes": 24293,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "John Bouie II",
+        "margin": -80,
+        "margin_pct": -0.32931297081463795,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "24": {
+        "dem_votes": 15770,
+        "rep_votes": 7144,
+        "other_votes": 963,
+        "total_votes": 23877,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "John Bouie II",
+        "margin": -8626,
+        "margin_pct": -36.12681660175064,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "25": {
+        "dem_votes": 4129,
+        "rep_votes": 19169,
+        "other_votes": 571,
+        "total_votes": 23869,
+        "dem_candidate": "Dennis C. Quinn",
+        "rep_candidate": "Gregg Harper",
+        "margin": 15040,
+        "margin_pct": 63.010599522393065,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "26": {
+        "dem_votes": 1331,
+        "rep_votes": 1239,
+        "other_votes": 103,
+        "total_votes": 2673,
+        "dem_candidate": "Dennis C. Quinn",
+        "rep_candidate": "Gregg Harper",
+        "margin": -92,
+        "margin_pct": -3.4418256640478866,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "29": {
+        "dem_votes": 0,
+        "rep_votes": 3685,
+        "other_votes": 0,
+        "total_votes": 3685,
+        "dem_candidate": "Dennis C. Quinn",
+        "rep_candidate": "Gregg Harper",
+        "margin": 3685,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "30": {
+        "dem_votes": 3688,
+        "rep_votes": 13606,
+        "other_votes": 739,
+        "total_votes": 18033,
+        "dem_candidate": "Dennis C. Quinn",
+        "rep_candidate": "Gregg Harper",
+        "margin": 9918,
+        "margin_pct": 54.99916819164864,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "31": {
+        "dem_votes": 5822,
+        "rep_votes": 15741,
+        "other_votes": 694,
+        "total_votes": 22257,
+        "dem_candidate": "Dennis C. Quinn",
+        "rep_candidate": "Gregg Harper",
+        "margin": 9919,
+        "margin_pct": 44.565754594060294,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "32": {
+        "dem_votes": 11985,
+        "rep_votes": 9658,
+        "other_votes": 740,
+        "total_votes": 22383,
+        "dem_candidate": "Dennis C. Quinn",
+        "rep_candidate": "Gregg Harper",
+        "margin": -2327,
+        "margin_pct": -10.39628289326721,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "33": {
+        "dem_votes": 4613,
+        "rep_votes": 18379,
+        "other_votes": 778,
+        "total_votes": 23770,
+        "dem_candidate": "Dennis C. Quinn",
+        "rep_candidate": "Gregg Harper",
+        "margin": 13766,
+        "margin_pct": 57.913336137989056,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "34": {
+        "dem_votes": 9046,
+        "rep_votes": 15434,
+        "other_votes": 1198,
+        "total_votes": 25678,
+        "dem_candidate": "Dennis C. Quinn",
+        "rep_candidate": "Gregg Harper",
+        "margin": 6388,
+        "margin_pct": 24.87732689461796,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "35": {
+        "dem_votes": 9856,
+        "rep_votes": 15082,
+        "other_votes": 963,
+        "total_votes": 25901,
+        "dem_candidate": "Dennis C. Quinn",
+        "rep_candidate": "Gregg Harper",
+        "margin": 5226,
+        "margin_pct": 20.176827149530908,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "36": {
+        "dem_votes": 4713,
+        "rep_votes": 20670,
+        "other_votes": 1090,
+        "total_votes": 26473,
+        "dem_candidate": "Dennis C. Quinn",
+        "rep_candidate": "Gregg Harper",
+        "margin": 15957,
+        "margin_pct": 60.27650814036944,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "37": {
+        "dem_votes": 11172,
+        "rep_votes": 7597,
+        "other_votes": 688,
+        "total_votes": 19457,
+        "dem_candidate": "Dennis C. Quinn",
+        "rep_candidate": "Gregg Harper",
+        "margin": -3575,
+        "margin_pct": -18.373850028267462,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "38": {
+        "dem_votes": 11086,
+        "rep_votes": 15903,
+        "other_votes": 1062,
+        "total_votes": 28051,
+        "dem_candidate": "Dennis C. Quinn",
+        "rep_candidate": "Gregg Harper",
+        "margin": 4817,
+        "margin_pct": 17.17229332287619,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "39": {
+        "dem_votes": 7552,
+        "rep_votes": 16766,
+        "other_votes": 726,
+        "total_votes": 25044,
+        "dem_candidate": "Dennis C. Quinn",
+        "rep_candidate": "Gregg Harper",
+        "margin": 9214,
+        "margin_pct": 36.79124740456796,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "40": {
+        "dem_votes": 3868,
+        "rep_votes": 17155,
+        "other_votes": 1321,
+        "total_votes": 22344,
+        "dem_candidate": "Mark Gladney",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 13287,
+        "margin_pct": 59.465628356605805,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "41": {
+        "dem_votes": 6218,
+        "rep_votes": 18458,
+        "other_votes": 1322,
+        "total_votes": 25998,
+        "dem_candidate": "Mark Gladney",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 12240,
+        "margin_pct": 47.08054465728133,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "42": {
+        "dem_votes": 5847,
+        "rep_votes": 17036,
+        "other_votes": 1659,
+        "total_votes": 24542,
+        "dem_candidate": "Mark Gladney",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 11189,
+        "margin_pct": 45.59123135848749,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "43": {
+        "dem_votes": 4963,
+        "rep_votes": 17854,
+        "other_votes": 1670,
+        "total_votes": 24487,
+        "dem_candidate": "Mark Gladney",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 12891,
+        "margin_pct": 52.644260219708414,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "44": {
+        "dem_votes": 6406,
+        "rep_votes": 11243,
+        "other_votes": 1471,
+        "total_votes": 19120,
+        "dem_candidate": "Mark Gladney",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 4837,
+        "margin_pct": 25.298117154811717,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "45": {
+        "dem_votes": 7262,
+        "rep_votes": 13026,
+        "other_votes": 1949,
+        "total_votes": 22237,
+        "dem_candidate": "Mark Gladney",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 5764,
+        "margin_pct": 25.92076269280928,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "46": {
+        "dem_votes": 4738,
+        "rep_votes": 14110,
+        "other_votes": 1489,
+        "total_votes": 20337,
+        "dem_candidate": "Mark Gladney",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 9372,
+        "margin_pct": 46.083493140581204,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "47": {
+        "dem_votes": 3267,
+        "rep_votes": 14882,
+        "other_votes": 1481,
+        "total_votes": 19630,
+        "dem_candidate": "Mark Gladney",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 11615,
+        "margin_pct": 59.16963830871116,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "48": {
+        "dem_votes": 7980,
+        "rep_votes": 10674,
+        "other_votes": 1502,
+        "total_votes": 20156,
+        "dem_candidate": "Mark Gladney",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 2694,
+        "margin_pct": 13.365747172057949,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "49": {
+        "dem_votes": 7331,
+        "rep_votes": 10764,
+        "other_votes": 1539,
+        "total_votes": 19634,
+        "dem_candidate": "Mark Gladney",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 3433,
+        "margin_pct": 17.48497504329225,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "50": {
+        "dem_votes": 4472,
+        "rep_votes": 7339,
+        "other_votes": 1068,
+        "total_votes": 12879,
+        "dem_candidate": "Mark Gladney",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 2867,
+        "margin_pct": 22.261045112198154,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "51": {
+        "dem_votes": 7723,
+        "rep_votes": 13675,
+        "other_votes": 1563,
+        "total_votes": 22961,
+        "dem_candidate": "Mark Gladney",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 5952,
+        "margin_pct": 25.922215931361876,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "52": {
+        "dem_votes": 5721,
+        "rep_votes": 10866,
+        "other_votes": 1409,
+        "total_votes": 17996,
+        "dem_candidate": "Mark Gladney",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 5145,
+        "margin_pct": 28.58968659702156,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "VEST election-year precinct boundaries, area-weighted to 2020 Census VTDs",
+    "historical_house_projection": true,
+    "match_coverage_pct": 89.52490533706478,
+    "matched_precinct_keys": 1661,
+    "district_lines_year": 2026
+  }
+}

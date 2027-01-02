@@ -1475,14 +1475,14 @@
         }
       },
       "106": {
-        "dem_votes": 1507,
-        "rep_votes": 4588,
-        "other_votes": 267,
-        "total_votes": 6362,
+        "dem_votes": 1640,
+        "rep_votes": 4681,
+        "other_votes": 275,
+        "total_votes": 6596,
         "dem_candidate": "Joel Gill",
         "rep_candidate": "Cindy Hyde-Smith",
-        "margin": 3081,
-        "margin_pct": 48.42816724300534,
+        "margin": 3041,
+        "margin_pct": 46.10369921164342,
         "winner": "REP",
         "competitiveness": {
           "color": "#67000d"
@@ -1717,8 +1717,8 @@
   "meta": {
     "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
     "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
-    "match_coverage_pct": 77.95271628012578,
-    "matched_precinct_keys": 1388,
+    "match_coverage_pct": 76.85417260204134,
+    "matched_precinct_keys": 1389,
     "district_lines_year": 2026
   }
 }

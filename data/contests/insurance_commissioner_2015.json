@@ -18054,6 +18054,18 @@
       "winner": "REP",
       "color": "#67000d"
     },
+    "PEARL RIVER": {
+      "dem_votes": 0,
+      "rep_votes": 8194,
+      "other_votes": 0,
+      "total_votes": 8194,
+      "dem_candidate": "",
+      "rep_candidate": "Mike Chaney",
+      "margin": 8194,
+      "margin_pct": 100.0,
+      "winner": "REP",
+      "color": "#67000d"
+    },
     "PERRY": {
       "dem_votes": 0,
       "rep_votes": 3586,
@@ -18146,6 +18158,18 @@
       "dem_candidate": "",
       "rep_candidate": "Mike Chaney",
       "margin": 1175,
+      "margin_pct": 100.0,
+      "winner": "REP",
+      "color": "#67000d"
+    },
+    "SIMPSON": {
+      "dem_votes": 0,
+      "rep_votes": 5660,
+      "other_votes": 0,
+      "total_votes": 5660,
+      "dem_candidate": "",
+      "rep_candidate": "Mike Chaney",
+      "margin": 5660,
       "margin_pct": 100.0,
       "winner": "REP",
       "color": "#67000d"
@@ -18369,11 +18393,12 @@
   },
   "meta": {
     "source": "OpenElections Mississippi",
+    "county_source": "OpenElections Mississippi county returns with precinct totals where needed",
     "office": "insurance_commissioner",
     "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
     "dem_total": 0,
-    "rep_total": 576560,
+    "rep_total": 590414,
     "other_total": 928,
-    "total_votes": 577488
+    "total_votes": 591342
   }
 }

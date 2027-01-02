@@ -26625,6 +26625,7 @@
   },
   "meta": {
     "source": "OpenElections Mississippi",
+    "county_source": "OpenElections Mississippi county returns with precinct totals where needed",
     "office": "treasurer",
     "precinct_bridge": "VEST election-year precinct boundaries, area-weighted to 2020 Census VTDs",
     "dem_total": 340962,

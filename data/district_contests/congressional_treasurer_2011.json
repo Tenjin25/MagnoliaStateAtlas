@@ -47,14 +47,14 @@
         }
       },
       "4": {
-        "dem_votes": 49601,
-        "rep_votes": 90316,
-        "other_votes": 5064,
-        "total_votes": 144981,
+        "dem_votes": 49739,
+        "rep_votes": 90398,
+        "other_votes": 5080,
+        "total_votes": 145217,
         "dem_candidate": "Connie Moran",
         "rep_candidate": "Lynn Fitch",
-        "margin": 40715,
-        "margin_pct": 28.08299018492078,
+        "margin": 40659,
+        "margin_pct": 27.998788020686284,
         "winner": "REP",
         "competitiveness": {
           "color": "#cb181d"
@@ -65,8 +65,8 @@
   "meta": {
     "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
     "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
-    "match_coverage_pct": 77.76884122728627,
-    "matched_precinct_keys": 1388,
+    "match_coverage_pct": 77.79588002108109,
+    "matched_precinct_keys": 1389,
     "district_lines_year": 2022
   }
 }

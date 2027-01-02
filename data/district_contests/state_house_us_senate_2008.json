@@ -61,14 +61,14 @@
         }
       },
       "5": {
-        "dem_votes": 4820,
-        "rep_votes": 2910,
+        "dem_votes": 5199,
+        "rep_votes": 3256,
         "other_votes": 0,
-        "total_votes": 7730,
+        "total_votes": 8455,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": -1910,
-        "margin_pct": -24.708926261319533,
+        "margin": -1943,
+        "margin_pct": -22.980484920165583,
         "winner": "DEM",
         "competitiveness": {
           "color": "#2876b5"
@@ -103,14 +103,14 @@
         }
       },
       "8": {
-        "dem_votes": 2280,
-        "rep_votes": 5592,
+        "dem_votes": 2367,
+        "rep_votes": 5863,
         "other_votes": 0,
-        "total_votes": 7872,
+        "total_votes": 8230,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": 3312,
-        "margin_pct": 42.073170731707314,
+        "margin": 3496,
+        "margin_pct": 42.47873633049818,
         "winner": "REP",
         "competitiveness": {
           "color": "#67000d"
@@ -131,17 +131,17 @@
         }
       },
       "10": {
-        "dem_votes": 0,
-        "rep_votes": 0,
+        "dem_votes": 1220,
+        "rep_votes": 2412,
         "other_votes": 0,
-        "total_votes": 0,
+        "total_votes": 3632,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": 0,
-        "margin_pct": 0,
-        "winner": "TIE",
+        "margin": 1192,
+        "margin_pct": 32.819383259911895,
+        "winner": "REP",
         "competitiveness": {
-          "color": "#f7f7f7"
+          "color": "#a50f15"
         }
       },
       "11": {
@@ -158,15 +158,29 @@
           "color": "#9ecae1"
         }
       },
-      "13": {
-        "dem_votes": 687,
-        "rep_votes": 3161,
+      "12": {
+        "dem_votes": 1181,
+        "rep_votes": 2629,
         "other_votes": 0,
-        "total_votes": 3848,
+        "total_votes": 3810,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": 2474,
-        "margin_pct": 64.29313929313929,
+        "margin": 1448,
+        "margin_pct": 38.00524934383202,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "13": {
+        "dem_votes": 2607,
+        "rep_votes": 6338,
+        "other_votes": 0,
+        "total_votes": 8945,
+        "dem_candidate": "Erik R. Fleming",
+        "rep_candidate": "Thad Cochran",
+        "margin": 3731,
+        "margin_pct": 41.71045276690889,
         "winner": "REP",
         "competitiveness": {
           "color": "#67000d"
@@ -299,14 +313,14 @@
         }
       },
       "23": {
-        "dem_votes": 1717,
-        "rep_votes": 5029,
+        "dem_votes": 1857,
+        "rep_votes": 6050,
         "other_votes": 0,
-        "total_votes": 6746,
+        "total_votes": 7907,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": 3312,
-        "margin_pct": 49.095760450637414,
+        "margin": 4193,
+        "margin_pct": 53.028961679524464,
         "winner": "REP",
         "competitiveness": {
           "color": "#67000d"
@@ -453,14 +467,14 @@
         }
       },
       "34": {
-        "dem_votes": 216,
-        "rep_votes": 680,
+        "dem_votes": 346,
+        "rep_votes": 910,
         "other_votes": 0,
-        "total_votes": 896,
+        "total_votes": 1256,
         "dem_candidate": "Erik R. Fleming",
         "rep_candidate": "Thad Cochran",
-        "margin": 464,
-        "margin_pct": 51.78571428571429,
+        "margin": 564,
+        "margin_pct": 44.904458598726116,
         "winner": "REP",
         "competitiveness": {
           "color": "#67000d"
@@ -1703,8 +1717,8 @@
   "meta": {
     "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
     "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
-    "match_coverage_pct": 72.54964757457456,
-    "matched_precinct_keys": 1159,
+    "match_coverage_pct": 65.3392952512618,
+    "matched_precinct_keys": 1173,
     "district_lines_year": 2022
   }
 }

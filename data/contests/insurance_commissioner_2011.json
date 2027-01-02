@@ -13416,6 +13416,20 @@
     },
     {
       "year": 2011,
+      "county": "PEARL RIVER - 000110",
+      "dem_votes": 132,
+      "rep_votes": 94,
+      "other_votes": 9,
+      "total_votes": 235,
+      "dem_candidate": "Louis Fondren",
+      "rep_candidate": "Mike Chaney",
+      "margin": -38,
+      "margin_pct": -16.170212765957448,
+      "winner": "DEM",
+      "color": "#3f8fc9"
+    },
+    {
+      "year": 2011,
       "county": "PEARL RIVER - 000130",
       "dem_votes": 60,
       "rep_votes": 244,
@@ -20423,6 +20437,7 @@
   },
   "meta": {
     "source": "OpenElections Mississippi",
+    "county_source": "OpenElections Mississippi county returns with precinct totals where needed",
     "office": "insurance_commissioner",
     "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
     "dem_total": 301185,

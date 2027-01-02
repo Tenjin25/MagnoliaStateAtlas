@@ -26597,6 +26597,7 @@
   },
   "meta": {
     "source": "OpenElections Mississippi",
+    "county_source": "OpenElections Mississippi county returns with precinct totals where needed",
     "office": "auditor",
     "precinct_bridge": "RDH election-year precincts, weighted to 2020 Census VTDs",
     "dem_total": 334418,

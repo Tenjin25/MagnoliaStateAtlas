@@ -723,7 +723,7 @@
   "meta": {
     "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
     "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
-    "match_coverage_pct": 70.56718061674009,
+    "match_coverage_pct": 68.9139279807624,
     "matched_precinct_keys": 1243,
     "district_lines_year": 2022
   }

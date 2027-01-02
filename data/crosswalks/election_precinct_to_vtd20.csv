@@ -97,6 +97,32 @@ year,county,source_precinct,precinct_key,match_method
 2008,CALHOUN,Calhoun City 4,CALHOUN - 000009,name
 2008,CALHOUN,Derma # 5,CALHOUN - 000008,name
 2008,CALHOUN,Vardaman,CALHOUN - 000007,name
+2008,CARROLL,430 School,CARROLL - 000108,legacy_vtd10_area
+2008,CARROLL,430 School,CARROLL - 000110,legacy_vtd10_area
+2008,CARROLL,430 School,CARROLL - 000111,legacy_vtd10_area
+2008,CARROLL,Black Hawk,CARROLL - 000110,legacy_vtd10_area
+2008,CARROLL,Calvary,CARROLL - 000103,legacy_vtd10_area
+2008,CARROLL,Carrollton,CARROLL - 000104,legacy_vtd10_area
+2008,CARROLL,Carrollton,CARROLL - 000106,legacy_vtd10_area
+2008,CARROLL,East Vaiden,CARROLL - 000114,legacy_vtd10_area
+2008,CARROLL,Fire Tower,CARROLL - 000108,legacy_vtd10_area
+2008,CARROLL,Gravel Hill,CARROLL - 000108,legacy_vtd10_area
+2008,CARROLL,Gravel Hill,CARROLL - 000109,legacy_vtd10_area
+2008,CARROLL,Jefferson,CARROLL - 000102,legacy_vtd10_area
+2008,CARROLL,Jefferson,CARROLL - 000103,legacy_vtd10_area
+2008,CARROLL,Mccarley,CARROLL - 000103,legacy_vtd10_area
+2008,CARROLL,Mccarley,CARROLL - 000105,legacy_vtd10_area
+2008,CARROLL,Mccarley,CARROLL - 000108,legacy_vtd10_area
+2008,CARROLL,North Carrollton,CARROLL - 000104,legacy_vtd10_area
+2008,CARROLL,North Carrollton,CARROLL - 000106,legacy_vtd10_area
+2008,CARROLL,North Carrollton,CARROLL - 000108,legacy_vtd10_area
+2008,CARROLL,Rays Shop,CARROLL - 000101,legacy_vtd10_area
+2008,CARROLL,Rays Shop,CARROLL - 000102,legacy_vtd10_area
+2008,CARROLL,Salem,CARROLL - 000112,legacy_vtd10_area
+2008,CARROLL,West Carroll,CARROLL - 000104,legacy_vtd10_area
+2008,CARROLL,West Carroll,CARROLL - 000107,legacy_vtd10_area
+2008,CARROLL,West Vaiden,CARROLL - 000112,legacy_vtd10_area
+2008,CARROLL,West Vaiden,CARROLL - 000113,legacy_vtd10_area
 2008,CHICKASAW,Anchor,CHICKASAW - 000113,name
 2008,CHICKASAW,Buena Vista,CHICKASAW - 000108,name
 2008,CHICKASAW,East Okolona,CHICKASAW - 000106,name
@@ -188,6 +214,29 @@ year,county,source_precinct,precinct_key,match_method
 2008,COPIAH,Shady Grove,COPIAH - 000205,name
 2008,COPIAH,Stronghope Union,COPIAH - 000202,name
 2008,COPIAH,Wesson,COPIAH - 000203,name
+2008,COVINGTON,Collins,COVINGTON - 000007,legacy_vtd10_area
+2008,COVINGTON,Collins,COVINGTON - 000016,legacy_vtd10_area
+2008,COVINGTON,Dry Creek,COVINGTON - 000009,legacy_vtd10_area
+2008,COVINGTON,Gilmer,COVINGTON - 000013,legacy_vtd10_area
+2008,COVINGTON,Gilmer,COVINGTON - 000015,legacy_vtd10_area
+2008,COVINGTON,Gilmer,COVINGTON - 000016,legacy_vtd10_area
+2008,COVINGTON,Lone Star / Black Jack,COVINGTON - 000010,legacy_vtd10_area
+2008,COVINGTON,Mitchell,COVINGTON - 000014,legacy_vtd10_area
+2008,COVINGTON,Mt Olive,COVINGTON - 000011,legacy_vtd10_area
+2008,COVINGTON,Mt Olive,COVINGTON - 000012,legacy_vtd10_area
+2008,COVINGTON,Okahay,COVINGTON - 000013,legacy_vtd10_area
+2008,COVINGTON,Okahay,COVINGTON - 000015,legacy_vtd10_area
+2008,COVINGTON,Richmond,COVINGTON - 000004,legacy_vtd10_area
+2008,COVINGTON,Rock Hill,COVINGTON - 000012,legacy_vtd10_area
+2008,COVINGTON,Sanford,COVINGTON - 000005,legacy_vtd10_area
+2008,COVINGTON,Seminary,COVINGTON - 000001,legacy_vtd10_area
+2008,COVINGTON,South Collins,COVINGTON - 000006,legacy_vtd10_area
+2008,COVINGTON,Station Creek,COVINGTON - 000016,legacy_vtd10_area
+2008,COVINGTON,Strahan,COVINGTON - 000002,legacy_vtd10_area
+2008,COVINGTON,West Collins,COVINGTON - 000001,legacy_vtd10_area
+2008,COVINGTON,West Collins,COVINGTON - 000007,legacy_vtd10_area
+2008,COVINGTON,Williamsburg,COVINGTON - 000008,legacy_vtd10_area
+2008,COVINGTON,Yawn,COVINGTON - 000013,legacy_vtd10_area
 2008,DESOTO,Bridgetown,DESOTO - 000503,name
 2008,DESOTO,Desoto Central,DESOTO - 000501,name
 2008,DESOTO,Elmore,DESOTO - 000207,name
@@ -255,6 +304,69 @@ year,county,source_precinct,precinct_key,match_method
 2008,GEORGE,Shipman,GEORGE - 000102,name
 2008,GEORGE,Twin Creek,GEORGE - 000502,name
 2008,GEORGE,Ward,GEORGE - 000103,name
+2008,GREENE,Jonathan,GREENE - 000502,legacy_vtd10_area
+2008,GREENE,Jones,GREENE - 000302,legacy_vtd10_area
+2008,GREENE,Jones,GREENE - 000303,legacy_vtd10_area
+2008,GREENE,Leaf,GREENE - 000503,legacy_vtd10_area
+2008,GREENE,Leaf,GREENE - 000504,legacy_vtd10_area
+2008,GREENE,Leakesville,GREENE - 000101,legacy_vtd10_area
+2008,GREENE,Maples,GREENE - 000403,legacy_vtd10_area
+2008,GREENE,Mclain,GREENE - 000503,legacy_vtd10_area
+2008,GREENE,Mclain,GREENE - 000504,legacy_vtd10_area
+2008,GREENE,Mutual Rights,GREENE - 000501,legacy_vtd10_area
+2008,GREENE,Mutual Rights,GREENE - 000502,legacy_vtd10_area
+2008,GREENE,North Leakesville,GREENE - 000201,legacy_vtd10_area
+2008,GREENE,Piave,GREENE - 000202,legacy_vtd10_area
+2008,GREENE,Piave,GREENE - 000303,legacy_vtd10_area
+2008,GREENE,State Line,GREENE - 000201,legacy_vtd10_area
+2008,GREENE,State Line,GREENE - 000202,legacy_vtd10_area
+2008,GREENE,State Line,GREENE - 000502,legacy_vtd10_area
+2008,GREENE,Vernal,GREENE - 000402,legacy_vtd10_area
+2008,GREENE,Vernal,GREENE - 000403,legacy_vtd10_area
+2008,GREENE,Wade,GREENE - 000304,legacy_vtd10_area
+2008,GREENE,Wade,GREENE - 000502,legacy_vtd10_area
+2008,GREENE,Washington Neely,GREENE - 000505,legacy_vtd10_area
+2008,GRENADA,Box 1 Vo-Tech Building,GRENADA - 000102,legacy_vtd10_area
+2008,GRENADA,Box 1 Vo-Tech Building,GRENADA - 000201,legacy_vtd10_area
+2008,GRENADA,Box 1 Vo-Tech Building,GRENADA - 000203,legacy_vtd10_area
+2008,GRENADA,Box 2 Grenada Co Office,GRENADA - 000201,legacy_vtd10_area
+2008,GRENADA,Box 2 Grenada Co Office,GRENADA - 000301,legacy_vtd10_area
+2008,GRENADA,Box 2 Grenada Co Office,GRENADA - 000401,legacy_vtd10_area
+2008,GRENADA,Box 3 City Auditorium,GRENADA - 000203,legacy_vtd10_area
+2008,GRENADA,Box 3 City Auditorium,GRENADA - 000301,legacy_vtd10_area
+2008,GRENADA,Box 3 City Auditorium,GRENADA - 000401,legacy_vtd10_area
+2008,GRENADA,Box 4 Carrie Dotson,GRENADA - 000401,legacy_vtd10_area
+2008,GRENADA,Box 4 Carrie Dotson,GRENADA - 000402,legacy_vtd10_area
+2008,GRENADA,Box 4 Carrie Dotson,GRENADA - 000501,legacy_vtd10_area
+2008,GRENADA,Box 4 Carrie Dotson,GRENADA - 000502,legacy_vtd10_area
+2008,GRENADA,Box 5 E O C Building,GRENADA - 000201,legacy_vtd10_area
+2008,GRENADA,Box 5 E O C Building,GRENADA - 000401,legacy_vtd10_area
+2008,GRENADA,Box 5 E O C Building,GRENADA - 000501,legacy_vtd10_area
+2008,GRENADA,Elliott Vol Fire Station,GRENADA - 000103,legacy_vtd10_area
+2008,GRENADA,Elliott Vol Fire Station,GRENADA - 000202,legacy_vtd10_area
+2008,GRENADA,Futheyville 1st Pentecost,GRENADA - 000202,legacy_vtd10_area
+2008,GRENADA,Futheyville 1st Pentecost,GRENADA - 000203,legacy_vtd10_area
+2008,GRENADA,Geeslin Fire Station,GRENADA - 000301,legacy_vtd10_area
+2008,GRENADA,Geeslin Fire Station,GRENADA - 000401,legacy_vtd10_area
+2008,GRENADA,Geeslin Fire Station,GRENADA - 000402,legacy_vtd10_area
+2008,GRENADA,Geeslin Fire Station,GRENADA - 000501,legacy_vtd10_area
+2008,GRENADA,Gore Springs Comm Center,GRENADA - 000102,legacy_vtd10_area
+2008,GRENADA,Gore Springs Comm Center,GRENADA - 000202,legacy_vtd10_area
+2008,GRENADA,Gore Springs Comm Center,GRENADA - 000203,legacy_vtd10_area
+2008,GRENADA,Gore Springs Comm Center,GRENADA - 000304,legacy_vtd10_area
+2008,GRENADA,Hardy - #2 Vol Geeslin Fire Station,GRENADA - 000301,legacy_vtd10_area
+2008,GRENADA,Hardy - #2 Vol Geeslin Fire Station,GRENADA - 000402,legacy_vtd10_area
+2008,GRENADA,Holcomb Community Center,GRENADA - 000501,legacy_vtd10_area
+2008,GRENADA,Holcomb Community Center,GRENADA - 000502,legacy_vtd10_area
+2008,GRENADA,Mt Nebo Parker's Grocery,GRENADA - 000202,legacy_vtd10_area
+2008,GRENADA,Mt Nebo Parker's Grocery,GRENADA - 000403,legacy_vtd10_area
+2008,GRENADA,Pleasant Grove Commun Cen,GRENADA - 000202,legacy_vtd10_area
+2008,GRENADA,Pleasant Grove Commun Cen,GRENADA - 000304,legacy_vtd10_area
+2008,GRENADA,Providence Gore Spr Comm,GRENADA - 000103,legacy_vtd10_area
+2008,GRENADA,Providence Gore Spr Comm,GRENADA - 000202,legacy_vtd10_area
+2008,GRENADA,Sweethome Hol# 2 Fire Stat,GRENADA - 000104,legacy_vtd10_area
+2008,GRENADA,Tie Plant School,GRENADA - 000102,legacy_vtd10_area
+2008,GRENADA,Tie Plant School,GRENADA - 000203,legacy_vtd10_area
 2008,HANCOCK,Arlington,HANCOCK - 000005,name
 2008,HANCOCK,Bayou Phillip,HANCOCK - 000013,name
 2008,HANCOCK,Catahoula,HANCOCK - 000021,name
@@ -516,6 +628,20 @@ year,county,source_precinct,precinct_key,match_method
 2008,KEMPER,Porterville,KEMPER - 000202,name
 2008,KEMPER,Preston,KEMPER - 000406,name
 2008,KEMPER,Satellite,KEMPER - 000301,name
+2008,LAFAYETTE,Abbeville,LAFAYETTE - 000302,name
+2008,LAFAYETTE,Airport Grocery,LAFAYETTE - 000502,name
+2008,LAFAYETTE,Anchor-Taylor 4,LAFAYETTE - 000405,name
+2008,LAFAYETTE,Burgess,LAFAYETTE - 000401,name
+2008,LAFAYETTE,College Hill,LAFAYETTE - 000303,name
+2008,LAFAYETTE,Harmontown,LAFAYETTE - 000301,name
+2008,LAFAYETTE,Oxford 1,LAFAYETTE - 000103,name
+2008,LAFAYETTE,Oxford 2,LAFAYETTE - 000202,name
+2008,LAFAYETTE,Oxford 4,LAFAYETTE - 000406,name
+2008,LAFAYETTE,Oxford 5,LAFAYETTE - 000506,name
+2008,LAFAYETTE,Paris,LAFAYETTE - 000501,name
+2008,LAFAYETTE,Philadelphia,LAFAYETTE - 000201,name
+2008,LAFAYETTE,Taylor 3,LAFAYETTE - 000402,name
+2008,LAFAYETTE,Tula,LAFAYETTE - 000504,name
 2008,LAMAR,Arnold Line,LAMAR - 000008,name
 2008,LAMAR,Baxterville,LAMAR - 000019,name
 2008,LAMAR,Bellevue,LAMAR - 000006,name
@@ -731,6 +857,46 @@ year,county,source_precinct,precinct_key,match_method
 2008,MARSHALL,5 Potts Camp,MARSHALL - 000502,reporting_label
 2008,MARSHALL,5 South Holly Springs,MARSHALL - 000501,reporting_label
 2008,MARSHALL,5 Waterford,MARSHALL - 000505,reporting_label
+2008,MONROE,Aberdeen Third 3f1,MONROE - 000306,legacy_vtd10_area
+2008,MONROE,Aberdeen Third 3f1,MONROE - 000401,legacy_vtd10_area
+2008,MONROE,Aberdeen Third 3f1,MONROE - 000407,legacy_vtd10_area
+2008,MONROE,Amory Fifth 5f1,MONROE - 000506,legacy_vtd10_area
+2008,MONROE,Amory First 1f1,MONROE - 000107,legacy_vtd10_area
+2008,MONROE,Amory First 1f1,MONROE - 000108,legacy_vtd10_area
+2008,MONROE,Amory First 1f1,MONROE - 000205,legacy_vtd10_area
+2008,MONROE,Amory First 1f1,MONROE - 000506,legacy_vtd10_area
+2008,MONROE,Amory Second 2f1,MONROE - 000205,legacy_vtd10_area
+2008,MONROE,Athens 3f2,MONROE - 000307,legacy_vtd10_area
+2008,MONROE,Bartahatchie 3f3,MONROE - 000302,legacy_vtd10_area
+2008,MONROE,Becker 2f2,MONROE - 000204,legacy_vtd10_area
+2008,MONROE,Becker 2f2,MONROE - 000307,legacy_vtd10_area
+2008,MONROE,Bigbee 1f2,MONROE - 000108,legacy_vtd10_area
+2008,MONROE,Boyds 1f3,MONROE - 000109,legacy_vtd10_area
+2008,MONROE,Central Grove 5f2,MONROE - 000502,legacy_vtd10_area
+2008,MONROE,Central Grove 5f2,MONROE - 000505,legacy_vtd10_area
+2008,MONROE,Darracott 4f3,MONROE - 000402,legacy_vtd10_area
+2008,MONROE,Gibson 4f4,MONROE - 000406,legacy_vtd10_area
+2008,MONROE,Greenwood Springs 2f3,MONROE - 000201,legacy_vtd10_area
+2008,MONROE,Greenwood Springs 2f3,MONROE - 000202,legacy_vtd10_area
+2008,MONROE,Greenwood Springs 2f3,MONROE - 000307,legacy_vtd10_area
+2008,MONROE,Hamilton 3f4,MONROE - 000304,legacy_vtd10_area
+2008,MONROE,Hatley 1f4,MONROE - 000105,legacy_vtd10_area
+2008,MONROE,Lackey 3f5,MONROE - 000304,legacy_vtd10_area
+2008,MONROE,Lackey 3f5,MONROE - 000305,legacy_vtd10_area
+2008,MONROE,Nettleton 5f3,MONROE - 000503,legacy_vtd10_area
+2008,MONROE,North Aberdeen 4f1,MONROE - 000407,legacy_vtd10_area
+2008,MONROE,Parham 1f5,MONROE - 000102,legacy_vtd10_area
+2008,MONROE,Parham 1f5,MONROE - 000103,legacy_vtd10_area
+2008,MONROE,Parham 1f5,MONROE - 000104,legacy_vtd10_area
+2008,MONROE,Parham 1f5,MONROE - 000105,legacy_vtd10_area
+2008,MONROE,Prairie 4f5,MONROE - 000405,legacy_vtd10_area
+2008,MONROE,Smithville 1f6,MONROE - 000102,legacy_vtd10_area
+2008,MONROE,South Aberdeen 4f2,MONROE - 000401,legacy_vtd10_area
+2008,MONROE,Williams 2f4,MONROE - 000103,legacy_vtd10_area
+2008,MONROE,Williams 2f4,MONROE - 000104,legacy_vtd10_area
+2008,MONROE,Willis 5f4,MONROE - 000501,legacy_vtd10_area
+2008,MONROE,Wren 5f5,MONROE - 000407,legacy_vtd10_area
+2008,MONROE,Wren 5f5,MONROE - 000505,legacy_vtd10_area
 2008,MONTGOMERY,Lodi,MONTGOMERY - 000303,name
 2008,MONTGOMERY,Mt. Pisgah,MONTGOMERY - 000101,name
 2008,MONTGOMERY,Nations,MONTGOMERY - 000403,name
@@ -784,6 +950,193 @@ year,county,source_precinct,precinct_key,match_method
 2008,NOXUBEE,Mashulaville,NOXUBEE - 000401,name
 2008,NOXUBEE,Prairie Point,NOXUBEE - 000103,name
 2008,NOXUBEE,Shuqualak,NOXUBEE - 000404,name
+2008,OKTIBBEHA,Bell Schoolhouse,OKTIBBEHA - 000303,legacy_vtd10_area
+2008,OKTIBBEHA,Center Grove/North Adaton,OKTIBBEHA - 000304,name
+2008,OKTIBBEHA,Central Starkville,OKTIBBEHA - 000501,legacy_vtd10_area
+2008,OKTIBBEHA,Craig Springs/South Bradley,OKTIBBEHA - 000403,name
+2008,OKTIBBEHA,East Starkville,OKTIBBEHA - 000301,legacy_vtd10_area
+2008,OKTIBBEHA,Gillespie,OKTIBBEHA - 000401,legacy_vtd10_area
+2008,OKTIBBEHA,Gillespie,OKTIBBEHA - 000502,legacy_vtd10_area
+2008,OKTIBBEHA,Hickory Grove/Southeast,OKTIBBEHA - 000203,vtd20_verified_alias
+2008,OKTIBBEHA,Maben,OKTIBBEHA - 000305,legacy_vtd10_area
+2008,OKTIBBEHA,North Longview,OKTIBBEHA - 000103,legacy_vtd10_area
+2008,OKTIBBEHA,North Starkville District 2,OKTIBBEHA - 000204,legacy_vtd10_area
+2008,OKTIBBEHA,North Starkville District 2,OKTIBBEHA - 000302,legacy_vtd10_area
+2008,OKTIBBEHA,North Starkville District 3,OKTIBBEHA - 000302,legacy_vtd10_area
+2008,OKTIBBEHA,Northeast Starkville,OKTIBBEHA - 000203,legacy_vtd10_area
+2008,OKTIBBEHA,Oktoc,OKTIBBEHA - 000504,legacy_vtd10_area
+2008,OKTIBBEHA,Osborn,OKTIBBEHA - 000201,legacy_vtd10_area
+2008,OKTIBBEHA,Self Creek/Double Springs,OKTIBBEHA - 000104,name
+2008,OKTIBBEHA,Sessums,OKTIBBEHA - 000503,legacy_vtd10_area
+2008,OKTIBBEHA,South Adaton,OKTIBBEHA - 000102,legacy_vtd10_area
+2008,OKTIBBEHA,South Longview,OKTIBBEHA - 000402,legacy_vtd10_area
+2008,OKTIBBEHA,South Longview,OKTIBBEHA - 000502,legacy_vtd10_area
+2008,OKTIBBEHA,South Starkville,OKTIBBEHA - 000101,legacy_vtd10_area
+2008,OKTIBBEHA,South Starkville,OKTIBBEHA - 000401,legacy_vtd10_area
+2008,OKTIBBEHA,South Starkville,OKTIBBEHA - 000502,legacy_vtd10_area
+2008,OKTIBBEHA,Sturgis/North Bradley,OKTIBBEHA - 000405,name
+2008,OKTIBBEHA,West Starkville,OKTIBBEHA - 000101,legacy_vtd10_area
+2008,OKTIBBEHA,West Starkville,OKTIBBEHA - 000302,legacy_vtd10_area
+2008,OKTIBBEHA,West Starkville,OKTIBBEHA - 000401,legacy_vtd10_area
+2008,PANOLA,Batesville # 3,PANOLA - 000306,legacy_vtd10_area
+2008,PANOLA,Cold Springs,PANOLA - 000106,legacy_vtd10_area
+2008,PANOLA,Cole's Point,PANOLA - 000402,legacy_vtd10_area
+2008,PANOLA,Como,PANOLA - 000103,legacy_vtd10_area
+2008,PANOLA,Courtland,PANOLA - 000305,legacy_vtd10_area
+2008,PANOLA,Crenshaw,PANOLA - 000202,legacy_vtd10_area
+2008,PANOLA,Curtis,PANOLA - 000207,legacy_vtd10_area
+2008,PANOLA,East Batesville,PANOLA - 000504,legacy_vtd10_area
+2008,PANOLA,East Batesville # 4,PANOLA - 000405,legacy_vtd10_area
+2008,PANOLA,East Sardis,PANOLA - 000101,legacy_vtd10_area
+2008,PANOLA,Enon,PANOLA - 000301,legacy_vtd10_area
+2008,PANOLA,Eureka,PANOLA - 000304,legacy_vtd10_area
+2008,PANOLA,Eureka,PANOLA - 000404,legacy_vtd10_area
+2008,PANOLA,Longtown,PANOLA - 000201,legacy_vtd10_area
+2008,PANOLA,Macedonia-Concord,PANOLA - 000207,legacy_vtd10_area
+2008,PANOLA,Macedonia-Concord,PANOLA - 000503,legacy_vtd10_area
+2008,PANOLA,Macedonia-Concord,PANOLA - 000504,legacy_vtd10_area
+2008,PANOLA,North Batesville # A,PANOLA - 000207,legacy_vtd10_area
+2008,PANOLA,North Batesville # A,PANOLA - 000504,legacy_vtd10_area
+2008,PANOLA,North Batesville # B,PANOLA - 000503,legacy_vtd10_area
+2008,PANOLA,North Springport,PANOLA - 000106,legacy_vtd10_area
+2008,PANOLA,North Springport,PANOLA - 000402,legacy_vtd10_area
+2008,PANOLA,Pleasant Grove,PANOLA - 000203,legacy_vtd10_area
+2008,PANOLA,Plesant Mount,PANOLA - 000105,legacy_vtd10_area
+2008,PANOLA,Pope,PANOLA - 000304,legacy_vtd10_area
+2008,PANOLA,Pope,PANOLA - 000307,legacy_vtd10_area
+2008,PANOLA,South Sardis,PANOLA - 000204,legacy_vtd10_area
+2008,PANOLA,South Springport,PANOLA - 000403,legacy_vtd10_area
+2008,PANOLA,Tocowa,PANOLA - 000303,legacy_vtd10_area
+2008,PANOLA,Tocowa,PANOLA - 000307,legacy_vtd10_area
+2008,PANOLA,West Sardis,PANOLA - 000101,legacy_vtd10_area
+2008,PEARL RIVER,Anchor Lake/West Union Beat 5,PEARL RIVER - 000527,legacy_vtd10_area
+2008,PEARL RIVER,Buck Branch Beat 2,PEARL RIVER - 000240,legacy_vtd10_area
+2008,PEARL RIVER,Buck Branch Beat 2,PEARL RIVER - 000250,legacy_vtd10_area
+2008,PEARL RIVER,Byrdline Beat 2,PEARL RIVER - 000269,legacy_vtd10_area
+2008,PEARL RIVER,Carriere Beat 5,PEARL RIVER - 000520,legacy_vtd10_area
+2008,PEARL RIVER,Carriere Beat 5,PEARL RIVER - 000527,legacy_vtd10_area
+2008,PEARL RIVER,Ceasar Beat 3,PEARL RIVER - 000320,legacy_vtd10_area
+2008,PEARL RIVER,Ceasar Beat 3,PEARL RIVER - 000321,legacy_vtd10_area
+2008,PEARL RIVER,Derby Bt. 1,PEARL RIVER - 000130,legacy_vtd10_area
+2008,PEARL RIVER,Ford's Creek Beat 2,PEARL RIVER - 000250,legacy_vtd10_area
+2008,PEARL RIVER,Gumpond Beat 3,PEARL RIVER - 000390,legacy_vtd10_area
+2008,PEARL RIVER,Henleyfield Beat 2,PEARL RIVER - 000280,legacy_vtd10_area
+2008,PEARL RIVER,Hickory Grove Beat 3,PEARL RIVER - 000390,legacy_vtd10_area
+2008,PEARL RIVER,Hide-A-Way/North Hill Bt. 5,PEARL RIVER - 000525,legacy_vtd10_area
+2008,PEARL RIVER,Hide-A-Way/North Hill Bt. 5,PEARL RIVER - 000527,legacy_vtd10_area
+2008,PEARL RIVER,Hide-A-Way/North Hill Bt. 5,PEARL RIVER - 000550,legacy_vtd10_area
+2008,PEARL RIVER,Mcneill Beat 3,PEARL RIVER - 000359,legacy_vtd10_area
+2008,PEARL RIVER,Mcneill Beat 5,PEARL RIVER - 000527,legacy_vtd10_area
+2008,PEARL RIVER,Mill Creek Beat 2,PEARL RIVER - 000210,legacy_vtd10_area
+2008,PEARL RIVER,Nicholson Beat 4,PEARL RIVER - 000420,legacy_vtd10_area
+2008,PEARL RIVER,Nicholson Beat 4,PEARL RIVER - 000440,legacy_vtd10_area
+2008,PEARL RIVER,Oak Hill Beat 2,PEARL RIVER - 000227,legacy_vtd10_area
+2008,PEARL RIVER,Oak Hill Beat 2,PEARL RIVER - 000250,legacy_vtd10_area
+2008,PEARL RIVER,Oak Hill Beat 2,PEARL RIVER - 000269,legacy_vtd10_area
+2008,PEARL RIVER,Ozona Beat 3,PEARL RIVER - 000520,legacy_vtd10_area
+2008,PEARL RIVER,Ozona Beat 3,PEARL RIVER - 000550,legacy_vtd10_area
+2008,PEARL RIVER,Picayune Beat 1 Southside,PEARL RIVER - 000270,legacy_vtd10_area
+2008,PEARL RIVER,Picayune Beat 1 Southside,PEARL RIVER - 000407,legacy_vtd10_area
+2008,PEARL RIVER,Picayune Beat 1 Southside,PEARL RIVER - 000440,legacy_vtd10_area
+2008,PEARL RIVER,Picayune Beat 2,PEARL RIVER - 000270,legacy_vtd10_area
+2008,PEARL RIVER,Picayune Beat 4 East,PEARL RIVER - 000140,legacy_vtd10_area
+2008,PEARL RIVER,Picayune Beat 4 East,PEARL RIVER - 000407,legacy_vtd10_area
+2008,PEARL RIVER,Picayune Beat 4 West,PEARL RIVER - 000407,legacy_vtd10_area
+2008,PEARL RIVER,Picayune Beat 5,PEARL RIVER - 000140,legacy_vtd10_area
+2008,PEARL RIVER,Picayune Beat 5,PEARL RIVER - 000525,legacy_vtd10_area
+2008,PEARL RIVER,Picayune Beat 5,PEARL RIVER - 000550,legacy_vtd10_area
+2008,PEARL RIVER,Picayune Bt.1 Eastside Annex,PEARL RIVER - 000140,legacy_vtd10_area
+2008,PEARL RIVER,Pine Grove Beat 4,PEARL RIVER - 000270,legacy_vtd10_area
+2008,PEARL RIVER,Pine Grove Beat 4,PEARL RIVER - 000410,legacy_vtd10_area
+2008,PEARL RIVER,Poplarville Beat 1,PEARL RIVER - 000150,legacy_vtd10_area
+2008,PEARL RIVER,Poplarville Beat 1,PEARL RIVER - 000227,legacy_vtd10_area
+2008,PEARL RIVER,Poplarville Beat 2,PEARL RIVER - 000227,legacy_vtd10_area
+2008,PEARL RIVER,Poplarville Beat 3,PEARL RIVER - 000367,legacy_vtd10_area
+2008,PEARL RIVER,Progress Beat 3,PEARL RIVER - 000350,legacy_vtd10_area
+2008,PEARL RIVER,Salem Beat 4,PEARL RIVER - 000320,legacy_vtd10_area
+2008,PEARL RIVER,Savannah Beat 3,PEARL RIVER - 000340,legacy_vtd10_area
+2008,PEARL RIVER,Savannah Beat 3,PEARL RIVER - 000367,legacy_vtd10_area
+2008,PEARL RIVER,Steep Hollow Beat 3,PEARL RIVER - 000340,legacy_vtd10_area
+2008,PEARL RIVER,Sycamore Beat 5,PEARL RIVER - 000525,legacy_vtd10_area
+2008,PEARL RIVER,Whitesand Beat 2,PEARL RIVER - 000227,legacy_vtd10_area
+2008,PEARL RIVER,Whitesand Beat 2,PEARL RIVER - 000240,legacy_vtd10_area
+2008,PEARL RIVER,Whitesand Beat 2,PEARL RIVER - 000250,legacy_vtd10_area
+2008,PEARL RIVER,Whitesand Bt 1,PEARL RIVER - 000110,legacy_vtd10_area
+2008,PERRY,Arlington 4100,PERRY - 000101,legacy_vtd10_area
+2008,PERRY,Arlington 4100,PERRY - 000403,legacy_vtd10_area
+2008,PERRY,Beaumont District 1 1030,PERRY - 000103,legacy_vtd10_area
+2008,PERRY,Beaumont Senior Citizens 5120,PERRY - 000503,legacy_vtd10_area
+2008,PERRY,Courthouse 5110,PERRY - 000501,legacy_vtd10_area
+2008,PERRY,Deep Creek 5150,PERRY - 000505,legacy_vtd10_area
+2008,PERRY,Hintonville 4090,PERRY - 000402,legacy_vtd10_area
+2008,PERRY,Hintonville 4090,PERRY - 000404,legacy_vtd10_area
+2008,PERRY,Indian Springs 1010,PERRY - 000102,legacy_vtd10_area
+2008,PERRY,Indian Springs 1010,PERRY - 000201,legacy_vtd10_area
+2008,PERRY,Janice 5140,PERRY - 000504,legacy_vtd10_area
+2008,PERRY,New Augusta Community Center,PERRY - 000101,legacy_vtd10_area
+2008,PERRY,Prospect 2050,PERRY - 000201,legacy_vtd10_area
+2008,PERRY,Prospect 2050,PERRY - 000401,legacy_vtd10_area
+2008,PERRY,Richton City Hall 3070,PERRY - 000301,legacy_vtd10_area
+2008,PERRY,Richton Holly Street 3060,PERRY - 000301,legacy_vtd10_area
+2008,PERRY,Richton Multi Purpose 4080,PERRY - 000401,legacy_vtd10_area
+2008,PERRY,Richton Multi Purpose 4080,PERRY - 000404,legacy_vtd10_area
+2008,PERRY,Runnelstown 2040,PERRY - 000202,legacy_vtd10_area
+2008,PERRY,Runnelstown 2040,PERRY - 000401,legacy_vtd10_area
+2008,PERRY,Thompson Hill 5130,PERRY - 000502,legacy_vtd10_area
+2008,PIKE,(01) Progress Library,PIKE - 000501,legacy_vtd10_area
+2008,PIKE,(02) St. James Church,PIKE - 000202,legacy_vtd10_area
+2008,PIKE,(02) St. James Church,PIKE - 000204,legacy_vtd10_area
+2008,PIKE,(02) St. James Church,PIKE - 000301,legacy_vtd10_area
+2008,PIKE,(02) St. James Church,PIKE - 000501,legacy_vtd10_area
+2008,PIKE,(03) Pike Baptist Assoc. Bldg.,PIKE - 000301,legacy_vtd10_area
+2008,PIKE,(03) Pike Baptist Assoc. Bldg.,PIKE - 000302,legacy_vtd10_area
+2008,PIKE,(03) Pike Baptist Assoc. Bldg.,PIKE - 000304,legacy_vtd10_area
+2008,PIKE,(04) Mepa Bldg. Hwy 98 East,PIKE - 000201,legacy_vtd10_area
+2008,PIKE,(04) Mepa Bldg. Hwy 98 East,PIKE - 000301,legacy_vtd10_area
+2008,PIKE,(04) Mepa Bldg. Hwy 98 East,PIKE - 000302,legacy_vtd10_area
+2008,PIKE,(05) Fire Station # 3,PIKE - 000101,legacy_vtd10_area
+2008,PIKE,(05) Fire Station # 3,PIKE - 000102,legacy_vtd10_area
+2008,PIKE,(06) Mc Law Enf. Comp.,PIKE - 000101,legacy_vtd10_area
+2008,PIKE,(06) Mc Law Enf. Comp.,PIKE - 000102,legacy_vtd10_area
+2008,PIKE,(07) S. Pike Comm. Ctr.,PIKE - 000206,legacy_vtd10_area
+2008,PIKE,(08) Alpha Center,PIKE - 000102,legacy_vtd10_area
+2008,PIKE,(08) Alpha Center,PIKE - 000201,legacy_vtd10_area
+2008,PIKE,(08) Alpha Center,PIKE - 000504,legacy_vtd10_area
+2008,PIKE,(09) Fernwood School,PIKE - 000202,legacy_vtd10_area
+2008,PIKE,(09) Fernwood School,PIKE - 000504,legacy_vtd10_area
+2008,PIKE,(10) Magnolia Comm Ctr.,PIKE - 000203,legacy_vtd10_area
+2008,PIKE,(10) Magnolia Comm Ctr.,PIKE - 000504,legacy_vtd10_area
+2008,PIKE,(11) Courthouse,PIKE - 000204,legacy_vtd10_area
+2008,PIKE,(12) Courthouse,PIKE - 000204,legacy_vtd10_area
+2008,PIKE,(13) Holmesville Comm.,PIKE - 000301,legacy_vtd10_area
+2008,PIKE,(13) Holmesville Comm.,PIKE - 000304,legacy_vtd10_area
+2008,PIKE,(13) Holmesville Comm.,PIKE - 000306,legacy_vtd10_area
+2008,PIKE,(14) Calvary Baptist Church,PIKE - 000305,legacy_vtd10_area
+2008,PIKE,(14) Calvary Baptist Church,PIKE - 000306,legacy_vtd10_area
+2008,PIKE,(15) Old Jones School,PIKE - 000306,legacy_vtd10_area
+2008,PIKE,(16) New Hope Baptist Church,PIKE - 000101,legacy_vtd10_area
+2008,PIKE,(16) New Hope Baptist Church,PIKE - 000103,legacy_vtd10_area
+2008,PIKE,(17) Entergy,PIKE - 000403,legacy_vtd10_area
+2008,PIKE,(18) Summit Learn. Ctr,PIKE - 000105,legacy_vtd10_area
+2008,PIKE,(19) Summit City Hall,PIKE - 000404,legacy_vtd10_area
+2008,PIKE,(20) Southwest BSU Bldg.,PIKE - 000405,legacy_vtd10_area
+2008,PIKE,(21) Johnston Chapel Methodist,PIKE - 000401,legacy_vtd10_area
+2008,PIKE,(22) Pisgah Methodist Church,PIKE - 000406,legacy_vtd10_area
+2008,PIKE,(23) Legacy Motors,PIKE - 000402,legacy_vtd10_area
+2008,PIKE,(23) Legacy Motors,PIKE - 000404,legacy_vtd10_area
+2008,PIKE,(23) Legacy Motors,PIKE - 000406,legacy_vtd10_area
+2008,PIKE,(24) Mlk Center,PIKE - 000103,legacy_vtd10_area
+2008,PIKE,(24) Mlk Center,PIKE - 000105,legacy_vtd10_area
+2008,PIKE,(25) Pike Co. Nat. Bank,PIKE - 000402,legacy_vtd10_area
+2008,PIKE,(25) Pike Co. Nat. Bank,PIKE - 000403,legacy_vtd10_area
+2008,PIKE,(26) American Leg. Hut,PIKE - 000402,legacy_vtd10_area
+2008,PIKE,(27) Storehouse Church,PIKE - 000403,legacy_vtd10_area
+2008,PIKE,(27) Storehouse Church,PIKE - 000503,legacy_vtd10_area
+2008,PIKE,(28) Church of Christ,PIKE - 000503,legacy_vtd10_area
+2008,PIKE,(29) Joe's Tractor,PIKE - 000504,legacy_vtd10_area
+2008,PIKE,(30) Chatawa Post Office,PIKE - 000505,legacy_vtd10_area
+2008,PIKE,(31) Osyka City Hall,PIKE - 000506,legacy_vtd10_area
+2008,PIKE,(32) Old Cent. School,PIKE - 000505,legacy_vtd10_area
 2008,PONTOTOC,Algoma Al,PONTOTOC - 000501,reporting_label
 2008,PONTOTOC,Bankhead Ba,PONTOTOC - 000401,reporting_label
 2008,PONTOTOC,Buchanan Bu,PONTOTOC - 000202,reporting_label
@@ -1231,6 +1584,32 @@ year,county,source_precinct,precinct_key,match_method
 2010,ATTALA,Thompson,ATTALA - 000501,name
 2010,ATTALA,Williamsville,ATTALA - 000102,name
 2010,ATTALA,Zama,ATTALA - 000502,name
+2010,BOLIVAR,Benoit Precinct,BOLIVAR - 000104,name
+2010,BOLIVAR,Beulah,BOLIVAR - 000109,name
+2010,BOLIVAR,Boyle,BOLIVAR - 000501,name
+2010,BOLIVAR,Choctaw,BOLIVAR - 000504,name
+2010,BOLIVAR,Cleveland Courthouse,BOLIVAR - 000406,name
+2010,BOLIVAR,Duncan-Alligator,BOLIVAR - 000301,name
+2010,BOLIVAR,East Central Cleveland,BOLIVAR - 000201,name
+2010,BOLIVAR,East Cleveland,BOLIVAR - 000402,name
+2010,BOLIVAR,East Rosedale,BOLIVAR - 000107,name
+2010,BOLIVAR,Gunnison,BOLIVAR - 000101,legacy_geometry
+2010,BOLIVAR,Longshot,BOLIVAR - 000110,name
+2010,BOLIVAR,Merigold,BOLIVAR - 000401,name
+2010,BOLIVAR,North Cleveland,BOLIVAR - 000403,name
+2010,BOLIVAR,North West Cleveland,BOLIVAR - 000202,name
+2010,BOLIVAR,Pace,BOLIVAR - 000103,name
+2010,BOLIVAR,Renova,BOLIVAR - 000404,name
+2010,BOLIVAR,Scott,BOLIVAR - 000105,name
+2010,BOLIVAR,Shaw,BOLIVAR - 000503,name
+2010,BOLIVAR,Shelby Precinct,BOLIVAR - 000302,name
+2010,BOLIVAR,Skene,BOLIVAR - 000502,name
+2010,BOLIVAR,South Cleveland,BOLIVAR - 000505,name
+2010,BOLIVAR,Stringtown,BOLIVAR - 000106,name
+2010,BOLIVAR,West Central Cleveland,BOLIVAR - 000203,name
+2010,BOLIVAR,West Cleveland,BOLIVAR - 000204,name
+2010,BOLIVAR,West Rosedale,BOLIVAR - 000102,name
+2010,BOLIVAR,Winstonville,BOLIVAR - 000108,name
 2010,CALHOUN,Banner,CALHOUN - 000001,name
 2010,CALHOUN,Bruce # 3,CALHOUN - 000002,name
 2010,CALHOUN,Calhoun City #1,CALHOUN - 000005,name
@@ -1254,6 +1633,20 @@ year,county,source_precinct,precinct_key,match_method
 2010,CARROLL,Salem,CARROLL - 000112,name
 2010,CARROLL,West Carroll,CARROLL - 000107,name
 2010,CARROLL,West Vaiden,CARROLL - 000113,name
+2010,CHICKASAW,Anchor,CHICKASAW - 000113,name
+2010,CHICKASAW,Buena Vista,CHICKASAW - 000108,name
+2010,CHICKASAW,East Okolona,CHICKASAW - 000106,name
+2010,CHICKASAW,Egypt,CHICKASAW - 000107,name
+2010,CHICKASAW,North Houlka,CHICKASAW - 000102,name
+2010,CHICKASAW,North Okolona,CHICKASAW - 000104,name
+2010,CHICKASAW,Northwest Houston,CHICKASAW - 000111,name
+2010,CHICKASAW,Pearsall,CHICKASAW - 000114,name
+2010,CHICKASAW,South Houlka,CHICKASAW - 000101,name
+2010,CHICKASAW,Southeast Houston,CHICKASAW - 000109,name
+2010,CHICKASAW,Sparta,CHICKASAW - 000115,name
+2010,CHICKASAW,Van Vleet,CHICKASAW - 000103,name
+2010,CHICKASAW,West Okolona,CHICKASAW - 000105,name
+2010,CHICKASAW,Woodland,CHICKASAW - 000116,name
 2010,CHOCTAW,Chester,CHOCTAW - 000009,name
 2010,CHOCTAW,District 5,CHOCTAW - 000003,name
 2010,CHOCTAW,East Weir,CHOCTAW - 000002,name
@@ -2178,6 +2571,7 @@ year,county,source_precinct,precinct_key,match_method
 2010,PEARL RIVER,Byrdline Beat 2,PEARL RIVER - 000269,legacy_vtd10_area
 2010,PEARL RIVER,Ceasar Beat 3,PEARL RIVER - 000320,legacy_vtd10_area
 2010,PEARL RIVER,Ceasar Beat 3,PEARL RIVER - 000321,legacy_vtd10_area
+2010,PEARL RIVER,Derby Bt 1,PEARL RIVER - 000130,legacy_vtd10_area
 2010,PEARL RIVER,Ford's Creek Beat 2,PEARL RIVER - 000250,legacy_vtd10_area
 2010,PEARL RIVER,Gumpond Beat 3,PEARL RIVER - 000390,legacy_vtd10_area
 2010,PEARL RIVER,Henleyfield Beat 2,PEARL RIVER - 000280,legacy_vtd10_area
@@ -2219,6 +2613,7 @@ year,county,source_precinct,precinct_key,match_method
 2010,PEARL RIVER,Whitesand Beat 2,PEARL RIVER - 000227,legacy_vtd10_area
 2010,PEARL RIVER,Whitesand Beat 2,PEARL RIVER - 000240,legacy_vtd10_area
 2010,PEARL RIVER,Whitesand Beat 2,PEARL RIVER - 000250,legacy_vtd10_area
+2010,PEARL RIVER,Whitesand Bt 1,PEARL RIVER - 000110,legacy_vtd10_area
 2010,PIKE,(02) Leggett Community,PIKE - 000301,reporting_label
 2010,PIKE,(09) Fernwood School,PIKE - 000202,reporting_label
 2010,PIKE,(14) Calvary Baptist Church,PIKE - 000305,reporting_label
@@ -3734,6 +4129,7 @@ year,county,source_precinct,precinct_key,match_method
 2011,PEARL RIVER,Whitesand Beat 2,PEARL RIVER - 000227,legacy_vtd10_area
 2011,PEARL RIVER,Whitesand Beat 2,PEARL RIVER - 000240,legacy_vtd10_area
 2011,PEARL RIVER,Whitesand Beat 2,PEARL RIVER - 000250,legacy_vtd10_area
+2011,PEARL RIVER,Whitesand Bt 1,PEARL RIVER - 000110,legacy_vtd10_area
 2011,PIKE,(02) Leggett Community,PIKE - 000301,reporting_label
 2011,PIKE,(09) Fernwood School,PIKE - 000202,reporting_label
 2011,PIKE,(14) Calvary Baptist Church,PIKE - 000305,reporting_label
@@ -6802,6 +7198,33 @@ year,county,source_precinct,precinct_key,match_method
 2014,OKTIBBEHA,South Starkville,OKTIBBEHA - 000401,name
 2014,OKTIBBEHA,Sturgis/North Bradley,OKTIBBEHA - 000405,name
 2014,OKTIBBEHA,West Starkville,OKTIBBEHA - 000101,name
+2014,PANOLA,Batesville #3,PANOLA - 000306,legacy_geometry
+2014,PANOLA,Cold Springs,PANOLA - 000106,legacy_vtd10_area
+2014,PANOLA,Cole's Point,PANOLA - 000402,legacy_vtd10_area
+2014,PANOLA,Como,PANOLA - 000103,name
+2014,PANOLA,Courtland,PANOLA - 000305,legacy_geometry
+2014,PANOLA,Crenshaw,PANOLA - 000202,name
+2014,PANOLA,Curtis,PANOLA - 000207,legacy_vtd10_area
+2014,PANOLA,East Batesville #4,PANOLA - 000405,legacy_geometry
+2014,PANOLA,East Sardis,PANOLA - 000101,legacy_vtd10_area
+2014,PANOLA,Enon,PANOLA - 000301,name
+2014,PANOLA,Eureka,PANOLA - 000404,name
+2014,PANOLA,Longtown,PANOLA - 000201,name
+2014,PANOLA,Macedonia-Concord,PANOLA - 000207,legacy_vtd10_area
+2014,PANOLA,Macedonia-Concord,PANOLA - 000503,legacy_vtd10_area
+2014,PANOLA,Macedonia-Concord,PANOLA - 000504,legacy_vtd10_area
+2014,PANOLA,North Batesville #A,PANOLA - 000207,legacy_vtd10_area
+2014,PANOLA,North Batesville #A,PANOLA - 000504,legacy_vtd10_area
+2014,PANOLA,North Batesville #B,PANOLA - 000503,legacy_geometry
+2014,PANOLA,North Springport,PANOLA - 000106,legacy_vtd10_area
+2014,PANOLA,North Springport,PANOLA - 000402,legacy_vtd10_area
+2014,PANOLA,Pleasant Grove,PANOLA - 000203,name
+2014,PANOLA,Pleasant Mount,PANOLA - 000105,legacy_geometry
+2014,PANOLA,Pope,PANOLA - 000304,name
+2014,PANOLA,South Sardis,PANOLA - 000204,name
+2014,PANOLA,South Springport,PANOLA - 000403,legacy_geometry
+2014,PANOLA,Tocowa,PANOLA - 000303,name
+2014,PANOLA,West Sardis,PANOLA - 000101,legacy_vtd10_area
 2014,PEARL RIVER,Anchor Lake/West Union Beat 5,PEARL RIVER - 000527,legacy_vtd10_area
 2014,PEARL RIVER,Buck Branch Beat 2,PEARL RIVER - 000240,legacy_vtd10_area
 2014,PEARL RIVER,Buck Branch Beat 2,PEARL RIVER - 000250,legacy_vtd10_area
@@ -6852,6 +7275,7 @@ year,county,source_precinct,precinct_key,match_method
 2014,PEARL RIVER,Whitesand Beat 2,PEARL RIVER - 000227,legacy_vtd10_area
 2014,PEARL RIVER,Whitesand Beat 2,PEARL RIVER - 000240,legacy_vtd10_area
 2014,PEARL RIVER,Whitesand Beat 2,PEARL RIVER - 000250,legacy_vtd10_area
+2014,PEARL RIVER,Whitesand Bt 1,PEARL RIVER - 000110,legacy_vtd10_area
 2014,PIKE,(01) New Hope Baptist Church,PIKE - 000101,reporting_label
 2014,PIKE,(08) Fernwood School,PIKE - 000202,reporting_label
 2014,PIKE,(10) Braswell Education Complex,PIKE - 000204,reporting_label
@@ -7030,6 +7454,21 @@ year,county,source_precinct,precinct_key,match_method
 2014,STONE,Perkinston,STONE - 000301,name
 2014,STONE,Pleasant Hill,STONE - 000503,name
 2014,STONE,Ten Mile,STONE - 000402,name
+2014,SUNFLOWER,11-Inverness,SUNFLOWER - 000101,reporting_label
+2014,SUNFLOWER,12-Moorhead,SUNFLOWER - 000103,reporting_label
+2014,SUNFLOWER,21-Indianola #2 West,SUNFLOWER - 000201,reporting_label
+2014,SUNFLOWER,22-Indianola #2 East,SUNFLOWER - 000202,reporting_label
+2014,SUNFLOWER,31-Indianola #3 South,SUNFLOWER - 000303,reporting_label
+2014,SUNFLOWER,32-Indianola #3 North,SUNFLOWER - 000302,reporting_label
+2014,SUNFLOWER,33-Indianola #3 Northeast,SUNFLOWER - 000304,reporting_label
+2014,SUNFLOWER,41-Fairview - Hale,SUNFLOWER - 000404,reporting_label
+2014,SUNFLOWER,42-Boyer - Linn,SUNFLOWER - 000403,reporting_label
+2014,SUNFLOWER,43-Doddsville,SUNFLOWER - 000402,reporting_label
+2014,SUNFLOWER,44-Ruleville,SUNFLOWER - 000401,reporting_label
+2014,SUNFLOWER,51-Ruleville North,SUNFLOWER - 000504,reporting_label
+2014,SUNFLOWER,52-Sunflower Plantation,SUNFLOWER - 000502,reporting_label
+2014,SUNFLOWER,53-Rome,SUNFLOWER - 000501,reporting_label
+2014,SUNFLOWER,54-Drew,SUNFLOWER - 000503,reporting_label
 2014,TALLAHATCHIE,Blue Cane,TALLAHATCHIE - 000307,name
 2014,TALLAHATCHIE,Brazil,TALLAHATCHIE - 000202,name
 2014,TALLAHATCHIE,Cascilla,TALLAHATCHIE - 000304,name

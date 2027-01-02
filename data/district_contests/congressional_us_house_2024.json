@@ -34,12 +34,12 @@
       },
       "3": {
         "dem_votes": 0,
-        "rep_votes": 259546,
+        "rep_votes": 263239,
         "other_votes": 0,
-        "total_votes": 259546,
+        "total_votes": 263239,
         "dem_candidate": "",
         "rep_candidate": "Michael Guest",
-        "margin": 259546,
+        "margin": 263239,
         "margin_pct": 100.0,
         "winner": "REP",
         "competitiveness": {

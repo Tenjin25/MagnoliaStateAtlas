@@ -26025,12 +26025,12 @@
     "JEFFERSON DAVIS": {
       "dem_votes": 3599,
       "rep_votes": 2534,
-      "other_votes": 82,
-      "total_votes": 6215,
-      "dem_candidate": "Joseph R. Biden",
+      "other_votes": 80,
+      "total_votes": 6213,
+      "dem_candidate": "Joseph R. Biden Jr.",
       "rep_candidate": "Donald J. Trump",
       "margin": -1065,
-      "margin_pct": -17.13596138374899,
+      "margin_pct": -17.141477547078708,
       "winner": "DEM",
       "color": "#3f8fc9"
     },
@@ -26625,11 +26625,12 @@
   },
   "meta": {
     "source": "OpenElections Mississippi",
+    "county_source": "OpenElections Mississippi county returns with precinct totals where needed",
     "office": "president",
     "precinct_bridge": "VEST election-year precinct boundaries, area-weighted to 2020 Census VTDs",
     "dem_total": 539398,
     "rep_total": 756764,
-    "other_total": 17599,
-    "total_votes": 1313761
+    "other_total": 17597,
+    "total_votes": 1313759
   }
 }

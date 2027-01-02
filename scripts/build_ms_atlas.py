@@ -20,6 +20,7 @@ from shapely.strtree import STRtree
 DATA = Path(__file__).resolve().parents[1] / "data"
 OFFICES = {
     "president": "president", "ussenate": "us_senate", "ushouse": "us_house",
+    "unitedstatessenate": "us_senate", "unitedstateshouse": "us_house",
     "governor": "governor", "lieutenantgovernor": "lieutenant_governor",
     "attorneygeneral": "attorney_general", "secretaryofstate": "secretary_of_state",
     "statetreasurer": "treasurer", "stateauditor": "auditor",
@@ -27,6 +28,12 @@ OFFICES = {
     "commissionerofagriculturecommerce": "agriculture_commissioner",
 }
 PRESIDENTIAL_OFFICE_SUFFIX = re.compile(r"\s+for\s+president\b.*$", re.IGNORECASE)
+# Clarke's signed county recap reports two more Republican votes than the
+# statewide certification. Preserve each count at its original geography.
+# https://www.sos.ms.gov/elections/electionresults/2014General/county%20Recaps/Clarke.pdf#page=4
+PRECINCT_RECAP_PARTY_TOTALS = {
+    (2014, "us_senate", "CLARKE"): {"DEM": 1275, "REP": 2762, "REFORM": 98},
+}
 PLANS = {
     ("congressional", 2022): "MS_USCongDists_2022",
     ("state_house", 2022): "MS_HouseDists_Mar292022",
@@ -301,6 +308,50 @@ PEARL_RIVER_HISTORICAL_NAMES = {
     "ceasar": "Caesar",
 }
 
+# Polling-place labels in the 2008 county recaps and their 2010 Census VTD
+# names. The Greene, Panola and Perry renames also appear in the VEST bridge.
+RECAP_2008_VTD10_ALIASES = {
+    "greene": {"washingtonneely": "Washington"},
+    "grenada": {
+        "box1votechbuilding": "Grenada Box 1", "box2grenadacooffice": "Grenada Box 2",
+        "box3cityauditorium": "Grenada Box 3", "box4carriedotson": "Grenada Box 4",
+        "box5eocbuilding": "Grenada Box 5", "tieplantschool": "Tie Plant",
+        "holcombcommunitycenter": "Holcomb", "elliottvolfirestation": "Elliott",
+        "sweethomehol2firestat": "Sweethome", "gorespringscommcenter": "Gore Springs",
+        "futheyville1stpentecost": "Futheyville", "providencegoresprcomm": "Providence",
+        "mtneboparkersgrocery": "Mt. Nebo", "pleasantgrovecommuncen": "Pleasant Grove",
+        "geeslinfirestation": "Geeslin", "hardy2volgeeslinfirestation": "Hardy",
+    },
+    "monroe": {
+        "amoryfirst": "Amory 1", "bigbee": "Bigbee 1", "amorysecond": "Amory 2",
+        "aberdeenthird": "Aberdeen 3", "northaberdeen": "North Aberdeen 4",
+        "southaberdeen": "South Aberdeen 4", "amoryfifth": "Amory 5",
+    },
+    "oktibbeha": {
+        "northstarkvilledistrict2": "North Starkville 2",
+        "northstarkvilledistrict3": "North Starkville 3", "gillespie": "Gillespie Street Center",
+    },
+    "panola": {"plesantmount": "Pleasant Mount", "eastbatesville": "East Batesville 5"},
+    "perry": {
+        "newaugustacommunitycenter": "New Augusta Elementary",
+        "beaumontdistrict1": "Beaumont Library", "beaumontseniorcitizens": "Beaumont City Hall",
+        "richtonhollystreet": "Holly Street", "courthouse": "N.A. Courthouse",
+    },
+}
+
+
+def recap_2008_vtd10_label(county, label):
+    if county == "pike":
+        # The 2010 Census uses the precinct number as the VTD name.
+        number = re.match(r"^\((\d+)\)", label)
+        if number:
+            return str(int(number[1]))
+    elif county == "monroe":
+        label = re.sub(r"\s+[1-5]f[1-6]$", "", label, flags=re.I)
+    elif county == "perry":
+        label = re.sub(r"\s+\d{4}$", "", label)
+    return RECAP_2008_VTD10_ALIASES.get(county, {}).get(precinct_name(label), label)
+
 
 def lauderdale_number_name(label):
     match = re.fullmatch(r"\d{3}\s*-\s*([a-z]+)", label, flags=re.I)
@@ -388,13 +439,14 @@ def historical_destinations(year, county, label, bridge):
     if archive_name:
         archived = bridge.get((county, precinct_name(archive_name)), ())
         return [(key, weight, "historical_2012_archive_area") for key, weight, _ in archived]
-    historic = HISTORICAL_AREA_ALIASES.get((county, normalized_label), label)
+    historic = (recap_2008_vtd10_label(county, label) if year == 2008
+                else HISTORICAL_AREA_ALIASES.get((county, normalized_label), label))
     if year == 2012 and county == "hinds":
         historic = HINDS_2012_ABBREVIATIONS.get(normalized_label, historic)
     if county == "lauderdale":
         historic = lauderdale_number_name(label) or historic
     if county == "pearlriver":
-        beat = re.search(r"\b(?:beat|bt\.)\s*([1-5])\b", label, flags=re.I)
+        beat = re.search(r"\b(?:beat|bt\.?)\s*([1-5])\b", label, flags=re.I)
         if beat:
             name = " ".join((label[:beat.start()] + " " + label[beat.end():]).split())
             number = beat[1]
@@ -835,10 +887,15 @@ def margin_color(margin_pct, winner):
     return "#f7f7f7"
 
 
-def vote_record(votes):
+def party_totals(votes):
     parties = Counter()
     for (party, _), count in votes.items():
         parties[party] += count
+    return parties
+
+
+def vote_record(votes):
+    parties = party_totals(votes)
     dem, rep, total = parties["DEM"], parties["REP"], sum(parties.values())
     names = {party: max((key for key in votes if key[0] == party),
                         key=votes.get, default=("", ""))[1] for party in ("DEM", "REP")}
@@ -857,7 +914,7 @@ def vote_record(votes):
 
 
 def election_rows(path, counties, names, audit=None, legacy=None, rdh=None, legacy_area=None, vest=None, maris_2012=None):
-    year = int(path.parent.name)
+    year = int(path.parent.parent.name if path.parent.name == "counties" else path.parent.name)
     county_votes = defaultdict(Counter)
     precinct_votes = defaultdict(Counter)
     house_by_district = defaultdict(Counter)
@@ -868,6 +925,8 @@ def election_rows(path, counties, names, audit=None, legacy=None, rdh=None, lega
             if office == "us_senate" and district:
                 continue
             county_key = normalized(row.get("county"))
+            if county_key == "jeffdavis":
+                county_key = "jeffersondavis"
             county = counties.get(county_key)
             raw_votes = (row.get("votes") or "").replace(",", "").strip()
             if not office or not county or not raw_votes.isdecimal():
@@ -897,14 +956,22 @@ def election_rows(path, counties, names, audit=None, legacy=None, rdh=None, lega
                 destinations = vest.get((county_key, source_label)) or vest.get((county_key, vest_label))
             if not destinations and maris_2012:
                 destinations = maris_2012_destinations(county_key, source_label, maris_2012)
+            if not destinations and year == 2008 and legacy_area:
+                destinations = historical_destinations(year, county_key, label, legacy_area)
             if not destinations:
                 key, method = match_precinct(county_key, label, names)
                 if not key and legacy:
                     key = legacy.get((county_key, source_label))
                     if key:
                         method = "legacy_geometry"
-                if not key and legacy_area:
+                if not key and legacy_area and year != 2008:
                     destinations = historical_destinations(year, county_key, label, legacy_area)
+                if not key and year == 2008 and legacy_area and (county_key, source_label) == (
+                    "oktibbeha", "hickorygrovesoutheast"
+                ):
+                    # VEST corroborates the combined reporting name and 2020 VTD.
+                    key = names.get((county_key, "hickorygrovesoutheastoktibbeha"))
+                    method = "vtd20_verified_alias"
                 if not key and not destinations and year in (2019, 2020, 2022):
                     alias = VTD20_ELECTION_ALIASES.get((county_key, source_label))
                     if county_key == "lauderdale":
@@ -957,10 +1024,66 @@ def election_assets(counties, names, plans):
         rdh = read_election_crosswalk(rdh_crosswalk_path(year))
         vest = read_election_crosswalk(vest_crosswalk_path(year))
         audit = Counter()
+        match_sources = {
+            "legacy": legacy if year in LEGACY_YEARS else None,
+            "rdh": rdh,
+            "legacy_area": legacy_area if year in HISTORICAL_AREA_YEARS else None,
+            "vest": vest,
+            "maris_2012": maris_2012 if year == 2012 else None,
+        }
         county_votes, precinct_votes, house = election_rows(
-            path, counties, names, audit, legacy if year in LEGACY_YEARS else None,
-            rdh, legacy_area if year in HISTORICAL_AREA_YEARS else None, vest,
-            maris_2012 if year == 2012 else None)
+            path, counties, names, audit, **match_sources)
+        consolidated_counties = set(county_votes)
+        county_file = path.with_name(path.name.replace("__precinct", "__county"))
+        if not county_file.exists():
+            county_file = path.with_name(path.name.replace("__precinct", ""))
+        county_source_offices = set()
+        if county_file.exists():
+            reported, _, reported_house = election_rows(county_file, counties, names)
+            # The 2015 precinct reconciliation documents incomplete county
+            # totals for some counties. Use that file only to fill absent rows.
+            for key, votes in reported.items():
+                if year != 2015 or key not in county_votes:
+                    county_votes[key] = votes
+                    county_source_offices.add(key[0])
+            if year >= 2022 and reported_house:
+                house = reported_house
+        supplements_dir = DATA / "county_sources" / str(year)
+        supplement = supplements_dir / path.name.replace("__precinct", "__county_supplement")
+        if supplement.exists():
+            reported, _, _ = election_rows(supplement, counties, names)
+            county_votes.update(reported)
+            county_source_offices.update(office for office, _ in reported)
+        archived_recap_offices = set()
+        if year in (2008, 2010, 2014, 2016):
+            missing = county_votes.keys() - consolidated_counties
+            pattern = f"{path.stem.removesuffix('__precinct')}__*__precinct.csv"
+            archived_recaps = sorted(supplements_dir.glob(pattern))
+            for local_file in [*archived_recaps, *sorted(path.parent.rglob(pattern))]:
+                local_audit = Counter()
+                local_match_sources = match_sources
+                if year == 2008 and local_file in archived_recaps:
+                    local_match_sources = {**match_sources, "legacy_area": legacy_area}
+                local_totals, local_results, _ = election_rows(
+                    local_file, counties, names, local_audit, **local_match_sources)
+                if local_file in archived_recaps:
+                    accepted = {key for key in missing & local_totals.keys()
+                                if local_totals[key] == county_votes[key]}
+                    archived_recap_offices.update(office for office, _ in accepted)
+                else:
+                    accepted = {
+                        key for key in missing & local_totals.keys()
+                        if party_totals(local_totals[key]) == PRECINCT_RECAP_PARTY_TOTALS.get(
+                            (year, *key), party_totals(county_votes[key]))
+                    }
+                for (office, key), votes in local_results.items():
+                    county = key.split(" - ", 1)[0]
+                    if (office, county) in accepted:
+                        precinct_votes[office, key].update(votes)
+                for entry, votes in local_audit.items():
+                    if entry[:2] in accepted:
+                        audit[entry] += votes
+                missing.difference_update(accepted)
         coverage_by_county = defaultdict(Counter)
         for (office, county, label, key, method), votes in audit.items():
             coverage_by_county[office, county]["source"] += votes
@@ -969,12 +1092,6 @@ def election_assets(counties, names, plans):
                 election_crosswalk.add((year, county, label, key, method))
             elif votes:
                 precinct_coverage.append((year, office, county, label, votes))
-        county_file = path.with_name(path.name.replace("__precinct", "__county"))
-        if county_file.exists():
-            reported, _, reported_house = election_rows(county_file, counties, names)
-            county_votes.update(reported)
-            if reported_house:
-                house = reported_house
         for office in sorted({office for office, _ in county_votes}):
             county_totals = {
                 county: vote_record(votes)
@@ -996,19 +1113,27 @@ def election_assets(counties, names, plans):
             precinct_bridge = ("VEST election-year precinct boundaries, area-weighted to 2020 Census VTDs"
                                if vest else "RDH election-year precincts, weighted to 2020 Census VTDs"
                                if rdh else "OpenElections precinct names matched to 2020 Census VTDs")
+            source = "OpenElections Mississippi"
+            if office in archived_recap_offices:
+                source += " and Mississippi Department of Archives and History county recaps"
+                precinct_bridge = "Reporting precincts matched to 2020 Census VTDs using names and 2010 VTD overlap"
             json_file(DATA / "contests" / file, {"year": year, "contest_type": office, "rows": rows,
-                      "county_totals": county_totals, "meta": {"source": "OpenElections Mississippi",
+                      "county_totals": county_totals, "meta": {"source": source,
+                      **({"county_source": "OpenElections Mississippi county returns with precinct totals where needed"}
+                         if office in county_source_offices else {}),
                       "office": office, "precinct_bridge": precinct_bridge, "dem_total": total["dem_votes"], "rep_total": total["rep_votes"],
                       "other_total": total["other_votes"], "total_votes": total["total_votes"]}})
             manifest.append({"year": year, "contest_type": office, "file": file, "rows": len(rows)})
-            if office == "us_house":
-                if year >= 2022 and house:
+            if office == "us_house" and year >= 2022:
+                if house:
                     district_slice("congressional", 2022, office, year,
                                    {num: vote_record(v) for num, v in house.items()},
                                    {"source": "OpenElections Mississippi reported district results"})
                 continue
             if not rows or not total["total_votes"]:
                 continue
+            historical_house = office == "us_house"
+            coverage_total = aggregate["source"] if (rdh or vest) and not historical_house else total["total_votes"]
             for (scope, lines), weights in plans.items():
                 allocations = defaultdict(Counter)
                 for key, votes in matched.items():
@@ -1018,10 +1143,11 @@ def election_assets(counties, names, plans):
                 results = {num: vote_record(Counter({key: round(value) for key, value in votes.items()}))
                            for num, votes in allocations.items()}
                 district_slice(scope, lines, office, year, results, {
-                    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+                    "source": f"{source}; area-weighted matched 2020 voting districts",
                     "precinct_bridge": precinct_bridge,
+                    **({"historical_house_projection": True} if historical_house else {}),
                     "match_coverage_pct": 100 * sum(row["total_votes"] for row in rows)
-                    / (aggregate["source"] if (rdh or vest) else total["total_votes"]),
+                    / coverage_total,
                     "matched_precinct_keys": len(rows),
                 })
     json_file(DATA / "contests/manifest.json", {"files": manifest})

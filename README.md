@@ -24,6 +24,7 @@ The map supports county, precinct, congressional, State House, and State Senate 
 | Data | Source |
 | --- | --- |
 | Election returns | [OpenElections Mississippi](https://github.com/openelections/openelections-data-ms), stored under `data/openelections-data-ms/` |
+| Supplemental 2008 presidential precinct returns | [Mississippi Department of Archives and History county recaps](https://da.mdah.ms.gov/series/sos/s0107/2008), with [transcribed votes and PDF page links](data/county_sources/2008/20081104__ms__general__mdah__precinct.csv) |
 | County, precinct, and block geometry | Census TIGER/Line archives in [`data/census/`](data/census/), including 2020 counties, VTDs, and tabulation blocks |
 | Historical precinct boundaries | The [2012 TIGER VTD archive](data/census/tl_2012_28_vtd10.zip) and [March 2012 MARIS precinct archive](data/census/maris_precincts_2012.zip) |
 | Election-year precinct geography | VEST shapefiles for 2016, 2018, 2019, and 2020, plus Redistricting Data Hub (RDH) files for 2023, 2024, and 2026 |
@@ -35,12 +36,15 @@ Coverage is measured by votes in the precinct source. The last column shows how 
 
 | Contest | Matched precinct votes | Unmatched precinct votes | County total minus precinct source |
 | --- | ---: | ---: | ---: |
+| 2008 President | 973,286 (75.46%) | 316,579 | 0 |
 | 2012 President | 1,084,906 (84.39%) | 200,678 | 0 |
 | 2020 President | 1,312,061 (100%) | 0 | +1,700 |
 | 2024 President | 1,228,007 (100%) | 0 | −2,769 |
 | 2026 U.S. Senate | 972,744 (100%) | 0 | 0 |
 
 See the [contest summary](data/reports/precinct_match_contest_summary.csv), [county summary](data/reports/precinct_match_county_summary.csv), and [unmatched reporting labels](data/reports/precinct_match_unmatched_labels.csv) for all years.
+
+The 2008 presidential supplement covers Carroll, Covington, Greene, Grenada, Monroe, Oktibbeha, Panola, Pearl River, Perry, and Pike counties. All 131,402 votes agree by candidate with both the printed county totals and the OpenElections county file. Where the reporting labels identify a 2010 Census VTD, the atlas uses its area overlap to allocate votes to 2020 VTDs. The allocation is an estimate of how the historical returns fit modern boundaries.
 
 ## Getting Started
 
@@ -84,6 +88,8 @@ data/
 The builder uses election-year RDH or VEST bridges where available, then applies historical geometry and verified name matches as appropriate for the source year. Historical boundaries and VEST splits use area weights. RDH block-based bridges use voting-age population where available. Unmatched labels are recorded in the audit and excluded from precinct allocations. County results use county-level returns when available.
 
 Historical district slices generally reallocate matched precinct votes by VTD-to-district area overlap. The separate block-to-district CSVs record official BEF assignments. Direct U.S. House district results are used where available.
+
+Pre-2022 U.S. House returns are available as projections on the modern district layers. These contests are omitted from the county picker. The projections use matched precinct votes. County returns fill gaps in county coverage and serve as a check on supplemental precinct files.
 
 ## Rebuilding Data
 

@@ -1476,13 +1476,13 @@
       },
       "106": {
         "dem_votes": 0,
-        "rep_votes": 4611,
-        "other_votes": 1197,
-        "total_votes": 5808,
+        "rep_votes": 4763,
+        "other_votes": 1241,
+        "total_votes": 6004,
         "dem_candidate": "",
         "rep_candidate": "Tate Reeves",
-        "margin": 4611,
-        "margin_pct": 79.39049586776859,
+        "margin": 4763,
+        "margin_pct": 79.33044636908727,
         "winner": "REP",
         "competitiveness": {
           "color": "#67000d"
@@ -1717,8 +1717,8 @@
   "meta": {
     "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
     "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
-    "match_coverage_pct": 78.11291724281534,
-    "matched_precinct_keys": 1388,
+    "match_coverage_pct": 78.16357177780661,
+    "matched_precinct_keys": 1389,
     "district_lines_year": 2022
   }
 }

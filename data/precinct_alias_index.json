@@ -312,6 +312,9 @@
       "BENOIT": [
         "000104"
       ],
+      "BENOIT PRECINCT": [
+        "000104"
+      ],
       "BEULAH": [
         "000109"
       ],
@@ -436,17 +439,11 @@
       ]
     },
     "CARROLL": {
-      "430 SCHOOL": [
-        "000111"
-      ],
       "BLACK HAWK": [
         "000110"
       ],
       "CALVARY": [
         "000103"
-      ],
-      "CARROLLTON": [
-        "000106"
       ],
       "EAST VAIDEN": [
         "000114"
@@ -457,26 +454,8 @@
       "FIRE TOWER": [
         "000108"
       ],
-      "GRAVEL HILL": [
-        "000109"
-      ],
-      "JEFFERSON": [
-        "000102"
-      ],
-      "NORTH CARROLLTON": [
-        "000104"
-      ],
-      "RAYS SHOP": [
-        "000101"
-      ],
       "SALEM": [
         "000112"
-      ],
-      "WEST CARROLL": [
-        "000107"
-      ],
-      "WEST VAIDEN": [
-        "000113"
       ],
       "WEST VALDEN": [
         "000113"
@@ -778,12 +757,6 @@
       ],
       "LONE STAR/BLACK JACK": [
         "000010"
-      ],
-      "MT OLIVE": [
-        "000011"
-      ],
-      "OKAHAY": [
-        "000015"
       ],
       "ROCK HILL": [
         "000012"
@@ -1092,52 +1065,19 @@
       "JONATHAN": [
         "000502"
       ],
-      "JONES": [
-        "000302"
-      ],
       "MAPLES": [
         "000403"
       ],
-      "MCLAIN": [
-        "000504"
-      ],
-      "MUTUAL RIGHTS": [
-        "000501"
-      ],
-      "PIAVE": [
-        "000303"
-      ],
       "PLAVE": [
         "000303"
-      ],
-      "VERNAL": [
-        "000402"
-      ],
-      "WADE": [
-        "000304"
       ]
     },
     "GRENADA": {
-      "BOX 3 CITY AUDITORIUM": [
-        "000301"
-      ],
       "BOX 5": [
         "000501"
       ],
-      "ELLIOTT VOL FIRE STATION": [
-        "000103"
-      ],
-      "FUTHEYVILLE 1ST PENTECOST": [
-        "000203"
-      ],
       "GEESLIN": [
         "000402"
-      ],
-      "GORE SPRINGS COMM CENTER": [
-        "000202"
-      ],
-      "HOLCOMB COMMUNITY CENTER": [
-        "000502"
       ],
       "MT. NEBO YOUNG WATER AND SEWER": [
         "000403"
@@ -1146,6 +1086,9 @@
         "000403"
       ],
       "SWEETHOME HOL #2 FIRE STAT": [
+        "000104"
+      ],
+      "SWEETHOME HOL# 2 FIRE STAT": [
         "000104"
       ]
     },
@@ -3401,6 +3344,54 @@
       ],
       "5 WREN": [
         "000505"
+      ],
+      "AMORY FIFTH 5F1": [
+        "000506"
+      ],
+      "AMORY SECOND 2F1": [
+        "000205"
+      ],
+      "ATHENS 3F2": [
+        "000307"
+      ],
+      "BARTAHATCHIE 3F3": [
+        "000302"
+      ],
+      "BIGBEE 1F2": [
+        "000108"
+      ],
+      "BOYDS 1F3": [
+        "000109"
+      ],
+      "DARRACOTT 4F3": [
+        "000402"
+      ],
+      "GIBSON 4F4": [
+        "000406"
+      ],
+      "HAMILTON 3F4": [
+        "000304"
+      ],
+      "HATLEY 1F4": [
+        "000105"
+      ],
+      "NETTLETON 5F3": [
+        "000503"
+      ],
+      "NORTH ABERDEEN 4F1": [
+        "000407"
+      ],
+      "PRAIRIE 4F5": [
+        "000405"
+      ],
+      "SMITHVILLE 1F6": [
+        "000102"
+      ],
+      "SOUTH ABERDEEN 4F2": [
+        "000401"
+      ],
+      "WILLIS 5F4": [
+        "000501"
       ]
     },
     "MONTGOMERY": {
@@ -3637,9 +3628,6 @@
       "NORTH LONGVIEW": [
         "000103"
       ],
-      "NORTH STARKVILLE DISTRICT 2": [
-        "000204"
-      ],
       "NORTHEAST STARKVILLE": [
         "000203"
       ],
@@ -3658,14 +3646,8 @@
       "SOUTH ADATON": [
         "000102"
       ],
-      "SOUTH LONGVIEW": [
-        "000402"
-      ],
       "STURGIS/NORTH BRADLEY": [
         "000405"
-      ],
-      "WEST STARKVILLE": [
-        "000101"
       ]
     },
     "PANOLA": {
@@ -3753,8 +3735,8 @@
       "PLEASANT MOUNT FIRE STATION": [
         "000105"
       ],
-      "POPE": [
-        "000304"
+      "PLESANT MOUNT": [
+        "000105"
       ],
       "POPE CITY HALL": [
         "000304"
@@ -3767,9 +3749,6 @@
       ],
       "SOUTH SPRINGPORT": [
         "000403"
-      ],
-      "TOCOWA": [
-        "000303"
       ],
       "TOCOWA COMMUNITY CENTER": [
         "000303"
@@ -3805,6 +3784,9 @@
       ],
       "CROSSROADS 2": [
         "000240"
+      ],
+      "DERBY BT 1": [
+        "000130"
       ],
       "DERBY BT. 1": [
         "000130"
@@ -3898,17 +3880,11 @@
       ]
     },
     "PERRY": {
-      "ARLINGTON 4100": [
-        "000403"
-      ],
       "BEAUMONT SENIOR CITIZENS 5120": [
         "000503"
       ],
       "DEEP CREEK 5150": [
         "000505"
-      ],
-      "HINTONVILLE 4090": [
-        "000402"
       ],
       "MCSWAIN COMMUNITY CENTER": [
         "000404"
@@ -3918,9 +3894,6 @@
       ],
       "NEW AUGUSTA COMMUNITY CENTER": [
         "000101"
-      ],
-      "PROSPECT 2050": [
-        "000201"
       ],
       "RICHTON CITY HALL 3070": [
         "000301"
@@ -3935,6 +3908,9 @@
     "PIKE": {
       "(01) NEW HOPE BAPTIST CHURCH": [
         "000101"
+      ],
+      "(01) PROGRESS LIBRARY": [
+        "000501"
       ],
       "(02) COMMUNITY OF BELIEVERS": [
         "000102"
@@ -3957,16 +3933,19 @@
       "(07) ALPHA CENTER": [
         "000201"
       ],
+      "(07) S. PIKE COMM. CTR.": [
+        "000206"
+      ],
       "(08) FERNWOOD BAPTIST CHURCH": [
         "000202"
       ],
       "(08) FERNWOOD SCHOOL": [
         "000202"
       ],
-      "(09) FERNWOOD SCHOOL": [
-        "000202"
-      ],
       "(10) BRASWELL EDUCATION COMPLEX": [
+        "000204"
+      ],
+      "(11) COURTHOUSE": [
         "000204"
       ],
       "(11) LEGGETT COMMUNITY": [
@@ -3978,14 +3957,14 @@
       "(11) ST. JAMES MISS. BAPTIST CHURCH": [
         "000301"
       ],
-      "(13) HOLMESVILLE COMM.": [
-        "000304"
+      "(12) COURTHOUSE": [
+        "000204"
       ],
-      "(14) CALVARY BAPTIST CHURCH": [
-        "000305"
+      "(17) ENTERGY": [
+        "000403"
       ],
-      "(16) NEW HOPE BAPTIST CHURCH": [
-        "000101"
+      "(18) SUMMIT LEARN. CTR": [
+        "000105"
       ],
       "(19) PISGAH METHODIST CHURCH": [
         "000406"
@@ -3995,6 +3974,12 @@
       ],
       "(20) PIKE CO. NAT. BANK": [
         "000403"
+      ],
+      "(20) SOUTHWEST BSU BLDG.": [
+        "000405"
+      ],
+      "(21) JOHNSTON CHAPEL METHODIST": [
+        "000401"
       ],
       "(21) OLD PROGRESS VOLUNTEER FIRE": [
         "000501"
@@ -4023,14 +4008,26 @@
       "(25) OSYKA CITY HALL": [
         "000506"
       ],
+      "(26) AMERICAN LEG. HUT": [
+        "000402"
+      ],
       "(28) CHURCH OF CHRIST": [
         "000503"
+      ],
+      "(29) JOE'S TRACTOR": [
+        "000504"
+      ],
+      "(30) CHATAWA POST OFFICE": [
+        "000505"
       ],
       "(30) ST. MARY OF THE PINES": [
         "000505"
       ],
       "(31) OSYKA CITY HALL": [
         "000506"
+      ],
+      "(32) OLD CENT. SCHOOL": [
+        "000505"
       ],
       "(32) ST. MARY OF THE PINES": [
         "000505"
@@ -4721,6 +4718,9 @@
       "41 - FAIRVIEW-HALE": [
         "000404"
       ],
+      "41-FAIRVIEW - HALE": [
+        "000404"
+      ],
       "41-FAIRVIEW -HALE": [
         "000404"
       ],
@@ -4734,6 +4734,9 @@
         "000403"
       ],
       "42 - BOYER-LINN": [
+        "000403"
+      ],
+      "42-BOYER - LINN": [
         "000403"
       ],
       "42-BOYER-LINN": [

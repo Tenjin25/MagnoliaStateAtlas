@@ -1,0 +1,73 @@
+{
+  "year": 2016,
+  "scope": "congressional",
+  "contest_type": "us_house",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 76993,
+        "rep_votes": 196115,
+        "other_votes": 9516,
+        "total_votes": 282624,
+        "dem_candidate": "Jacob Owens",
+        "rep_candidate": "Trent Kelly",
+        "margin": 119122,
+        "margin_pct": 42.1485790307971,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "2": {
+        "dem_votes": 130279,
+        "rep_votes": 77153,
+        "other_votes": 9031,
+        "total_votes": 216463,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "John Bouie II",
+        "margin": -53126,
+        "margin_pct": -24.54276250444649,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "3": {
+        "dem_votes": 80073,
+        "rep_votes": 200658,
+        "other_votes": 9920,
+        "total_votes": 290651,
+        "dem_candidate": "Dennis C. Quinn",
+        "rep_candidate": "Gregg Harper",
+        "margin": 120585,
+        "margin_pct": 41.487901297432316,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "4": {
+        "dem_votes": 72682,
+        "rep_votes": 169631,
+        "other_votes": 19120,
+        "total_votes": 261433,
+        "dem_candidate": "Mark Gladney",
+        "rep_candidate": "Steven Palazzo",
+        "margin": 96949,
+        "margin_pct": 37.08368874625621,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "VEST election-year precinct boundaries, area-weighted to 2020 Census VTDs",
+    "historical_house_projection": true,
+    "match_coverage_pct": 89.52490533706478,
+    "matched_precinct_keys": 1661,
+    "district_lines_year": 2022
+  }
+}

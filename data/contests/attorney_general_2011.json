@@ -13416,6 +13416,20 @@
     },
     {
       "year": 2011,
+      "county": "PEARL RIVER - 000110",
+      "dem_votes": 159,
+      "rep_votes": 73,
+      "other_votes": 0,
+      "total_votes": 232,
+      "dem_candidate": "Jim Hood",
+      "rep_candidate": "Steve Simpson",
+      "margin": -86,
+      "margin_pct": -37.06896551724138,
+      "winner": "DEM",
+      "color": "#08519c"
+    },
+    {
+      "year": 2011,
       "county": "PEARL RIVER - 000130",
       "dem_votes": 155,
       "rep_votes": 166,
@@ -20423,6 +20437,7 @@
   },
   "meta": {
     "source": "OpenElections Mississippi",
+    "county_source": "OpenElections Mississippi county returns with precinct totals where needed",
     "office": "attorney_general",
     "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
     "dem_total": 536827,

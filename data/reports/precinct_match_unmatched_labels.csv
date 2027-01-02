@@ -21,6 +21,7 @@ year,contest,county,source_precinct,unmatched_votes
 2008,president,DESOTO,Southaven North,1716
 2008,president,WASHINGTON,Elks Lodge,1686
 2008,president,DESOTO,Southaven West,1663
+2008,president,LAFAYETTE,Oxford 3,1653
 2008,president,LOWNDES,Columbus High School,1643
 2008,president,LAUDERDALE,313-Thirteen,1636
 2008,president,MADISON,Yandell Rd Baptist Church Pct,1628
@@ -221,6 +222,7 @@ year,contest,county,source_precinct,unmatched_votes
 2008,president,WINSTON,Lavorn Tractor,517
 2008,president,HARRISON,Gulfport # 11,515
 2008,president,GEORGE,City Hall,514
+2008,president,LAFAYETTE,Yocona Community Center,513
 2008,president,HOLMES,1 Acona,512
 2008,president,WILKINSON,Longmire 5020,510
 2008,president,JACKSON,Girl Scouts,508
@@ -241,6 +243,7 @@ year,contest,county,source_precinct,unmatched_votes
 2008,president,HARRISON,Gulfport # 3,477
 2008,president,TUNICA,Evansville - Highway 61,476
 2008,president,HUMPHREYS,Belzoni South -4bs 4020,475
+2008,president,LAFAYETTE,Denmark - Laf Springs - Pine Bluff,475
 2008,president,LAUDERDALE,560-South Neilleburg,475
 2008,president,PONTOTOC,Bechham Bec,475
 2008,president,ITAWAMBA,Kirkville,468
@@ -385,6 +388,7 @@ year,contest,county,source_precinct,unmatched_votes
 2008,president,LAWRENCE,East Arm,259
 2008,president,WASHINGTON,Potter House,258
 2008,president,MONTGOMERY,Kilmichael Box 1,257
+2008,president,LAFAYETTE,Union West 4,256
 2008,president,PONTOTOC,Oakhill Oh,256
 2008,president,HARRISON,Biloxi # 5,255
 2008,president,MONTGOMERY,Duck Hill Box 1,254
@@ -529,6 +533,7 @@ year,contest,county,source_precinct,unmatched_votes
 2008,us_house,DESOTO,Southaven North,1697
 2008,us_house,WASHINGTON,Elks Lodge,1671
 2008,us_house,DESOTO,Southaven West,1639
+2008,us_house,LAFAYETTE,Oxford 3,1616
 2008,us_house,LAUDERDALE,313-Thirteen,1604
 2008,us_house,LOWNDES,Columbus High School,1599
 2008,us_house,MADISON,Yandell Rd Baptist Church Pct,1599
@@ -727,6 +732,7 @@ year,contest,county,source_precinct,unmatched_votes
 2008,us_house,WINSTON,Lavorn Tractor,512
 2008,us_house,YALOBUSHA,Four Coffee Ville,509
 2008,us_house,HOLMES,1 Acona,501
+2008,us_house,LAFAYETTE,Yocona Community Center,501
 2008,us_house,WILKINSON,Longmire 5020,501
 2008,us_house,SHARKEY,Rolling Fork Third District,498
 2008,us_house,JACKSON,Girl Scouts,497
@@ -742,6 +748,7 @@ year,contest,county,source_precinct,unmatched_votes
 2008,us_house,WASHINGTON,Metcalfe Municipal Building,481
 2008,us_house,CLAIBORNE,County Precinct 4-B,479
 2008,us_house,HOLMES,Beat 2 West,478
+2008,us_house,LAFAYETTE,Denmark - Laf Springs - Pine Bluff,476
 2008,us_house,WINSTON,New National Guard,474
 2008,us_house,CLARKE,Stonewall Dist. 3,472
 2008,us_house,LEE,Flowerdale,471
@@ -891,6 +898,7 @@ year,contest,county,source_precinct,unmatched_votes
 2008,us_house,JEFFERSON DAVIS,Son's Academy 25,257
 2008,us_house,PONTOTOC,Oakhill Oh,256
 2008,us_house,AMITE,Street,252
+2008,us_house,LAFAYETTE,Union West 4,251
 2008,us_house,LAWRENCE,East Arm,249
 2008,us_house,MONTGOMERY,Duck Hill Box 2,249
 2008,us_house,HARRISON,Biloxi # 5,247
@@ -1037,6 +1045,7 @@ year,contest,county,source_precinct,unmatched_votes
 2008,us_senate,DESOTO,Southaven North,1670
 2008,us_senate,DESOTO,Southaven West,1616
 2008,us_senate,MADISON,Yandell Rd Baptist Church Pct,1613
+2008,us_senate,LAFAYETTE,Oxford 3,1609
 2008,us_senate,WASHINGTON,Elks Lodge,1594
 2008,us_senate,LAUDERDALE,313-Thirteen,1588
 2008,us_senate,LAUDERDALE,105-Five,1576
@@ -1234,6 +1243,7 @@ year,contest,county,source_precinct,unmatched_votes
 2008,us_senate,TUNICA,Courthouse,510
 2008,us_senate,HINDS,Precinct 06,508
 2008,us_senate,GEORGE,City Hall,507
+2008,us_senate,LAFAYETTE,Yocona Community Center,496
 2008,us_senate,YALOBUSHA,Four Coffee Ville,492
 2008,us_senate,LAWRENCE,Coopers Creek (A-Z),489
 2008,us_senate,WILKINSON,Longmire 5020,488
@@ -1254,6 +1264,7 @@ year,contest,county,source_precinct,unmatched_votes
 2008,us_senate,PONTOTOC,Bechham Bec,464
 2008,us_senate,WASHINGTON,Arcola City Hall,464
 2008,us_senate,HARRISON,Gulfport # 3,461
+2008,us_senate,LAFAYETTE,Denmark - Laf Springs - Pine Bluff,461
 2008,us_senate,CLAIBORNE,County Precinct 4-B,460
 2008,us_senate,BOLIVAR,Eastgate,459
 2008,us_senate,HUMPHREYS,Belzoni South -4bs 4020,459
@@ -1398,6 +1409,7 @@ year,contest,county,source_precinct,unmatched_votes
 2008,us_senate,JEFFERSON DAVIS,Son's Academy 25,251
 2008,us_senate,HARRISON,Biloxi # 5,249
 2008,us_senate,HUMPHREYS,Belzoni North -2bn 2020,248
+2008,us_senate,LAFAYETTE,Union West 4,248
 2008,us_senate,MONTGOMERY,Duck Hill Box 1,247
 2008,us_senate,MONTGOMERY,Duck Hill Box 2,246
 2008,us_senate,WASHINGTON,Potter House,246
@@ -1576,6 +1588,7 @@ year,contest,county,source_precinct,unmatched_votes
 2010,us_house,YALOBUSHA,Beat Two Water Valley,729
 2010,us_house,OKTIBBEHA,Hickory Grove/Southeast,725
 2010,us_house,NOXUBEE,Brookville,724
+2010,us_house,BOLIVAR,Mound Beyou,723
 2010,us_house,ITAWAMBA,American Legion,711
 2010,us_house,MONROE,North Aberdeen 4f1,709
 2010,us_house,JASPER,Heidelberg Beat 5,700
@@ -1712,8 +1725,8 @@ year,contest,county,source_precinct,unmatched_votes
 2010,us_house,YALOBUSHA,Four Coffeeville,323
 2010,us_house,GRENADA,Gore Springs Comm Center,320
 2010,us_house,HARRISON,Gulfport # 3,318
-2010,us_house,PEARL RIVER,Derby Bt 1,318
 2010,us_house,JEFFERSON DAVIS,South Prentiss 13,316
+2010,us_house,CHICKASAW,Pleasant Grove Thorn,315
 2010,us_house,FORREST,Burger Center,315
 2010,us_house,YALOBUSHA,Three Sylva Rena,314
 2010,us_house,HOLMES,Beat 2 West,313
@@ -1769,7 +1782,6 @@ year,contest,county,source_precinct,unmatched_votes
 2010,us_house,GEORGE,Howell,243
 2010,us_house,PERRY,Richton Holly Street 3060,241
 2010,us_house,SUNFLOWER,13-Indianola #1 Southeast,240
-2010,us_house,PEARL RIVER,Whitesand Bt 1,239
 2010,us_house,PERRY,Beaumont District 1 1030,236
 2010,us_house,FORREST,Lillie Burney,235
 2010,us_house,MONROE,Greenwood Springs 2f3,235
@@ -1802,6 +1814,7 @@ year,contest,county,source_precinct,unmatched_votes
 2010,us_house,GREENE,Washington Neely,206
 2010,us_house,HINDS,Precinct 06,206
 2010,us_house,HOLMES,Beat 3 Ebenezer (A-Z),206
+2010,us_house,BOLIVAR,Eastgate,205
 2010,us_house,JEFFERSON,Union Church 1010,200
 2010,us_house,PERRY,Courthouse 5110,200
 2010,us_house,WILKINSON,Woodville 1010,200
@@ -2241,7 +2254,6 @@ year,contest,county,source_precinct,unmatched_votes
 2011,agriculture_commissioner,JEFFERSON,Union Church 1010,236
 2011,agriculture_commissioner,LEAKE,Harmony,236
 2011,agriculture_commissioner,CHICKASAW,North Houlka 005,235
-2011,agriculture_commissioner,PEARL RIVER,Whitesand Bt 1,234
 2011,agriculture_commissioner,PERRY,Prospect 2050,234
 2011,agriculture_commissioner,JEFFERSON,Red Lick 1030,230
 2011,agriculture_commissioner,PONTOTOC,North Randolph NR,230
@@ -2713,7 +2725,6 @@ year,contest,county,source_precinct,unmatched_votes
 2011,attorney_general,JEFFERSON,Red Lick 1030,236
 2011,attorney_general,WILKINSON,Fort Adams 2020,235
 2011,attorney_general,HARRISON,Biloxi # 7,232
-2011,attorney_general,PEARL RIVER,Whitesand Bt 1,232
 2011,attorney_general,PRENTISS,Cairo,232
 2011,attorney_general,SUNFLOWER,13-Indianola #1 Southeast,232
 2011,attorney_general,HOLMES,Beat 4 Thornton (A-Z),229
@@ -3182,7 +3193,6 @@ year,contest,county,source_precinct,unmatched_votes
 2011,auditor,SHARKEY,Delta City Fifth District,196
 2011,auditor,HINDS,Precinct 04,195
 2011,auditor,JONES,Cooks Ave. Comm. Center,195
-2011,auditor,PEARL RIVER,Whitesand Bt 1,193
 2011,auditor,YAZOO,Jonestown,193
 2011,auditor,CLARKE,Stonewall Dist. 1,191
 2011,auditor,JEFFERSON,Chambliss's Restaurant 5030,191
@@ -3597,7 +3607,6 @@ year,contest,county,source_precinct,unmatched_votes
 2011,governor,PERRY,Prospect 2050,271
 2011,governor,JONES,Landrum,267
 2011,governor,PIKE,(17) Entergy,266
-2011,governor,PEARL RIVER,Whitesand Bt 1,265
 2011,governor,JEFFERSON DAVIS,Whiting 56,264
 2011,governor,LEFLORE,Southwest Gwd,264
 2011,governor,WILKINSON,Longmire 5020,263
@@ -4086,7 +4095,6 @@ year,contest,county,source_precinct,unmatched_votes
 2011,insurance_commissioner,LEAKE,Harmony,238
 2011,insurance_commissioner,CHICKASAW,North Houlka 005,237
 2011,insurance_commissioner,JEFFERSON,Union Church 1010,236
-2011,insurance_commissioner,PEARL RIVER,Whitesand Bt 1,235
 2011,insurance_commissioner,PONTOTOC,North Randolph NR,232
 2011,insurance_commissioner,JEFFERSON,Red Lick 1030,230
 2011,insurance_commissioner,WILKINSON,Fort Adams 2020,230
@@ -4563,7 +4571,6 @@ year,contest,county,source_precinct,unmatched_votes
 2011,lieutenant_governor,SHARKEY,Delta City Fifth District,199
 2011,lieutenant_governor,HARRISON,Gulfport # 4,197
 2011,lieutenant_governor,JONES,Old South Jones Elem. Gym,197
-2011,lieutenant_governor,PEARL RIVER,Whitesand Bt 1,196
 2011,lieutenant_governor,HOLMES,Beat 3 Ebenezer (A-Z),189
 2011,lieutenant_governor,HOLMES,Beat 4 Thornton (A-Z),188
 2011,lieutenant_governor,GEORGE,Howell,187
@@ -5005,7 +5012,6 @@ year,contest,county,source_precinct,unmatched_votes
 2011,secretary_of_state,WILKINSON,Fort Adams 2020,173
 2011,secretary_of_state,MONROE,3 Athens 3f2,172
 2011,secretary_of_state,COVINGTON,Lone Star/Black Dark,170
-2011,secretary_of_state,PEARL RIVER,Whitesand Bt 1,170
 2011,secretary_of_state,PIKE,(06) Jewel Rushing Community Ctr,170
 2011,secretary_of_state,SUNFLOWER,45-Sunflower 4,168
 2011,secretary_of_state,HINDS,Precinct 04,167
@@ -5461,7 +5467,6 @@ year,contest,county,source_precinct,unmatched_votes
 2011,treasurer,GEORGE,Davis,239
 2011,treasurer,LEAKE,Harmony,238
 2011,treasurer,PERRY,Prospect 2050,238
-2011,treasurer,PEARL RIVER,Whitesand Bt 1,236
 2011,treasurer,HARRISON,Biloxi # 7,235
 2011,treasurer,JEFFERSON,Union Church 1010,234
 2011,treasurer,CHICKASAW,North Houlka 005,233
@@ -6702,6 +6707,7 @@ year,contest,county,source_precinct,unmatched_votes
 2014,us_house,LAMAR,Kingsmill,824
 2014,us_house,LOWNDES,Columbus High School,804
 2014,us_house,MONROE,2 Armory Second,801
+2014,us_house,JONES,GEORGE HARRISON,794
 2014,us_house,GRENADA,Box 1,789
 2014,us_house,OKTIBBEHA,North Starkville District 3,783
 2014,us_house,HARRISON,E Pass Christian,773
@@ -6709,6 +6715,7 @@ year,contest,county,source_precinct,unmatched_votes
 2014,us_house,WARREN,Vicksburg Junior High School,761
 2014,us_house,RANKIN,Clearly,756
 2014,us_house,HARRISON,Gulfport # 12,749
+2014,us_house,JONES,SPRINGHILL/MAULDIN,733
 2014,us_house,HOLMES,Beat 4 Lexington,726
 2014,us_house,DESOTO,Southaven North,713
 2014,us_house,MADISON,Victory Baptist,670
@@ -6723,9 +6730,11 @@ year,contest,county,source_precinct,unmatched_votes
 2014,us_house,MADISON,Fearns Chapel Freewill Baptist Church,603
 2014,us_house,HARRISON,Saucler,600
 2014,us_house,HARRISON,W Pass Christian,596
+2014,us_house,ALCORN,Five Points 1st District,594
 2014,us_house,COAHOMA,Lyon,594
 2014,us_house,HOLMES,Beat 5 Tchula,594
 2014,us_house,HOLMES,Beat 1 Lexington,586
+2014,us_house,JONES,GLADE,585
 2014,us_house,HARRISON,Long Beach # 4,577
 2014,us_house,LEFLORE,Southeast Gwd,565
 2014,us_house,ITAWAMBA,American Legion,562
@@ -6735,6 +6744,8 @@ year,contest,county,source_precinct,unmatched_votes
 2014,us_house,UNION,NE Community College,552
 2014,us_house,LAMAR,Northeast Lamar,547
 2014,us_house,BENTON,Hickory Flat District 5,542
+2014,us_house,JONES,POWERS,542
+2014,us_house,ALCORN,Kossutt,541
 2014,us_house,HINDS,Precinct 09,540
 2014,us_house,MONROE,4 North Aberdeen,535
 2014,us_house,YALOBUSHA,Beat Two Water Valley,526
@@ -6742,14 +6753,17 @@ year,contest,county,source_precinct,unmatched_votes
 2014,us_house,NOXUBEE,District 3 Central,508
 2014,us_house,SIMPSON,Magee 4 South,506
 2014,us_house,DESOTO,Horn Lake Intermediate,504
+2014,us_house,PRENTISS,Booneville/Ag-Ctr,503
 2014,us_house,RANKIN,City Hall,500
 2014,us_house,OKTIBBEHA,Hickory Grove/Southeast,497
 2014,us_house,PIKE,(12) Mepa Bldg. Hwy 98 East,496
 2014,us_house,WARREN,Plumbers & Pipefitters,493
 2014,us_house,TIPPAH,Southwest Ripley,486
+2014,us_house,ALCORN,2nd District Central,484
 2014,us_house,ADAMS,"Dist. 5, Poster Mound",482
 2014,us_house,DESOTO,Eudora,471
 2014,us_house,TATE,Coldwater 3,466
+2014,us_house,PANOLA,East Batesville,465
 2014,us_house,YALOBUSHA,Four Oakland,465
 2014,us_house,ADAMS,"Dist. 1, By-Pass Fire",456
 2014,us_house,HARRISON,Long Beach # 2,456
@@ -6767,10 +6781,14 @@ year,contest,county,source_precinct,unmatched_votes
 2014,us_house,JEFFERSON DAVIS,South Prentiss 12,401
 2014,us_house,PIKE,(21) Unity Missionary Baptist Church,400
 2014,us_house,WILKINSON,Centreville 3rd 3010,399
+2014,us_house,JONES,FIRST ASSEMBLY OF GOD,398
+2014,us_house,LEE,Baldwyn,393
 2014,us_house,CLAIBORNE,County Precinct 3-A,390
+2014,us_house,JONES,SANDERHILLE,389
 2014,us_house,PIKE,(23) West McComb Bapt. Church,389
 2014,us_house,HARRISON,East Lyman,388
 2014,us_house,CHICKASAW,East Okolona 004,386
+2014,us_house,JONES,HERBON,385
 2014,us_house,WAYNE,Waynesboro City 2,384
 2014,us_house,PERRY,Richton City Hall 3070,381
 2014,us_house,HARRISON,Long Beach # 1,380
@@ -6809,9 +6827,11 @@ year,contest,county,source_precinct,unmatched_votes
 2014,us_house,MADISON,Pleasant Gift Baptist,316
 2014,us_house,UNION,Ingomar,316
 2014,us_house,SCOTT,Beat 3/Coopersville/ Springf,313
+2014,us_house,JONES,BIG CREEK,304
 2014,us_house,CHICKASAW,Pleasant Grove Thorn 008,303
 2014,us_house,WASHINGTON,Mount Bethel Baptist Church,302
 2014,us_house,CHICKASAW,North Okolona 006,301
+2014,us_house,PRENTISS,Tuscumbia-New Candler,300
 2014,us_house,BENTON,Canaan District 1,298
 2014,us_house,HOLMES,1 Acona,296
 2014,us_house,CHICKASAW,Buena Vista 002,294
@@ -6827,6 +6847,7 @@ year,contest,county,source_precinct,unmatched_votes
 2014,us_house,SIMPSON,Magee 4 North,280
 2014,us_house,ADAMS,"Dist. 3, Maryland Hgts.",277
 2014,us_house,SHARKEY,Rolling Fork First District,277
+2014,us_house,LAFAYETTE,Yocona Community Center,276
 2014,us_house,BOLIVAR,Eastgate,275
 2014,us_house,MARSHALL,2 North Holly Springs,274
 2014,us_house,JEFFERSON DAVIS,South Prentiss 13,273
@@ -6836,14 +6857,17 @@ year,contest,county,source_precinct,unmatched_votes
 2014,us_house,ADAMS,"Dist. 3, Nps Multi Purpose Bldg.",267
 2014,us_house,WILKINSON,Woodville 2nd 2010,266
 2014,us_house,YALOBUSHA,Four Coffeeville,264
+2014,us_house,LAFAYETTE,Denmark-Laf Springs-Pine Bluff,261
 2014,us_house,GRENADA,Pleasant Grove Commun Cen,259
 2014,us_house,HOLMES,Beat 3 Goodman,257
 2014,us_house,YAZOO,3-2 West,256
 2014,us_house,COAHOMA,Sasse Street Fire Station,255
 2014,us_house,PERRY,Janice 5140,255
 2014,us_house,JEFFERSON DAVIS,Bassfield 26,254
+2014,us_house,PRENTISS,North Booneville/Sunflower,254
 2014,us_house,WALTHALL,4th District Tylertown,253
 2014,us_house,NESHOBA,Tucker - District Three,251
+2014,us_house,SUNFLOWER,13-Indianola #1 Southeast,251
 2014,us_house,CLAIBORNE,County Precinct 1-B,248
 2014,us_house,PONTOTOC,Bethel/Endville Be,247
 2014,us_house,MADISON,Mad. Co. Baptist Family Life Ct,245
@@ -6851,6 +6875,7 @@ year,contest,county,source_precinct,unmatched_votes
 2014,us_house,PIKE,(04) Mik Center,244
 2014,us_house,HOLMES,Beat 5 Lexington,242
 2014,us_house,PIKE,(13) Holmesville Comm.,242
+2014,us_house,SUNFLOWER,45-Sunflower 4,242
 2014,us_house,CLAIBORNE,County Precinct 5-A,238
 2014,us_house,WILKINSON,Woodville 5th 5010,238
 2014,us_house,HOLMES,Beat 2 Sub Durant,237
@@ -6864,6 +6889,7 @@ year,contest,county,source_precinct,unmatched_votes
 2014,us_house,ITAWAMBA,Banner-Pineville,230
 2014,us_house,MADISON,Greater Mt Levi Full Gospel,229
 2014,us_house,LAWRENCE,Coopers Creek(A-z),228
+2014,us_house,JONES,LANDRUM,227
 2014,us_house,HUMPHREYS,Louise South - 5ls 5030,226
 2014,us_house,SCOTT,Beat 5/Langas Mill,226
 2014,us_house,HARRISON,West Miss City,225
@@ -6883,6 +6909,7 @@ year,contest,county,source_precinct,unmatched_votes
 2014,us_house,DESOTO,Southaven South,211
 2014,us_house,CARROLL,West Valden,210
 2014,us_house,TUNICA,White Oak Rec. Center,210
+2014,us_house,WINSTON,Shiloh,207
 2014,us_house,GRENADA,Elliott Vol Fire Station,206
 2014,us_house,GEORGE,Middle School,205
 2014,us_house,WASHINGTON,Metcalfe Municipal Building,201
@@ -6911,10 +6938,12 @@ year,contest,county,source_precinct,unmatched_votes
 2014,us_house,LINCOLN,Alexander,174
 2014,us_house,SHARKEY,Anguilla Fourth District,174
 2014,us_house,FRANKLIN,Mccall,173
+2014,us_house,LAFAYETTE,Harmontowm,172
 2014,us_house,HOLMES,Beat 3 Ebenezer,171
-2014,us_house,PEARL RIVER,Whitesand Bt 1,171
 2014,us_house,JEFFERSON DAVIS,Williamson Mill 44,170
 2014,us_house,SHARKEY,Cary Second District,170
+2014,us_house,PRENTISS,Cairo,169
+2014,us_house,WINSTON,New National Guard,169
 2014,us_house,WALTHALL,4th District West,167
 2014,us_house,WALTHALL,St Paul,167
 2014,us_house,CHICKASAW,Pearsall 009,166
@@ -6934,10 +6963,12 @@ year,contest,county,source_precinct,unmatched_votes
 2014,us_house,HOLMES,Beat 4 Thornton,150
 2014,us_house,HINDS,Precinct 06,147
 2014,us_house,JEFFERSON DAVIS,North West Prentiss 53,147
+2014,us_house,LEE,Euclatubba,147
 2014,us_house,PERRY,Indian Springs 1010,147
 2014,us_house,PONTOTOC,Oakhill Oh,147
 2014,us_house,HINDS,Precinct 04,145
 2014,us_house,HOLMES,1 Durant St Anderson,144
+2014,us_house,LAFAYETTE,Union West 4,144
 2014,us_house,WAYNE,Waynesboro City 4,143
 2014,us_house,JEFFERSON DAVIS,Son's Academy 25,142
 2014,us_house,WAYNE,Chapparal/Diamond,142
@@ -7040,137 +7071,395 @@ year,contest,county,source_precinct,unmatched_votes
 2014,us_house,LINCOLN,Halbert Heights A,6
 2014,us_house,LINCOLN,Halbert Heights B,4
 2014,us_house,LINCOLN,Government Complex A,1
+2014,us_senate,JACKSON,OS Civic Ctr,2942
 2014,us_senate,MADISON,Parkway,1613
 2014,us_senate,MADISON,Gluckstadt @ St. Joe Catholic,1462
 2014,us_senate,MADISON,First Baptist Church of Madison,1271
+2014,us_senate,HARRISON,West Lyman,1134
 2014,us_senate,RANKIN,Castlewoods East,1118
+2014,us_senate,LOWNDES,National Guard Armory,1112
 2014,us_senate,MADISON,China Grove Church,1107
 2014,us_senate,MADISON,Victory Christian Comm. Church,1097
+2014,us_senate,JACKSON,OS Armory,967
+2014,us_senate,JACKSON,Hickory Hills,960
+2014,us_senate,TISHOMINGO,Iuka,956
 2014,us_senate,MADISON,Presbyterian Madison,944
 2014,us_senate,FORREST,Bar Mac,930
+2014,us_senate,GRENADA,Box 1,868
+2014,us_senate,LOWNDES,Columbus High School,838
+2014,us_senate,MONROE,2 Armory Second,821
 2014,us_senate,LAMAR,Kingsmill,814
+2014,us_senate,OKTIBBEHA,North Starkville District 3,792
+2014,us_senate,WARREN,Vicksburg Junior High School,780
+2014,us_senate,GRENADA,Box 3 City Auditorium,775
+2014,us_senate,HARRISON,E Pass Christian,769
+2014,us_senate,HARRISON,Gulfport # 12,754
 2014,us_senate,JONES,GEORGE HARRISON,746
 2014,us_senate,RANKIN,Clearly,745
+2014,us_senate,GRENADA,Box 5,742
+2014,us_senate,DESOTO,Southaven North,692
+2014,us_senate,HOLMES,Beat 4 Lexington,691
 2014,us_senate,JONES,SPRINGHILL/MAULDIN,689
+2014,us_senate,COAHOMA,Lyon,685
 2014,us_senate,MADISON,Victory Baptist,672
+2014,us_senate,CHICKASAW,Southeast Houston 010,669
+2014,us_senate,HARRISON,Delisie,648
+2014,us_senate,WARREN,American Legion Post,643
 2014,us_senate,WASHINGTON,Leland Health Department,638
 2014,us_senate,MADISON,Twin Lakes Baptist Church,628
 2014,us_senate,MADISON,Fearns Chapel Freewill Baptist Church,615
 2014,us_senate,LEFLORE,East Gwd,610
 2014,us_senate,FORREST,Kemper Park,602
+2014,us_senate,HARRISON,W Pass Christian,599
 2014,us_senate,ALCORN,Five Points 1st District,598
+2014,us_senate,DESOTO,Southaven West,598
 2014,us_senate,FORREST,Petal Civic Center,588
+2014,us_senate,HARRISON,Saucler,587
+2014,us_senate,ITAWAMBA,American Legion,577
+2014,us_senate,HOLMES,Beat 5 Tchula,576
+2014,us_senate,HARRISON,Long Beach # 4,573
+2014,us_senate,UNION,NE Community College,569
+2014,us_senate,MONROE,4 North Aberdeen,566
 2014,us_senate,LEFLORE,Southeast Gwd,564
+2014,us_senate,BENTON,Hickory Flat District 5,561
+2014,us_senate,HINDS,Precinct 09,554
+2014,us_senate,HARRISON,West North Gpt,553
 2014,us_senate,FORREST,Petal Masonic,552
 2014,us_senate,ALCORN,Kossutt,550
 2014,us_senate,LAMAR,Northeast Lamar,549
 2014,us_senate,RANKIN,North Richard,545
+2014,us_senate,WARREN,Plumbers & Pipefitters,540
 2014,us_senate,JONES,GLADE,536
+2014,us_senate,NOXUBEE,District 3 Central,531
 2014,us_senate,LEFLORE,West Gwd,530
 2014,us_senate,YALOBUSHA,Beat Two Water Valley,529
 2014,us_senate,PRENTISS,Booneville/Ag-Ctr,523
+2014,us_senate,HOLMES,Beat 1 Lexington,522
 2014,us_senate,ADAMS,"Dist. 5, Poster Mound",516
 2014,us_senate,FORREST,Leesville,516
+2014,us_senate,STONE,Tuxechana,508
+2014,us_senate,OKTIBBEHA,Hickory Grove/Southeast,505
 2014,us_senate,ALCORN,2nd District Central,501
+2014,us_senate,SIMPSON,Magee 4 South,500
+2014,us_senate,PANOLA,East Batesville,499
 2014,us_senate,RANKIN,City Hall,496
+2014,us_senate,PIKE,(12) Mepa Bldg. Hwy 98 East,492
+2014,us_senate,TIPPAH,Southwest Ripley,491
+2014,us_senate,DESOTO,Horn Lake Intermediate,486
 2014,us_senate,ADAMS,"Dist. 1, By-Pass Fire",482
 2014,us_senate,JONES,POWERS,482
 2014,us_senate,YALOBUSHA,Beat One North,481
+2014,us_senate,TATE,Coldwater 3,472
 2014,us_senate,YALOBUSHA,Four Oakland,470
+2014,us_senate,HARRISON,Long Beach # 2,461
+2014,us_senate,DESOTO,Eudora,447
+2014,us_senate,MARSHALL,1 North Holly Springs,438
+2014,us_senate,CHICKASAW,Northwest Houston 007,423
 2014,us_senate,RANKIN,Y M C A,418
+2014,us_senate,OKTIBBEHA,Needmore Community Center,417
+2014,us_senate,LOWNDES,Immanuel School,414
+2014,us_senate,PIKE,(21) Unity Missionary Baptist Church,414
+2014,us_senate,CHICKASAW,East Okolona 004,413
+2014,us_senate,PERRY,Runnelstown 2040,412
 2014,us_senate,CLAIBORNE,County Precinct 2,411
+2014,us_senate,MONROE,4 South Aberdeen,410
 2014,us_senate,LEE,Baldwyn,408
+2014,us_senate,JEFFERSON DAVIS,South Prentiss 12,406
+2014,us_senate,HARRISON,Long Beach # 3,402
+2014,us_senate,WILKINSON,Centreville 3rd 3010,401
+2014,us_senate,WAYNE,Waynesboro City 3,400
+2014,us_senate,GEORGE,Basin,398
 2014,us_senate,CLAIBORNE,County Precinct 3-A,394
+2014,us_senate,PIKE,(23) West McComb Bapt. Church,393
 2014,us_senate,FORREST,Siglar Center,389
+2014,us_senate,GRENADA,Futheyville 1st Pentecost,386
+2014,us_senate,JEFFERSON DAVIS,North East Prentiss 43,385
 2014,us_senate,JONES,FIRST ASSEMBLY OF GOD,382
+2014,us_senate,MONROE,1 Amory First,382
 2014,us_senate,JONES,HERBON,379
+2014,us_senate,HARRISON,East Lyman,378
+2014,us_senate,PIKE,(09) Magnolia Comm Ctr.,378
+2014,us_senate,BENTON,Ashland District 3,376
+2014,us_senate,PERRY,Richton City Hall 3070,376
+2014,us_senate,WAYNE,Waynesboro City 2,374
 2014,us_senate,JONES,SANDERHILLE,373
+2014,us_senate,CALHOUN,Northeast Calhoun,372
+2014,us_senate,HARRISON,Long Beach # 1,372
+2014,us_senate,JASPER,Moss Second,366
+2014,us_senate,LOWNDES,Union Academy,361
+2014,us_senate,CHICKASAW,Anchor 001,356
+2014,us_senate,WILKINSON,Woodville 4th 4010,356
+2014,us_senate,CARROLL,East Valden,355
+2014,us_senate,OKTIBBEHA,North Starkville District 2,354
+2014,us_senate,ITAWAMBA,Icdc,353
+2014,us_senate,CHICKASAW,West Okolona 014,350
+2014,us_senate,PIKE,(17) Southwest BSU Bldg.,350
+2014,us_senate,MONROE,3 Aberdeen Third,346
+2014,us_senate,JEFFERSON DAVIS,Bassfield 32,345
 2014,us_senate,RANKIN,Cunnignham Heights,345
+2014,us_senate,BENTON,Floyd District 4,342
+2014,us_senate,HOLMES,Beat 3 Pickens,342
+2014,us_senate,HINDS,Precinct 08,341
 2014,us_senate,YALOBUSHA,Five Coffeeville,341
+2014,us_senate,BENTON,Lamar District 2,337
+2014,us_senate,HARRISON,Gulfport # 11,336
+2014,us_senate,HUMPHREYS,Isola North - 2in 2010,336
 2014,us_senate,MADISON,Pleasant Gift Baptist,336
+2014,us_senate,GEORGE,City Hall,333
+2014,us_senate,JEFFERSON DAVIS,Bassfield 31,332
+2014,us_senate,UNION,Hillcrest Church,331
+2014,us_senate,UNION,Ingomar,328
+2014,us_senate,HUMPHREYS,Belzoni North - 1bnh51 1021,327
 2014,us_senate,MADISON,Farmhaven,327
+2014,us_senate,LINCOLN,Lipsey,318
+2014,us_senate,CHICKASAW,North Okolona 006,317
 2014,us_senate,SCOTT,Beat 3/Coopersville/ Springf,312
 2014,us_senate,SCOTT,Beat 1/Harpesville,311
+2014,us_senate,CHICKASAW,Pleasant Grove Thorn 008,307
 2014,us_senate,PRENTISS,Tuscumbia-New Candler,306
+2014,us_senate,BENTON,Canaan District 1,303
+2014,us_senate,CHICKASAW,Buena Vista 002,301
 2014,us_senate,SHARKEY,Rolling Fork First District,295
 2014,us_senate,ADAMS,"Dist. 3, Maryland Hgts.",293
+2014,us_senate,PIKE,(05) American Leg Hut,293
+2014,us_senate,WALTHALL,Varnel,293
+2014,us_senate,JACKSON,Villa Maria,292
+2014,us_senate,HINDS,Precinct 01,287
+2014,us_senate,MARSHALL,2 North Holly Springs,287
 2014,us_senate,LEFLORE,Ne Gwd,286
 2014,us_senate,MADISON,Ridgeland Precinct 4,286
+2014,us_senate,HUMPHREYS,Belzoni North - 4bn 4010,285
+2014,us_senate,PIKE,(20) Pike Co. Nat. Bank,283
+2014,us_senate,SIMPSON,Magee 4 North,282
 2014,us_senate,JONES,BIG CREEK,280
+2014,us_senate,PEARL RIVER,Mcnell Beat 3,279
 2014,us_senate,PRENTISS,North Booneville/Sunflower,279
+2014,us_senate,JEFFERSON DAVIS,South Prentiss 13,278
 2014,us_senate,ADAMS,"Dist. 3, Nps Multi Purpose Bldg.",277
 2014,us_senate,LAFAYETTE,Yocona Community Center,276
+2014,us_senate,GRENADA,Gore Springs Comm Center,272
+2014,us_senate,JEFFERSON DAVIS,Bassfield 26,271
 2014,us_senate,WASHINGTON,Mount Bethel Baptist Church,271
 2014,us_senate,YALOBUSHA,Four Coffeeville,268
+2014,us_senate,HOLMES,1 Acona,267
 2014,us_senate,LAFAYETTE,Denmark-Laf Springs-Pine Bluff,266
+2014,us_senate,GRENADA,Pleasant Grove Commun Cen,265
+2014,us_senate,HOLMES,Beat 2 Durant,265
+2014,us_senate,WILKINSON,Woodville 2nd 2010,264
+2014,us_senate,WALTHALL,4th District Tylertown,263
 2014,us_senate,FORREST,Rowan,259
+2014,us_senate,BOLIVAR,Eastgate,257
+2014,us_senate,GRENADA,Box 2 Grenada Co Office,257
+2014,us_senate,NESHOBA,Tucker - District Three,253
+2014,us_senate,PERRY,Janice 5140,253
+2014,us_senate,PIKE,(04) Mik Center,253
+2014,us_senate,WAYNE,Beat Four,252
 2014,us_senate,FORREST,Camp,246
 2014,us_senate,MADISON,Mad. Co. Baptist Family Life Ct,246
+2014,us_senate,HOLMES,Beat 2 West,245
+2014,us_senate,HOLMES,Beat 5 Lexington,245
+2014,us_senate,PIKE,(13) Holmesville Comm.,245
 2014,us_senate,YAZOO,3-2 West,245
 2014,us_senate,CLAIBORNE,County Precinct 1-B,244
+2014,us_senate,PONTOTOC,Bethel/Endville Be,244
+2014,us_senate,SUNFLOWER,13-Indianola #1 Southeast,244
 2014,us_senate,TUNICA,New Sub Park,244
 2014,us_senate,YALOBUSHA,Three Sylva Rena,242
+2014,us_senate,HOLMES,Beat 3 Goodman,241
+2014,us_senate,LOWNDES,Sale,241
+2014,us_senate,COAHOMA,Sasse Street Fire Station,240
+2014,us_senate,MONROE,5 Amory Fifth,240
+2014,us_senate,SUNFLOWER,45-Sunflower 4,238
+2014,us_senate,WILKINSON,Woodville 5th 5010,238
 2014,us_senate,CLAIBORNE,County Precinct 5-A,237
+2014,us_senate,ITAWAMBA,Banner-Pineville,236
+2014,us_senate,HOLMES,Beat 2 Sub Durant,235
+2014,us_senate,HARRISON,Gulfport # 3,232
+2014,us_senate,GRENADA,Elliott Vol Fire Station,231
+2014,us_senate,HUMPHREYS,Belzoni South - 4bs 4020,231
 2014,us_senate,WASHINGTON,Glen Allan Library,231
 2014,us_senate,LAWRENCE,Coopers Creek(A-z),230
+2014,us_senate,GEORGE,Benndale,229
 2014,us_senate,YAZOO,Fugaces,229
+2014,us_senate,HUMPHREYS,Louise South - 5ls 5030,228
+2014,us_senate,HARRISON,West Miss City,227
 2014,us_senate,SCOTT,Beat 5/Langas Mill,226
+2014,us_senate,HARRISON,Gulfport # 7,225
+2014,us_senate,CHICKASAW,Egypt 003,219
+2014,us_senate,CHICKASAW,South Houlka 011,218
 2014,us_senate,TUNICA,White Oak Rec. Center,218
+2014,us_senate,WILKINSON,Centreville 1st 1020,218
 2014,us_senate,MADISON,Greater Mt Levi Full Gospel,217
+2014,us_senate,PERRY,Arlington 4100,217
+2014,us_senate,WAYNE,Waynesboro City 1,216
+2014,us_senate,CLARKE,Stonewall Dist. 3,215
 2014,us_senate,JONES,LANDRUM,215
+2014,us_senate,WILKINSON,Woodville 1010,213
+2014,us_senate,CARROLL,West Valden,207
+2014,us_senate,GEORGE,Middle School,207
 2014,us_senate,WINSTON,Shiloh,207
+2014,us_senate,DESOTO,Southaven South,206
 2014,us_senate,CLAIBORNE,County Precinct 4-B,204
+2014,us_senate,WILKINSON,Longmire 5020,203
 2014,us_senate,SHARKEY,Anguilla Fourth District,201
+2014,us_senate,PIKE,(07) Alpha Center,197
+2014,us_senate,JEFFERSON DAVIS,Red House 55,196
+2014,us_senate,PERRY,Richton Holly Street 3060,196
+2014,us_senate,HARRISON,Gulfport # 4,194
 2014,us_senate,KEMPER,Mount Nebo,193
 2014,us_senate,FORREST,Burger Center,192
 2014,us_senate,YALOBUSHA,Beat One South,191
+2014,us_senate,GEORGE,Bexley,190
 2014,us_senate,LEFLORE,Southwest Gwd,190
+2014,us_senate,PERRY,Richton Multi Purpose 4080,190
+2014,us_senate,WALTHALL,3rd District Tylertown,190
 2014,us_senate,CLAIBORNE,County Precinct 5-B,188
+2014,us_senate,PERRY,Beaumont District 1 1030,187
 2014,us_senate,SCOTT,Beat 5/Sebastopol,185
+2014,us_senate,JEFFERSON DAVIS,Whiting 56,184
 2014,us_senate,LEAKE,Harmony,183
+2014,us_senate,GRENADA,Sweethome Hol #2 Fire Stat,182
 2014,us_senate,LAFAYETTE,Harmontowm,181
+2014,us_senate,LINCOLN,Governmental Complex,181
+2014,us_senate,GREENE,Washington Neely,180
 2014,us_senate,WASHINGTON,Metcalfe Municipal Building,180
+2014,us_senate,ITAWAMBA,Salem-Copeland,178
 2014,us_senate,PRENTISS,Cairo,178
+2014,us_senate,JEFFERSON DAVIS,Green's Creek 23,177
+2014,us_senate,LINCOLN,Alexander,177
 2014,us_senate,WINSTON,New National Guard,176
+2014,us_senate,JEFFERSON DAVIS,Williamson Mill 44,175
 2014,us_senate,SHARKEY,Cary Second District,175
+2014,us_senate,FRANKLIN,Mccall,174
+2014,us_senate,WALTHALL,4th District West,174
 2014,us_senate,LEFLORE,Central Gwd,172
+2014,us_senate,PIKE,(03) Summit Learn. Ctr,171
+2014,us_senate,WALTHALL,St Paul,171
 2014,us_senate,LEFLORE,South Gwd,170
+2014,us_senate,HUMPHREYS,Silver City South - 3ss 3020,168
+2014,us_senate,CHICKASAW,Pearsall 009,167
+2014,us_senate,HOLMES,Beat 3 Ebenezer,167
+2014,us_senate,JEFFERSON DAVIS,Carson 22,164
+2014,us_senate,CHICKASAW,North Houlka 005,163
+2014,us_senate,GEORGE,Davis,162
 2014,us_senate,SHARKEY,Rolling Fork Third District,160
 2014,us_senate,CLAIBORNE,County Precinct 4-A,158
+2014,us_senate,JEFFERSON DAVIS,North West Prentiss 53,158
+2014,us_senate,GEORGE,Howell,157
+2014,us_senate,JACKSON,OS Community Ctr,157
 2014,us_senate,JEFFERSON,CHAMBLIS RESTAURANT,156
 2014,us_senate,FORREST,Little Burney,152
+2014,us_senate,PERRY,Indian Springs 1010,149
+2014,us_senate,PERRY,Courthouse 5110,148
 2014,us_senate,LAFAYETTE,Union West 4,147
 2014,us_senate,LEE,Euclatubba,147
+2014,us_senate,PONTOTOC,Oakhill Oh,147
+2014,us_senate,HINDS,Precinct 06,146
+2014,us_senate,HOLMES,1 Durant St Anderson,146
+2014,us_senate,HINDS,Precinct 04,145
+2014,us_senate,HOLMES,Beat 4 Thornton,145
 2014,us_senate,KEMPER,Scooba M-Z,145
+2014,us_senate,WAYNE,Waynesboro City 4,145
 2014,us_senate,CHOCTAW,Southwest Ackerman,143
+2014,us_senate,HOLMES,Beat 5 Cruger,143
+2014,us_senate,JEFFERSON DAVIS,Son's Academy 25,142
+2014,us_senate,CHICKASAW,Van Vleet 013,141
+2014,us_senate,WAYNE,Chapparal/Diamond,140
 2014,us_senate,KEMPER,Scooba A-L,139
+2014,us_senate,CLARKE,Stonewall Dist. 1,138
+2014,us_senate,JEFFERSON DAVIS,Good Hope 33,134
 2014,us_senate,TUNICA,Tunica Co. Supt. Of Educ.,134
 2014,us_senate,CLAIBORNE,County Precinct 1-C,133
 2014,us_senate,JEFFERSON,MT. ISRAEL BAPTIST CHURCH,133
+2014,us_senate,PERRY,Hintonville 4090,133
+2014,us_senate,PIKE,(06) S Pike Comm. Ctr,132
+2014,us_senate,WALTHALL,Sartinsville,130
+2014,us_senate,CHICKASAW,Sparta 012,129
+2014,us_senate,CHICKASAW,Woodland 015,127
+2014,us_senate,JEFFERSON DAVIS,Mt. Carmel 42,126
+2014,us_senate,WAYNE,Waynesboro City 5,123
+2014,us_senate,WILKINSON,Fort Adams 2020,123
+2014,us_senate,HUMPHREYS,Belzoni North - 2bn 2020,120
 2014,us_senate,YAZOO,Hartown,120
 2014,us_senate,YALOBUSHA,Five Tillatoba,118
+2014,us_senate,HUMPHREYS,Belzoni South - 3bs 3010,117
+2014,us_senate,WILKINSON,Cold Springs 4020,117
 2014,us_senate,YALOBUSHA,Five Scobey,117
 2014,us_senate,JEFFERSON,HARRISON,116
+2014,us_senate,PERRY,Prospect 2050,116
 2014,us_senate,CHOCTAW,Bywy,115
+2014,us_senate,JEFFERSON DAVIS,Clem 41,115
 2014,us_senate,TUNICA,Robinsonville Community Center,111
+2014,us_senate,PERRY,Beaumont Senior Citizens 5120,110
+2014,us_senate,HUMPHREYS,Belzoni South - 5bs 5010,109
+2014,us_senate,HUMPHREYS,Putnam South - 4ps 4030,109
 2014,us_senate,SHARKEY,Delta City Fifth District,109
+2014,us_senate,PIKE,(02) S MCCOMB Baptist Church,108
+2014,us_senate,JEFFERSON DAVIS,Hathorn 24,104
+2014,us_senate,PERRY,New Augusta Community Center,103
 2014,us_senate,YAZOO,Jonestown,103
+2014,us_senate,GEORGE,Central,101
+2014,us_senate,CLARKE,Harmony Dist. 2,100
+2014,us_senate,HOLMES,Beat 3 Coxburg,100
+2014,us_senate,ITAWAMBA,Courthouse,98
+2014,us_senate,GEORGE,Broome,95
 2014,us_senate,LEFLORE,Morgan City,95
+2014,us_senate,JEFFERSON DAVIS,Gwinville 51,94
 2014,us_senate,CLAIBORNE,County Precinct 1-A,93
+2014,us_senate,ISSAQUENA,Addie Voting Precinct,90
+2014,us_senate,MARION,Jefferson School,90
 2014,us_senate,CLAIBORNE,County Precinct 3-B,89
+2014,us_senate,JEFFERSON DAVIS,Granby 11,88
+2014,us_senate,ISSAQUENA,Grace Voting Precinct,85
 2014,us_senate,YALOBUSHA,Five Scuna - Vann's Mill,85
 2014,us_senate,KEMPER,Fort Stevens,84
+2014,us_senate,ITAWAMBA,Mantachie - 3D,83
+2014,us_senate,JEFFERSON DAVIS,Hebron 52,80
 2014,us_senate,MADISON,Cedar Grove Baptist,79
+2014,us_senate,PERRY,Miracle Temple COGIC 1040,77
 2014,us_senate,SHARKEY,Anguilla Fifth District,77
+2014,us_senate,ISSAQUENA,Valley Park Community Center,74
+2014,us_senate,TALLAHATCHIE,Phillip,74
+2014,us_senate,GEORGE,Multi-Purpose,73
+2014,us_senate,MONROE,1 Bigbee,72
+2014,us_senate,MONROE,2 Sipsey,71
+2014,us_senate,WAYNE,Matherville/Coyt,71
+2014,us_senate,NOXUBEE,Summerville,69
+2014,us_senate,WARREN,3-61,69
+2014,us_senate,HUMPHREYS,Midnight South - 5ms 5020,68
 2014,us_senate,LAWRENCE,Armory,68
+2014,us_senate,HINDS,Precinct 02,67
+2014,us_senate,ISSAQUENA,Tallula Community Center,67
+2014,us_senate,HUMPHREYS,Lake City South - 3ls 3030,63
+2014,us_senate,ISSAQUENA,Mayersville Courthouse,63
+2014,us_senate,ITAWAMBA,Fairview-Pleasanton,63
+2014,us_senate,ITAWAMBA,Friendship 5D,63
+2014,us_senate,MONTGOMERY,North Kilmichael,63
+2014,us_senate,HUMPHREYS,Belzoni North - 1bnh34 1021,54
 2014,us_senate,JEFFERSON,GIUCE BUILDING,52
 2014,us_senate,WASHINGTON,Darlove,52
+2014,us_senate,MARION,South Columbia,49
+2014,us_senate,ITAWAMBA,Friendship 4D,41
+2014,us_senate,GEORGE,Salem,40
+2014,us_senate,PERRY,Deep Creek 5150,40
 2014,us_senate,SHARKEY,Straight Bayou Fourth District,40
+2014,us_senate,CLARKE,Harmony Dist. 1,39
+2014,us_senate,ITAWAMBA,Friendship 1D,35
+2014,us_senate,HUMPHREYS,Gooden Lake North - 2gn 2030,34
 2014,us_senate,LEFLORE,Swiftown,34
+2014,us_senate,JEFFERSON DAVIS,Melba 34,31
+2014,us_senate,PERRY,Thompson Hill 5130,31
 2014,us_senate,CLAIBORNE,County Precinct 4-C,28
+2014,us_senate,NESHOBA,Tucker - District One,27
 2014,us_senate,SHARKEY,Spanish Fort First District,22
+2014,us_senate,HUMPHREYS,Fourmile North - 1fn 1010,19
+2014,us_senate,JASPER,Moss First,19
 2014,us_senate,SHARKEY,Rolling Fork Second District,19
+2014,us_senate,LINCOLN,Rogers Circle A,14
 2014,us_senate,SHARKEY,Rolling Fork Fourth District,13
+2014,us_senate,LINCOLN,Halbert Heights A,6
+2014,us_senate,LINCOLN,Halbert Heights B,4
+2014,us_senate,LINCOLN,Government Complex A,1
 2015,agriculture_commissioner,JACKSON,OS Civic Ctr -29,1859
 2015,agriculture_commissioner,MADISON,Gluckstadt at St. Joe Catholic,1744
 2015,agriculture_commissioner,MADISON,Highland Chapel,1739

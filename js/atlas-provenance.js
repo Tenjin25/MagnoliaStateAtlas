@@ -57,6 +57,10 @@
       label = 'Official benchmark';
       method = 'Official NCGA StatPack district totals';
       summary = 'District totals are locked to an official published benchmark.';
+    } else if (meta.historical_house_projection) {
+      level = coverage !== null && coverage < 90 ? 'low' : 'medium';
+      label = 'Historical projection';
+      summary = 'Matched U.S. House precinct votes are reallocated to the selected modern district lines.';
     } else if (exactCounty) {
       level = 'high';
       label = 'Certified total';
@@ -94,7 +98,10 @@
     }
 
     const details = [];
-    if (coverage !== null) details.push({ label: 'Matched precinct keys', value: `${coverage.toFixed(2)}%` });
+    if (coverage !== null) details.push({
+      label: meta.historical_house_projection ? 'Reported votes matched' : 'Matched precinct keys',
+      value: `${coverage.toFixed(2)}%`
+    });
     if (nongeoMode) {
       details.push({
         label: 'Allocation method',

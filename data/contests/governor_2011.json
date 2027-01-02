@@ -13416,6 +13416,20 @@
     },
     {
       "year": 2011,
+      "county": "PEARL RIVER - 000110",
+      "dem_votes": 184,
+      "rep_votes": 81,
+      "other_votes": 0,
+      "total_votes": 265,
+      "dem_candidate": "Johnny L. DuPree",
+      "rep_candidate": "Phil Bryant",
+      "margin": -103,
+      "margin_pct": -38.86792452830189,
+      "winner": "DEM",
+      "color": "#08519c"
+    },
+    {
+      "year": 2011,
       "county": "PEARL RIVER - 000130",
       "dem_votes": 74,
       "rep_votes": 253,
@@ -20423,6 +20437,7 @@
   },
   "meta": {
     "source": "OpenElections Mississippi",
+    "county_source": "OpenElections Mississippi county returns with precinct totals where needed",
     "office": "governor",
     "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
     "dem_total": 348617,

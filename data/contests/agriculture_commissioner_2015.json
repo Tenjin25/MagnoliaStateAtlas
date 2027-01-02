@@ -18348,6 +18348,18 @@
       "winner": "REP",
       "color": "#fcae91"
     },
+    "PEARL RIVER": {
+      "dem_votes": 1583,
+      "rep_votes": 7276,
+      "other_votes": 221,
+      "total_votes": 9080,
+      "dem_candidate": "Addie Lee Green",
+      "rep_candidate": "Cindy Hyde-Smith",
+      "margin": 5693,
+      "margin_pct": 62.69823788546256,
+      "winner": "REP",
+      "color": "#67000d"
+    },
     "PERRY": {
       "dem_votes": 962,
       "rep_votes": 2870,
@@ -18675,11 +18687,12 @@
   },
   "meta": {
     "source": "OpenElections Mississippi",
+    "county_source": "OpenElections Mississippi county returns with precinct totals where needed",
     "office": "agriculture_commissioner",
     "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
-    "dem_total": 258882,
-    "rep_total": 428436,
-    "other_total": 15203,
-    "total_votes": 702521
+    "dem_total": 260465,
+    "rep_total": 435712,
+    "other_total": 15424,
+    "total_votes": 711601
   }
 }

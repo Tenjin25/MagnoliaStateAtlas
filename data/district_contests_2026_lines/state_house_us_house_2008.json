@@ -1,0 +1,1697 @@
+{
+  "year": 2008,
+  "scope": "state_house",
+  "contest_type": "us_house",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 2844,
+        "rep_votes": 1832,
+        "other_votes": 63,
+        "total_votes": 4739,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": -1012,
+        "margin_pct": -21.354716184849124,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "2": {
+        "dem_votes": 4782,
+        "rep_votes": 3205,
+        "other_votes": 62,
+        "total_votes": 8049,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": -1577,
+        "margin_pct": -19.592495962231332,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "3": {
+        "dem_votes": 7142,
+        "rep_votes": 1983,
+        "other_votes": 77,
+        "total_votes": 9202,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": -5159,
+        "margin_pct": -56.06389915235819,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "4": {
+        "dem_votes": 5392,
+        "rep_votes": 3787,
+        "other_votes": 80,
+        "total_votes": 9259,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": -1605,
+        "margin_pct": -17.334485365590236,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "5": {
+        "dem_votes": 6363,
+        "rep_votes": 2316,
+        "other_votes": 113,
+        "total_votes": 8792,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": -4047,
+        "margin_pct": -46.030482256596905,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "6": {
+        "dem_votes": 3571,
+        "rep_votes": 6251,
+        "other_votes": 158,
+        "total_votes": 9980,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": 2680,
+        "margin_pct": 26.853707414829657,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "7": {
+        "dem_votes": 1805,
+        "rep_votes": 4699,
+        "other_votes": 81,
+        "total_votes": 6585,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": 2894,
+        "margin_pct": 43.948367501898254,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "8": {
+        "dem_votes": 4030,
+        "rep_votes": 4756,
+        "other_votes": 182,
+        "total_votes": 8968,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": 726,
+        "margin_pct": 8.095450490633363,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "9": {
+        "dem_votes": 5852,
+        "rep_votes": 2702,
+        "other_votes": 41,
+        "total_votes": 8595,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": -3150,
+        "margin_pct": -36.64921465968586,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "10": {
+        "dem_votes": 202,
+        "rep_votes": 253,
+        "other_votes": 13,
+        "total_votes": 468,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": 51,
+        "margin_pct": 10.897435897435898,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "11": {
+        "dem_votes": 842,
+        "rep_votes": 892,
+        "other_votes": 42,
+        "total_votes": 1776,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": 50,
+        "margin_pct": 2.815315315315315,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "12": {
+        "dem_votes": 1667,
+        "rep_votes": 1596,
+        "other_votes": 124,
+        "total_votes": 3387,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": -71,
+        "margin_pct": -2.0962503690581635,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "13": {
+        "dem_votes": 4703,
+        "rep_votes": 3839,
+        "other_votes": 168,
+        "total_votes": 8710,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": -864,
+        "margin_pct": -9.91963260619977,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "14": {
+        "dem_votes": 4599,
+        "rep_votes": 3264,
+        "other_votes": 72,
+        "total_votes": 7935,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": -1335,
+        "margin_pct": -16.824196597353495,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "15": {
+        "dem_votes": 4614,
+        "rep_votes": 3943,
+        "other_votes": 98,
+        "total_votes": 8655,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": -671,
+        "margin_pct": -7.752744078567302,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "16": {
+        "dem_votes": 6702,
+        "rep_votes": 2422,
+        "other_votes": 139,
+        "total_votes": 9263,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": -4280,
+        "margin_pct": -46.205333045449635,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "17": {
+        "dem_votes": 4451,
+        "rep_votes": 4498,
+        "other_votes": 135,
+        "total_votes": 9084,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": 47,
+        "margin_pct": 0.5173932188463232,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f4c9c5"
+        }
+      },
+      "18": {
+        "dem_votes": 4330,
+        "rep_votes": 3611,
+        "other_votes": 108,
+        "total_votes": 8049,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": -719,
+        "margin_pct": -8.932786681575351,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "19": {
+        "dem_votes": 3189,
+        "rep_votes": 2497,
+        "other_votes": 76,
+        "total_votes": 5762,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": -692,
+        "margin_pct": -12.009718847622354,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "20": {
+        "dem_votes": 1318,
+        "rep_votes": 1954,
+        "other_votes": 37,
+        "total_votes": 3309,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": 636,
+        "margin_pct": 19.220308250226655,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "21": {
+        "dem_votes": 2627,
+        "rep_votes": 2114,
+        "other_votes": 54,
+        "total_votes": 4795,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": -513,
+        "margin_pct": -10.698644421272158,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "22": {
+        "dem_votes": 6881,
+        "rep_votes": 3539,
+        "other_votes": 97,
+        "total_votes": 10517,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": -3342,
+        "margin_pct": -31.777122753636966,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "23": {
+        "dem_votes": 4670,
+        "rep_votes": 4157,
+        "other_votes": 135,
+        "total_votes": 8962,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": -513,
+        "margin_pct": -5.724168712340996,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "24": {
+        "dem_votes": 1931,
+        "rep_votes": 4536,
+        "other_votes": 75,
+        "total_votes": 6542,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": 2605,
+        "margin_pct": 39.8196270253745,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "25": {
+        "dem_votes": 1502,
+        "rep_votes": 2391,
+        "other_votes": 54,
+        "total_votes": 3947,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": 889,
+        "margin_pct": 22.523435520648594,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "26": {
+        "dem_votes": 8492,
+        "rep_votes": 2321,
+        "other_votes": 0,
+        "total_votes": 10813,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": -6171,
+        "margin_pct": -57.07019328585962,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "27": {
+        "dem_votes": 5372,
+        "rep_votes": 3523,
+        "other_votes": 0,
+        "total_votes": 8895,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Greg Harper",
+        "margin": -1849,
+        "margin_pct": -20.786958965711076,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "28": {
+        "dem_votes": 2171,
+        "rep_votes": 5398,
+        "other_votes": 104,
+        "total_votes": 7673,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": 3227,
+        "margin_pct": 42.05656197054607,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "29": {
+        "dem_votes": 6661,
+        "rep_votes": 3836,
+        "other_votes": 0,
+        "total_votes": 10497,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": -2825,
+        "margin_pct": -26.912451176526623,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "30": {
+        "dem_votes": 5100,
+        "rep_votes": 2336,
+        "other_votes": 0,
+        "total_votes": 7436,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": -2764,
+        "margin_pct": -37.1705217859064,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "31": {
+        "dem_votes": 7534,
+        "rep_votes": 2553,
+        "other_votes": 0,
+        "total_votes": 10087,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": -4981,
+        "margin_pct": -49.380390601764645,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "32": {
+        "dem_votes": 3170,
+        "rep_votes": 2143,
+        "other_votes": 0,
+        "total_votes": 5313,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": -1027,
+        "margin_pct": -19.32994541690194,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "33": {
+        "dem_votes": 3896,
+        "rep_votes": 920,
+        "other_votes": 0,
+        "total_votes": 4816,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -2976,
+        "margin_pct": -61.79401993355482,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "34": {
+        "dem_votes": 429,
+        "rep_votes": 451,
+        "other_votes": 23,
+        "total_votes": 903,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": 22,
+        "margin_pct": 2.436323366555925,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "35": {
+        "dem_votes": 4430,
+        "rep_votes": 5219,
+        "other_votes": 58,
+        "total_votes": 9707,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": 789,
+        "margin_pct": 8.128154939734213,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "36": {
+        "dem_votes": 7790,
+        "rep_votes": 3105,
+        "other_votes": 79,
+        "total_votes": 10974,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": -4685,
+        "margin_pct": -42.69181702205213,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "37": {
+        "dem_votes": 3971,
+        "rep_votes": 5775,
+        "other_votes": 80,
+        "total_votes": 9826,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": 1804,
+        "margin_pct": 18.359454508446976,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "38": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "39": {
+        "dem_votes": 1512,
+        "rep_votes": 1629,
+        "other_votes": 39,
+        "total_votes": 3180,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": 117,
+        "margin_pct": 3.6792452830188678,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "40": {
+        "dem_votes": 2382,
+        "rep_votes": 1828,
+        "other_votes": 70,
+        "total_votes": 4280,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": -554,
+        "margin_pct": -12.94392523364486,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "41": {
+        "dem_votes": 2786,
+        "rep_votes": 638,
+        "other_votes": 38,
+        "total_votes": 3462,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": -2148,
+        "margin_pct": -62.045060658578855,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "42": {
+        "dem_votes": 6404,
+        "rep_votes": 4481,
+        "other_votes": 0,
+        "total_votes": 10885,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Greg Harper",
+        "margin": -1923,
+        "margin_pct": -17.666513550757923,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "43": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "44": {
+        "dem_votes": 2914,
+        "rep_votes": 5982,
+        "other_votes": 0,
+        "total_votes": 8896,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Greg Harper",
+        "margin": 3068,
+        "margin_pct": 34.48741007194245,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "45": {
+        "dem_votes": 4099,
+        "rep_votes": 5456,
+        "other_votes": 0,
+        "total_votes": 9555,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 1357,
+        "margin_pct": 14.201988487702774,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "46": {
+        "dem_votes": 969,
+        "rep_votes": 1606,
+        "other_votes": 4,
+        "total_votes": 2579,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": 637,
+        "margin_pct": 24.699495928654517,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "47": {
+        "dem_votes": 2950,
+        "rep_votes": 1585,
+        "other_votes": 0,
+        "total_votes": 4535,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": -1365,
+        "margin_pct": -30.099228224917308,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "48": {
+        "dem_votes": 4605,
+        "rep_votes": 6880,
+        "other_votes": 0,
+        "total_votes": 11485,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": 2275,
+        "margin_pct": 19.80844579886809,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "49": {
+        "dem_votes": 3821,
+        "rep_votes": 1963,
+        "other_votes": 0,
+        "total_votes": 5784,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": -1858,
+        "margin_pct": -32.12309820193638,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "50": {
+        "dem_votes": 3220,
+        "rep_votes": 2113,
+        "other_votes": 0,
+        "total_votes": 5333,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": -1107,
+        "margin_pct": -20.757547346709167,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "51": {
+        "dem_votes": 2842,
+        "rep_votes": 735,
+        "other_votes": 0,
+        "total_votes": 3577,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": -2107,
+        "margin_pct": -58.9041095890411,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "52": {
+        "dem_votes": 3977,
+        "rep_votes": 4587,
+        "other_votes": 145,
+        "total_votes": 8709,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": 610,
+        "margin_pct": 7.004248478585372,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "53": {
+        "dem_votes": 2156,
+        "rep_votes": 3054,
+        "other_votes": 0,
+        "total_votes": 5210,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 898,
+        "margin_pct": 17.23608445297505,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "54": {
+        "dem_votes": 4468,
+        "rep_votes": 7764,
+        "other_votes": 0,
+        "total_votes": 12232,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": 3296,
+        "margin_pct": 26.94571615434925,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "55": {
+        "dem_votes": 4815,
+        "rep_votes": 2368,
+        "other_votes": 0,
+        "total_votes": 7183,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": -2447,
+        "margin_pct": -34.066546011415845,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "56": {
+        "dem_votes": 2763,
+        "rep_votes": 4437,
+        "other_votes": 0,
+        "total_votes": 7200,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": 1674,
+        "margin_pct": 23.25,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "57": {
+        "dem_votes": 770,
+        "rep_votes": 171,
+        "other_votes": 0,
+        "total_votes": 941,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": -599,
+        "margin_pct": -63.655685441020196,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "58": {
+        "dem_votes": 452,
+        "rep_votes": 2054,
+        "other_votes": 0,
+        "total_votes": 2506,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": 1602,
+        "margin_pct": 63.92657621707901,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "59": {
+        "dem_votes": 1632,
+        "rep_votes": 9123,
+        "other_votes": 0,
+        "total_votes": 10755,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 7491,
+        "margin_pct": 69.6513249651325,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "60": {
+        "dem_votes": 374,
+        "rep_votes": 1926,
+        "other_votes": 0,
+        "total_votes": 2300,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 1552,
+        "margin_pct": 67.47826086956522,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "61": {
+        "dem_votes": 1457,
+        "rep_votes": 5013,
+        "other_votes": 0,
+        "total_votes": 6470,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 3556,
+        "margin_pct": 54.96136012364761,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "62": {
+        "dem_votes": 1894,
+        "rep_votes": 7330,
+        "other_votes": 0,
+        "total_votes": 9224,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 5436,
+        "margin_pct": 58.93321769297485,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "63": {
+        "dem_votes": 6193,
+        "rep_votes": 6530,
+        "other_votes": 0,
+        "total_votes": 12723,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": 337,
+        "margin_pct": 2.648746364851057,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "64": {
+        "dem_votes": 3563,
+        "rep_votes": 7937,
+        "other_votes": 0,
+        "total_votes": 11500,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 4374,
+        "margin_pct": 38.03478260869565,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "65": {
+        "dem_votes": 8242,
+        "rep_votes": 2718,
+        "other_votes": 0,
+        "total_votes": 10960,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Gregg Harper",
+        "margin": -5524,
+        "margin_pct": -50.4014598540146,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "66": {
+        "dem_votes": 4707,
+        "rep_votes": 2548,
+        "other_votes": 0,
+        "total_votes": 7255,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": -2159,
+        "margin_pct": -29.758787043418334,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "67": {
+        "dem_votes": 11148,
+        "rep_votes": 427,
+        "other_votes": 0,
+        "total_votes": 11575,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": -10721,
+        "margin_pct": -92.622030237581,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "68": {
+        "dem_votes": 1174,
+        "rep_votes": 2928,
+        "other_votes": 0,
+        "total_votes": 4102,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 1754,
+        "margin_pct": 42.75962944904925,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "69": {
+        "dem_votes": 10428,
+        "rep_votes": 848,
+        "other_votes": 0,
+        "total_votes": 11276,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": -9580,
+        "margin_pct": -84.95920539198298,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "70": {
+        "dem_votes": 9822,
+        "rep_votes": 1883,
+        "other_votes": 0,
+        "total_votes": 11705,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": -7939,
+        "margin_pct": -67.82571550619393,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "71": {
+        "dem_votes": 6616,
+        "rep_votes": 2470,
+        "other_votes": 0,
+        "total_votes": 9086,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": -4146,
+        "margin_pct": -45.630640545894785,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "72": {
+        "dem_votes": 6509,
+        "rep_votes": 2116,
+        "other_votes": 0,
+        "total_votes": 8625,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Gregg Harper",
+        "margin": -4393,
+        "margin_pct": -50.93333333333333,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "73": {
+        "dem_votes": 598,
+        "rep_votes": 2222,
+        "other_votes": 0,
+        "total_votes": 2820,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 1624,
+        "margin_pct": 57.58865248226951,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "74": {
+        "dem_votes": 1633,
+        "rep_votes": 8659,
+        "other_votes": 0,
+        "total_votes": 10292,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 7026,
+        "margin_pct": 68.26661484648271,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "75": {
+        "dem_votes": 2843,
+        "rep_votes": 5945,
+        "other_votes": 0,
+        "total_votes": 8788,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 3102,
+        "margin_pct": 35.29813381884388,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "76": {
+        "dem_votes": 7704,
+        "rep_votes": 4521,
+        "other_votes": 0,
+        "total_votes": 12225,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": -3183,
+        "margin_pct": -26.036809815950917,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "77": {
+        "dem_votes": 3933,
+        "rep_votes": 5480,
+        "other_votes": 0,
+        "total_votes": 9413,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 1547,
+        "margin_pct": 16.43471794326995,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "78": {
+        "dem_votes": 3772,
+        "rep_votes": 6897,
+        "other_votes": 0,
+        "total_votes": 10669,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Greg Harper",
+        "margin": 3125,
+        "margin_pct": 29.290467710188395,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "79": {
+        "dem_votes": 4179,
+        "rep_votes": 6742,
+        "other_votes": 0,
+        "total_votes": 10921,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 2563,
+        "margin_pct": 23.468546836370297,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "80": {
+        "dem_votes": 3544,
+        "rep_votes": 902,
+        "other_votes": 0,
+        "total_votes": 4446,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -2642,
+        "margin_pct": -59.42420152946468,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "81": {
+        "dem_votes": 395,
+        "rep_votes": 266,
+        "other_votes": 6,
+        "total_votes": 667,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": -129,
+        "margin_pct": -19.34032983508246,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "82": {
+        "dem_votes": 0,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 0,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 0,
+        "margin_pct": 0,
+        "winner": "TIE",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "83": {
+        "dem_votes": 1494,
+        "rep_votes": 6881,
+        "other_votes": 0,
+        "total_votes": 8375,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 5387,
+        "margin_pct": 64.3223880597015,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "84": {
+        "dem_votes": 4127,
+        "rep_votes": 5628,
+        "other_votes": 0,
+        "total_votes": 9755,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": 1501,
+        "margin_pct": 15.386981035366478,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "85": {
+        "dem_votes": 3631,
+        "rep_votes": 2601,
+        "other_votes": 0,
+        "total_votes": 6232,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": -1030,
+        "margin_pct": -16.52759948652118,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3f8fc9"
+        }
+      },
+      "86": {
+        "dem_votes": 4437,
+        "rep_votes": 1365,
+        "other_votes": 0,
+        "total_votes": 5802,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -3072,
+        "margin_pct": -52.94725956566702,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "87": {
+        "dem_votes": 6174,
+        "rep_votes": 3379,
+        "other_votes": 0,
+        "total_votes": 9553,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -2795,
+        "margin_pct": -29.257824767088874,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "88": {
+        "dem_votes": 5707,
+        "rep_votes": 3497,
+        "other_votes": 0,
+        "total_votes": 9204,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -2210,
+        "margin_pct": -24.01129943502825,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "89": {
+        "dem_votes": 4426,
+        "rep_votes": 2626,
+        "other_votes": 0,
+        "total_votes": 7052,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -1800,
+        "margin_pct": -25.52467385138968,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "90": {
+        "dem_votes": 1787,
+        "rep_votes": 1556,
+        "other_votes": 0,
+        "total_votes": 3343,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "Gregg Harper",
+        "margin": -231,
+        "margin_pct": -6.909961112772958,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "91": {
+        "dem_votes": 1461,
+        "rep_votes": 1996,
+        "other_votes": 0,
+        "total_votes": 3457,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 535,
+        "margin_pct": 15.475846109343362,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#e93a2d"
+        }
+      },
+      "92": {
+        "dem_votes": 2773,
+        "rep_votes": 6983,
+        "other_votes": 0,
+        "total_votes": 9756,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 4210,
+        "margin_pct": 43.15293152931529,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "93": {
+        "dem_votes": 3843,
+        "rep_votes": 1147,
+        "other_votes": 0,
+        "total_votes": 4990,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -2696,
+        "margin_pct": -54.028056112224455,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "94": {
+        "dem_votes": 5088,
+        "rep_votes": 2491,
+        "other_votes": 0,
+        "total_votes": 7579,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": -2597,
+        "margin_pct": -34.26573426573427,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "95": {
+        "dem_votes": 5050,
+        "rep_votes": 1615,
+        "other_votes": 0,
+        "total_votes": 6665,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -3435,
+        "margin_pct": -51.53788447111778,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "96": {
+        "dem_votes": 2461,
+        "rep_votes": 2032,
+        "other_votes": 0,
+        "total_votes": 4493,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": -429,
+        "margin_pct": -9.548186067215669,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "97": {
+        "dem_votes": 4071,
+        "rep_votes": 7418,
+        "other_votes": 0,
+        "total_votes": 11489,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 3347,
+        "margin_pct": 29.132213421533642,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "99": {
+        "dem_votes": 5680,
+        "rep_votes": 4943,
+        "other_votes": 0,
+        "total_votes": 10623,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": -737,
+        "margin_pct": -6.937776522639556,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7634b"
+        }
+      },
+      "100": {
+        "dem_votes": 6789,
+        "rep_votes": 4518,
+        "other_votes": 0,
+        "total_votes": 11307,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -2271,
+        "margin_pct": -20.084903157336164,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "101": {
+        "dem_votes": 4822,
+        "rep_votes": 2931,
+        "other_votes": 0,
+        "total_votes": 7753,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -1891,
+        "margin_pct": -24.39055849348639,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "102": {
+        "dem_votes": 2331,
+        "rep_votes": 702,
+        "other_votes": 0,
+        "total_votes": 3033,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -1629,
+        "margin_pct": -53.70919881305638,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "103": {
+        "dem_votes": 2487,
+        "rep_votes": 433,
+        "other_votes": 0,
+        "total_votes": 2920,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -2054,
+        "margin_pct": -70.34246575342465,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "104": {
+        "dem_votes": 4544,
+        "rep_votes": 2020,
+        "other_votes": 0,
+        "total_votes": 6564,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -2524,
+        "margin_pct": -38.4521633150518,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "105": {
+        "dem_votes": 957,
+        "rep_votes": 459,
+        "other_votes": 0,
+        "total_votes": 1416,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -498,
+        "margin_pct": -35.16949152542373,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "106": {
+        "dem_votes": 1244,
+        "rep_votes": 290,
+        "other_votes": 0,
+        "total_votes": 1534,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -954,
+        "margin_pct": -62.190352020860495,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "107": {
+        "dem_votes": 3777,
+        "rep_votes": 1195,
+        "other_votes": 0,
+        "total_votes": 4972,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -2582,
+        "margin_pct": -51.93081255028158,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "109": {
+        "dem_votes": 4882,
+        "rep_votes": 2656,
+        "other_votes": 0,
+        "total_votes": 7538,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -2226,
+        "margin_pct": -29.53037941098435,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "110": {
+        "dem_votes": 5008,
+        "rep_votes": 359,
+        "other_votes": 0,
+        "total_votes": 5367,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -4649,
+        "margin_pct": -86.62194894727035,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "111": {
+        "dem_votes": 6762,
+        "rep_votes": 2326,
+        "other_votes": 0,
+        "total_votes": 9088,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -4436,
+        "margin_pct": -48.811619718309856,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "112": {
+        "dem_votes": 5120,
+        "rep_votes": 1664,
+        "other_votes": 0,
+        "total_votes": 6784,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -3456,
+        "margin_pct": -50.943396226415096,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "113": {
+        "dem_votes": 1396,
+        "rep_votes": 597,
+        "other_votes": 0,
+        "total_votes": 1993,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -799,
+        "margin_pct": -40.090316106372306,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "114": {
+        "dem_votes": 2986,
+        "rep_votes": 850,
+        "other_votes": 0,
+        "total_votes": 3836,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -2136,
+        "margin_pct": -55.683003128258605,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "115": {
+        "dem_votes": 2329,
+        "rep_votes": 494,
+        "other_votes": 0,
+        "total_votes": 2823,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -1835,
+        "margin_pct": -65.00177116542685,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "116": {
+        "dem_votes": 4320,
+        "rep_votes": 1184,
+        "other_votes": 0,
+        "total_votes": 5504,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -3136,
+        "margin_pct": -56.97674418604651,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "117": {
+        "dem_votes": 6217,
+        "rep_votes": 1614,
+        "other_votes": 0,
+        "total_votes": 7831,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -4603,
+        "margin_pct": -58.7792108287575,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "118": {
+        "dem_votes": 4455,
+        "rep_votes": 1132,
+        "other_votes": 0,
+        "total_votes": 5587,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -3323,
+        "margin_pct": -59.47735815285484,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "119": {
+        "dem_votes": 5139,
+        "rep_votes": 485,
+        "other_votes": 0,
+        "total_votes": 5624,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -4654,
+        "margin_pct": -82.75248933143669,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "120": {
+        "dem_votes": 2609,
+        "rep_votes": 564,
+        "other_votes": 0,
+        "total_votes": 3173,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -2045,
+        "margin_pct": -64.4500472738733,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "121": {
+        "dem_votes": 5925,
+        "rep_votes": 1475,
+        "other_votes": 0,
+        "total_votes": 7400,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -4450,
+        "margin_pct": -60.13513513513513,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "122": {
+        "dem_votes": 7082,
+        "rep_votes": 1136,
+        "other_votes": 0,
+        "total_votes": 8218,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -5946,
+        "margin_pct": -72.35337064979313,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "historical_house_projection": true,
+    "match_coverage_pct": 65.32792724552816,
+    "matched_precinct_keys": 1173,
+    "district_lines_year": 2026
+  }
+}

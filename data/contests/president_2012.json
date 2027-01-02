@@ -20777,16 +20777,16 @@
       "color": "#67000d"
     },
     "HARRISON": {
-      "dem_votes": 39470,
-      "rep_votes": 23119,
+      "dem_votes": 23119,
+      "rep_votes": 39470,
       "other_votes": 739,
       "total_votes": 63328,
       "dem_candidate": "Barack Obama",
       "rep_candidate": "Mitt Romney",
-      "margin": -16351,
-      "margin_pct": -25.819542698332494,
-      "winner": "DEM",
-      "color": "#2876b5"
+      "margin": 16351,
+      "margin_pct": 25.819542698332494,
+      "winner": "REP",
+      "color": "#cb181d"
     },
     "HINDS": {
       "dem_votes": 76112,
@@ -21487,10 +21487,11 @@
   },
   "meta": {
     "source": "OpenElections Mississippi",
+    "county_source": "OpenElections Mississippi county returns with precinct totals where needed",
     "office": "president",
     "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
-    "dem_total": 579300,
-    "rep_total": 694395,
+    "dem_total": 562949,
+    "rep_total": 710746,
     "other_total": 11889,
     "total_votes": 1285584
   }

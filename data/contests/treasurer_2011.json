@@ -13416,6 +13416,20 @@
     },
     {
       "year": 2011,
+      "county": "PEARL RIVER - 000110",
+      "dem_votes": 138,
+      "rep_votes": 82,
+      "other_votes": 16,
+      "total_votes": 236,
+      "dem_candidate": "Connie Moran",
+      "rep_candidate": "Lynn Fitch",
+      "margin": -56,
+      "margin_pct": -23.728813559322035,
+      "winner": "DEM",
+      "color": "#2876b5"
+    },
+    {
+      "year": 2011,
       "county": "PEARL RIVER - 000130",
       "dem_votes": 80,
       "rep_votes": 219,
@@ -19857,16 +19871,16 @@
       "color": "#3f8fc9"
     },
     "LAFAYETTE": {
-      "dem_votes": 6916,
-      "rep_votes": 4990,
+      "dem_votes": 4990,
+      "rep_votes": 6916,
       "other_votes": 440,
       "total_votes": 12346,
       "dem_candidate": "Connie Moran",
       "rep_candidate": "Lynn Fitch",
-      "margin": -1926,
-      "margin_pct": -15.600194394945731,
-      "winner": "DEM",
-      "color": "#3f8fc9"
+      "margin": 1926,
+      "margin_pct": 15.600194394945731,
+      "winner": "REP",
+      "color": "#e93a2d"
     },
     "LAMAR": {
       "dem_votes": 3395,
@@ -20169,16 +20183,16 @@
       "color": "#67000d"
     },
     "SCOTT": {
-      "dem_votes": 4994,
-      "rep_votes": 2821,
+      "dem_votes": 2821,
+      "rep_votes": 4994,
       "other_votes": 233,
       "total_votes": 8048,
       "dem_candidate": "Connie Moran",
       "rep_candidate": "Lynn Fitch",
-      "margin": -2173,
-      "margin_pct": -27.000497017892645,
-      "winner": "DEM",
-      "color": "#2876b5"
+      "margin": 2173,
+      "margin_pct": 27.000497017892645,
+      "winner": "REP",
+      "color": "#cb181d"
     },
     "SHARKEY": {
       "dem_votes": 1031,
@@ -20423,10 +20437,11 @@
   },
   "meta": {
     "source": "OpenElections Mississippi",
+    "county_source": "OpenElections Mississippi county returns with precinct totals where needed",
     "office": "treasurer",
     "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
-    "dem_total": 337366,
-    "rep_total": 509033,
+    "dem_total": 333267,
+    "rep_total": 513132,
     "other_total": 26421,
     "total_votes": 872820
   }

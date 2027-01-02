@@ -47,14 +47,14 @@
         }
       },
       "4": {
-        "dem_votes": 44563,
-        "rep_votes": 102404,
+        "dem_votes": 44747,
+        "rep_votes": 102485,
         "other_votes": 0,
-        "total_votes": 146967,
+        "total_votes": 147232,
         "dem_candidate": "Johnny L. DuPree",
         "rep_candidate": "Phil Bryant",
-        "margin": 57841,
-        "margin_pct": 39.35645416998374,
+        "margin": 57738,
+        "margin_pct": 39.215659639208866,
         "winner": "REP",
         "competitiveness": {
           "color": "#a50f15"
@@ -65,8 +65,8 @@
   "meta": {
     "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
     "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
-    "match_coverage_pct": 77.70731576284768,
-    "matched_precinct_keys": 1388,
+    "match_coverage_pct": 77.73697547086185,
+    "matched_precinct_keys": 1389,
     "district_lines_year": 2022
   }
 }

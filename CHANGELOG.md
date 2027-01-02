@@ -13,6 +13,7 @@
 
 ### Historical Precinct Matching
 
+- Transcribed and verified 211 precinct entries from ten archived county recaps for the 2008 presidential election. Mapped all 131,402 recovered votes and raised statewide precinct coverage from 65.27% to 75.46%.
 - Added Census and MARIS historical precinct bridges, VEST and RDH election-year bridges, friendly names, and a searchable index of matched reporting labels.
 - Matched 10 additional 2012 reporting labels in DeSoto, Forrest, Jackson, and Rankin counties. The update recovered 16,399 presidential votes and raised coverage from 83.12% to 84.39%.
 - Verified that the 2020 presidential, U.S. House, and U.S. Senate precinct sources have zero unmatched votes. Retained county-versus-precinct total differences in the audit.
@@ -20,6 +21,7 @@
 
 ### Contest JSON and Documentation
 
+- Completed county result coverage across 82 counties. Added pre-2022 U.S. House projections on the modern district layers.
 - Generated nested, pretty-printed contest JSON with alphabetical counties and numerically ordered districts.
 - Added the NC-style hex fields, `color` on precinct and county results and `competitiveness.color` on district results. Verified color fields and sort order across 277 contest files.
 - Added the project README with local setup, data sources, crosswalk coverage, and rebuild commands.
@@ -28,3 +30,4 @@
 
 - Switched the browser map to MapLibre GL JS and OpenFreeMap Positron, using a light basemap behind the existing election layers. Removed the embedded Mapbox token and kept the basemap visibility control.
 - Removed the retired U.S. Senate model presets, background preload, and modeled-results cards from the browser workflow. Verified that the statewide card displays reported election results.
+- Updated Flip mode to use reported county winners and compare the same Senate seat. Refreshed the app and data cache version.

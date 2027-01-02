@@ -1,0 +1,73 @@
+{
+  "year": 2008,
+  "scope": "congressional",
+  "contest_type": "us_house",
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 119922,
+        "rep_votes": 102239,
+        "other_votes": 2907,
+        "total_votes": 225068,
+        "dem_candidate": "Travis W. Childers",
+        "rep_candidate": "Greg Davis",
+        "margin": -17683,
+        "margin_pct": -7.856736630707164,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#5b9fd0"
+        }
+      },
+      "2": {
+        "dem_votes": 156763,
+        "rep_votes": 84825,
+        "other_votes": 23,
+        "total_votes": 241611,
+        "dem_candidate": "Bennie G. Thompson",
+        "rep_candidate": "Richard Cook",
+        "margin": -71938,
+        "margin_pct": -29.774306633390037,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#2876b5"
+        }
+      },
+      "3": {
+        "dem_votes": 70668,
+        "rep_votes": 127885,
+        "other_votes": 0,
+        "total_votes": 198553,
+        "dem_candidate": "Joel L. Gill",
+        "rep_candidate": "Gregg Harper",
+        "margin": 57217,
+        "margin_pct": 28.816990929374022,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 121329,
+        "rep_votes": 39672,
+        "other_votes": 0,
+        "total_votes": 161001,
+        "dem_candidate": "Gene Taylor",
+        "rep_candidate": "John McCay III",
+        "margin": -81657,
+        "margin_pct": -50.71831851976075,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      }
+    }
+  },
+  "meta": {
+    "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
+    "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
+    "historical_house_projection": true,
+    "match_coverage_pct": 65.32792724552816,
+    "matched_precinct_keys": 1173,
+    "district_lines_year": 2022
+  }
+}

@@ -551,14 +551,14 @@
         }
       },
       "40": {
-        "dem_votes": 2457,
-        "rep_votes": 10443,
-        "other_votes": 876,
-        "total_votes": 13776,
+        "dem_votes": 2589,
+        "rep_votes": 10537,
+        "other_votes": 885,
+        "total_votes": 14011,
         "dem_candidate": "Louis Fondren",
         "rep_candidate": "Mike Chaney",
-        "margin": 7986,
-        "margin_pct": 57.97038327526133,
+        "margin": 7948,
+        "margin_pct": 56.726857469131396,
         "winner": "REP",
         "competitiveness": {
           "color": "#67000d"
@@ -737,8 +737,8 @@
   "meta": {
     "source": "OpenElections Mississippi; area-weighted matched 2020 voting districts",
     "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
-    "match_coverage_pct": 77.77999131729528,
-    "matched_precinct_keys": 1388,
+    "match_coverage_pct": 77.8070527975237,
+    "matched_precinct_keys": 1389,
     "district_lines_year": 2026
   }
 }

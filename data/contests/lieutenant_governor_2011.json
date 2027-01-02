@@ -13416,6 +13416,20 @@
     },
     {
       "year": 2011,
+      "county": "PEARL RIVER - 000110",
+      "dem_votes": 0,
+      "rep_votes": 152,
+      "other_votes": 44,
+      "total_votes": 196,
+      "dem_candidate": "",
+      "rep_candidate": "Tate Reeves",
+      "margin": 152,
+      "margin_pct": 77.55102040816327,
+      "winner": "REP",
+      "color": "#67000d"
+    },
+    {
+      "year": 2011,
       "county": "PEARL RIVER - 000130",
       "dem_votes": 0,
       "rep_votes": 268,
@@ -19870,15 +19884,15 @@
     },
     "LAMAR": {
       "dem_votes": 0,
-      "rep_votes": 1824,
-      "other_votes": 15644,
+      "rep_votes": 15644,
+      "other_votes": 1824,
       "total_votes": 17468,
       "dem_candidate": "",
       "rep_candidate": "Tate Reeves",
-      "margin": 1824,
-      "margin_pct": 10.441950996107167,
-      "winner": "OTHER",
-      "color": "#9ca3af"
+      "margin": 15644,
+      "margin_pct": 89.55804900389283,
+      "winner": "REP",
+      "color": "#67000d"
     },
     "LAUDERDALE": {
       "dem_votes": 0,
@@ -20122,15 +20136,15 @@
     },
     "PONTOTOC": {
       "dem_votes": 0,
-      "rep_votes": 1174,
-      "other_votes": 8585,
+      "rep_votes": 8585,
+      "other_votes": 1174,
       "total_votes": 9759,
       "dem_candidate": "",
       "rep_candidate": "Tate Reeves",
-      "margin": 1174,
-      "margin_pct": 12.029921098473203,
-      "winner": "OTHER",
-      "color": "#9ca3af"
+      "margin": 8585,
+      "margin_pct": 87.97007890152679,
+      "winner": "REP",
+      "color": "#67000d"
     },
     "PRENTISS": {
       "dem_votes": 0,
@@ -20159,12 +20173,12 @@
     "RANKIN": {
       "dem_votes": 0,
       "rep_votes": 38356,
-      "other_votes": 3995,
-      "total_votes": 42351,
+      "other_votes": 3726,
+      "total_votes": 42082,
       "dem_candidate": "",
       "rep_candidate": "Tate Reeves",
       "margin": 38356,
-      "margin_pct": 90.5669287620127,
+      "margin_pct": 91.14585808659285,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -20423,11 +20437,12 @@
   },
   "meta": {
     "source": "OpenElections Mississippi",
+    "county_source": "OpenElections Mississippi county returns with precinct totals where needed",
     "office": "lieutenant_governor",
     "precinct_bridge": "OpenElections precinct names matched to 2020 Census VTDs",
     "dem_total": 0,
-    "rep_total": 622974,
-    "other_total": 179047,
-    "total_votes": 802021
+    "rep_total": 644205,
+    "other_total": 157547,
+    "total_votes": 801752
   }
 }
